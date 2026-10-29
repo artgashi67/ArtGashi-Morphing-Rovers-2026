@@ -1,16 +1,22 @@
+import winsound
 import numpy as np 
 import torch
 from pathlib import Path
 from morphing_udp import udp, Rover
 
-rng = np.random.default_rng(42)
-
-best_candidate = udp.example().copy()
-best_score = 7.9318928718566895
+rng = np.random.default_rng(43)
 
 step_size = 0.01
 number_of_trials = 10
 best_file = Path(__file__).with_name("best_candidate.npy")
+if best_file.exists():
+    best_candidate = np.load(best_file)
+else:
+    best_candidate = udp.example().copy()
+
+best_score = udp.fitness(best_candidate)[0]
+print("Starting score:", best_score, flush=True)
+
 for trial in range(number_of_trials):
     rover = Rover(best_candidate)
     weight_changes = rng.normal(
@@ -39,8 +45,9 @@ for trial in range(number_of_trials):
 
 
     print("Trial: ", trial+1, "Score: ", trial_score, "Best:", best_score)    
-
-
+    
+print("Search finished! Best score:", best_score, flush=True)
+winsound.MessageBeep()
     
 
 
