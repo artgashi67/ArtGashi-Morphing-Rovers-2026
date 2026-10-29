@@ -1,3 +1,4 @@
+from _paths import RESULTS
 from morphing_udp import udp, Rover
 import json
 from pathlib import Path
@@ -10,7 +11,8 @@ known_scores = {
     0.0: 7.9318928718566895,
     0.1: 8.400934219360352,
 }
-score_file = Path(__file__).with_name("esa_example_steering_bias_scores.json")
+RESULTS.mkdir(parents=True, exist_ok=True)
+score_file = RESULTS / "esa_example_steering_bias_scores.json"
 
 if score_file.exists():
     content = score_file.read_text()
@@ -33,7 +35,7 @@ for offset in offsets:
         trial_candidate = rover.chromosome
         score = udp.fitness(trial_candidate)[0]
         known_scores[offset] = score
-        score_file.write_text(json.dumps(known_scores, indent = 4))
+        score_file.write_text(json.dumps(known_scores, indent=4))
 
     if score < best_score:
         best_score = score
@@ -41,4 +43,4 @@ for offset in offsets:
         
     print("Offset: ", offset, "Score: ", score)
 
-print("Best offest: ", float(best_offset), "Best Score: ", best_score)
+print("Best offset: ", float(best_offset), "Best Score: ", best_score)

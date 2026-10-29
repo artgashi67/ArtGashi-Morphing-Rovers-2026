@@ -1,5 +1,6 @@
 """Load and evaluate ESA's supplied example rover."""
 
+from _paths import ROOT
 from time import perf_counter
 
 from morphing_udp import udp

@@ -1,20 +1,21 @@
+from _paths import BASELINES, RESULTS
 import winsound
 import numpy as np 
 import torch
 from pathlib import Path
 from morphing_udp import udp, Rover
 
-rng = np.random.default_rng(43)
+rng = np.random.default_rng(44)
 
 step_size = 0.01
 number_of_trials = 10
-best_file = Path(__file__).with_name("best_candidate.npy")
-if best_file.exists():
-    best_candidate = np.load(best_file)
-else:
-    best_candidate = udp.example().copy()
+RESULTS.mkdir(parents=True, exist_ok=True)
+baseline_file = BASELINES / "baseline_6_649377.npy"
+best_file = RESULTS / "best_output.npy"
 
+best_candidate = np.load(baseline_file)
 best_score = udp.fitness(best_candidate)[0]
+
 print("Starting score:", best_score, flush=True)
 
 for trial in range(number_of_trials):
