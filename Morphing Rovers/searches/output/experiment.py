@@ -1,7 +1,12 @@
+import sys
+from pathlib import Path
+
+# Locate the shared path helper when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from _paths import RESULTS
 from morphing_udp import udp, Rover
 import json
-from pathlib import Path
 candidate = udp.example()
 
 offsets = [-0.1, -0.05, 0.0, 0.05, 0.1]

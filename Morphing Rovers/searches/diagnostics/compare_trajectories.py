@@ -1,3 +1,9 @@
+import sys
+from pathlib import Path
+
+# Locate the shared path helper when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from _paths import BASELINES, RESULTS
 import numpy as np
 from morphing_udp import udp, Rover, Record, SCENARIO_POSITIONS, SAMPLE_RADIUS

@@ -1,12 +1,17 @@
 """Ten independent output-layer hill climbs, with resumable checkpoints."""
 
+import sys
+from pathlib import Path
+
+# Locate the shared path helper when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 import argparse
 import csv
 import hashlib
 import json
 import os
 from _paths import ROOT, BASELINES, RESULTS
-from pathlib import Path
 from time import perf_counter
 
 

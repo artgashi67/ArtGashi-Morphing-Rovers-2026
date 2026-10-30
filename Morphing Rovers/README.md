@@ -17,20 +17,35 @@ Original challenge: https://github.com/esa/SpOC2/tree/main/Morphing%20Rovers
 
 ## Scripts
 
-- `searches/search.py`: continue output-layer hill climbing from `results/best_candidate.npy` (or ESA's example if absent).
-- `searches/search_output.py`: output-layer comparison from the fixed baseline; saves `results/best_output.npy`.
-- `searches/search_hidden_bias.py`: unfinished experiment for `lin4` biases; currently empty.
-- `searches/kaggle_search.py`: independent multi-seed output searches with resumable checkpoints.
-- `searches/experiment.py`: steering-bias offset experiment and cached scores.
-- `searches/check_best.py`: evaluate `results/best_candidate.npy`.
-- `searches/verify_bias.py`: reproduce the isolated steering-bias test.
-- `searches/run_example.py`: evaluate and plot ESA's example.
+### Output-layer experiments: `searches/output/`
+
+- `search.py`: continue output-layer hill climbing from `results/best_candidate.npy` (or ESA's example if absent).
+- `search_output.py`: output-layer comparison from the fixed baseline; saves `results/best_output.npy`.
+- `search_output_single_parameter.py`: empty starting file for the next single-parameter experiment.
+- `kaggle_search.py`: independent multi-seed output searches with resumable checkpoints.
+- `experiment.py`: steering-bias offset experiment and cached scores.
+
+### Hidden-layer experiments: `searches/hidden/`
+
+- `search_hidden_bias.py`: random mutations to the 40 `lin4` biases.
+- `search_hidden_bias_specific.py`: controlled positive/negative changes to one `lin4` bias.
+
+### Checks and analysis: `searches/diagnostics/`
+
+- `check_best.py`: evaluate `results/best_candidate.npy`.
+- `check_roundtrip.py`: verify that constructing and exporting a rover preserves its parameters and score.
+- `compare_trajectories.py`: compare baseline and modified journeys on Map 4 and report distances.
+- `verify_bias.py`: reproduce the isolated steering-bias test.
+
+### Examples and shared setup
+
+- `searches/examples/run_example.py`: evaluate and plot ESA's example.
 - `searches/_paths.py`: shared folder paths and simulator import setup.
 
 Run a script using VS Code's Run Python File button, or from `Projekti`:
 
 ```powershell
-.\.venv\Scripts\python.exe "Morphing Rovers\searches\check_best.py"
+.\.venv\Scripts\python.exe "Morphing Rovers\searches\diagnostics\check_best.py"
 ```
 
 The scripts resolve their files relative to the project, rather than the terminal's current folder.
@@ -39,7 +54,8 @@ The local search scripts use `winsound` for Windows notifications; the Kaggle sc
 ## Kaggle
 
 Upload a ZIP of the project preserving this folder structure. The script is now
-`searches/kaggle_search.py`; `_paths.py` must be included beside it.
+`searches/output/kaggle_search.py`; include the shared helper at
+`searches/_paths.py` and preserve the folder structure.
 
 ```python
 subprocess.run([

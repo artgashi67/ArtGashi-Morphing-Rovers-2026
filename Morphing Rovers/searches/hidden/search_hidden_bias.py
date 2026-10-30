@@ -1,3 +1,9 @@
+import sys
+from pathlib import Path
+
+# Locate the shared path helper when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from time import perf_counter
 
 start_time = perf_counter()

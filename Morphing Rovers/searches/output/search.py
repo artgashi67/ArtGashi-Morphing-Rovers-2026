@@ -1,8 +1,13 @@
+import sys
+from pathlib import Path
+
+# Locate the shared path helper when running this file directly.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from _paths import RESULTS
 import winsound
 import numpy as np 
 import torch
-from pathlib import Path
 from morphing_udp import udp, Rover
 
 rng = np.random.default_rng(43)
