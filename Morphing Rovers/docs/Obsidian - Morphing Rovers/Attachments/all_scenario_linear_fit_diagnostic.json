@@ -1,0 +1,11 @@
+{
+  "diagnostic": "Least-squares fit on saved baseline features only; no fresh journey evaluation.",
+  "raw_mse": 0.13796571784211525,
+  "clamped_mse": 0.12921845090715495,
+  "clamped_mae": 0.2186818775616174,
+  "turn_mae_degrees": 9.840684490272782,
+  "design_rank": 41,
+  "design_columns": 41,
+  "maximum_absolute_parameter": 49.387047516931744,
+  "within_parameter_bounds": true
+}

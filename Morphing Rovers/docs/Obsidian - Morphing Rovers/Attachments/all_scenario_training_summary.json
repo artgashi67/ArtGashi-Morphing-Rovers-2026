@@ -1,0 +1,25 @@
+{
+  "baseline_fitness": 6.641084710756938,
+  "trained_fitness": 6.257537456353505,
+  "decision": "accept trained candidate",
+  "baseline_collected": 2,
+  "trained_collected": 5,
+  "examples": 10628,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "threads": 1,
+  "before_training": {
+    "command_mse": 0.9240142703056335,
+    "command_mae": 0.8913367390632629,
+    "turn_mae_degrees": 40.11015325784683
+  },
+  "after_training": {
+    "command_mse": 0.32464244961738586,
+    "command_mae": 0.3886372447013855,
+    "turn_mae_degrees": 17.488676011562347
+  },
+  "minutes": 1.2058074600333337,
+  "note": "Imitation errors are measured on training examples; fitness uses fresh journeys on the same 30 challenge scenarios.",
+  "torch_version": "2.11.0+cpu",
+  "numpy_version": "2.1.3"
+}

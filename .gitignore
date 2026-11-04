@@ -6,6 +6,10 @@ __pycache__/
 rover_results/
 rover_kaggle.zip
 rover_masks_de_kaggle.zip
+rover_predictive_kaggle.zip
+rover_predictive_comparison.zip
+Morphing Rovers/results/predictive_comparison_*/
+Morphing Rovers/results/predictive_all*/
 Morphing Rovers/results/mask_scales_de_seed_*/
 Morphing Rovers/results/kaggle/
 references/

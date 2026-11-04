@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"validation","type":"file","file":"Experiments/09 - Predictive teacher validation.md","x":110,"y":440,"width":900,"height":640,"color":"4"},
+		{"id":"teacher","type":"file","file":"Concepts/Predictive steering.md","x":-1240,"y":440,"width":760,"height":640,"color":"5"},
+		{"id":"imitation","type":"file","file":"Concepts/Imitation learning and loss.md","x":-1240,"y":1220,"width":760,"height":900},
+		{"id":"evidence","type":"file","file":"Attachments/map_4_comparison.png","x":1540,"y":280,"width":1720,"height":3153},
+		{"id":"title","type":"text","text":"# Morphing Rovers - how the pieces connect\nFollow the arrows, then open a note to inspect the explanation or evidence.","x":-215,"y":-680,"width":1500,"height":240,"color":"5"},
+		{"id":"design","type":"file","file":"Concepts/Chromosome and output layer.md","x":-1240,"y":-285,"width":760,"height":450},
+		{"id":"fitness","type":"file","file":"Concepts/Fitness and fair comparisons.md","x":110,"y":-285,"width":850,"height":450},
+		{"id":"search","type":"file","file":"Experiments/01 - Output-layer hill climbing.md","x":1840,"y":-285,"width":680,"height":450},
+		{"id":"aggregation","type":"file","file":"Concepts/Training on the students own journeys.md","x":110,"y":2440,"width":880,"height":947},
+		{"id":"training","type":"file","file":"Experiments/10 - All-scenario imitation.md","x":110,"y":1280,"width":880,"height":900,"color":"3"}
+	],
+	"edges":[
+		{"id":"edge0","fromNode":"design","fromSide":"right","toNode":"fitness","toSide":"left","label":"evaluate a design"},
+		{"id":"edge1","fromNode":"fitness","fromSide":"right","toNode":"search","toSide":"left","label":"keep actual improvements"},
+		{"id":"edge2","fromNode":"teacher","fromSide":"right","toNode":"validation","toSide":"left","label":"test the rule directly"},
+		{"id":"edge3","fromNode":"validation","fromSide":"right","toNode":"evidence","toSide":"left","label":"inspect the journeys"},
+		{"id":"edge4","fromNode":"teacher","fromSide":"bottom","toNode":"imitation","toSide":"top","label":"turn suggestions into labels"},
+		{"id":"edge5","fromNode":"imitation","fromSide":"right","toNode":"training","toSide":"left","label":"fit the steering output"},
+		{"id":"edge6","fromNode":"validation","fromSide":"bottom","toNode":"training","toSide":"top","label":"can the network learn this?"},
+		{"id":"edge7","fromNode":"training","fromSide":"bottom","toNode":"aggregation","toSide":"top","label":"possible next step after checking results"}
+	]
+}

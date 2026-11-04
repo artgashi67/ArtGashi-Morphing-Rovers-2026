@@ -1,0 +1,19 @@
+{
+  "local_comparison": {
+    "epochs_1000": {
+      "fitness": 5.005036123593649,
+      "samples_collected": 8,
+      "source": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\kaggle\\predictive_all_20261104_163141_181959\\trained_candidate.npy"
+    },
+    "own_journeys": {
+      "fitness": 5.10611590941747,
+      "samples_collected": 7,
+      "source": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\predictive_own_journeys_20261104_165430_794422Z\\best_candidate.npy"
+    }
+  },
+  "winner": "epochs_1000",
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "threads": 1,
+  "note": "Both saved candidates evaluated on all 30 challenge scenarios in the same local environment."
+}

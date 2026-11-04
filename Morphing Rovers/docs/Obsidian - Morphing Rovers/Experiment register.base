@@ -1,0 +1,40 @@
+filters:
+  and:
+    - file.hasTag("rovers/experiment")
+    - '!file.inFolder("Templates")'
+properties:
+  file.name:
+    displayName: Experiment
+  note.kind:
+    displayName: What was tested
+  note.scope:
+    displayName: Coverage
+  note.platform:
+    displayName: Platform
+  note.outcome:
+    displayName: Outcome
+  note.baseline_fitness:
+    displayName: Starting fitness
+  note.best_fitness:
+    displayName: Best retained or diagnostic fitness
+views:
+  - type: table
+    name: All experiments
+    order:
+      - file.name
+      - kind
+      - platform
+      - scope
+      - outcome
+      - baseline_fitness
+      - best_fitness
+  - type: table
+    name: Awaiting results
+    filters:
+      and:
+        - status == "awaiting-results"
+    order:
+      - file.name
+      - method
+      - platform
+      - status
