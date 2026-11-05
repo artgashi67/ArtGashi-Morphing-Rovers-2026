@@ -11,7 +11,40 @@ direct-teacher diagnostic. Only steering is supplied by the predictive teacher.
 Mode requests, cooldown, mode selection, and all mask values remain unchanged.
 Use `--candidate "path/to/candidate.npy"` to inspect another design explicitly.
 
-Each result folder is named `results/masks/teacher_masks_<UTC timestamp>/`.
+## Record the new lookahead routes
+
+```powershell
+.\.venv\Scripts\python.exe "Morphing Rovers/searches/masks/inspect_teacher_masks.py" --teacher lookahead
+```
+
+This freezes the current four-step lookahead teacher and uses the saved
+3.380890 network's original masks and mode requests. Results go in
+`results/masks/lookahead_masks_<UTC timestamp>/`. It does not tune masks or train
+the network. The direct-teacher mode and its original default remain available
+when `--teacher` is omitted.
+
+The recorder now also saves `mask_contribution.csv` automatically, so the
+least-contributing form is calculated on the selected teacher's actual routes.
+To recheck an existing recording separately:
+
+```powershell
+.\.venv\Scripts\python.exe "Morphing Rovers/searches/masks/inspect_mask_contribution.py" --recording "path/to/recording_folder"
+```
+
+`steps.csv` also includes target distance, heading error, and the chosen steering
+command. `scenario_scores.csv` summarizes:
+
+- Steps where all masks match poorly, including steps aligned within 15 degrees
+  of the target. These are useful places to inspect terrain matching.
+- Steps with cooldown active and a speed-factor gap above 0.05 between the active
+  form and the best available form.
+- Steps with target-heading error above 45 degrees.
+
+These descriptive categories overlap; they do not prove what caused a failure
+or how much time a different mask would save. Full routes are saved in
+`routes.json` so they can be inspected later without rerunning the planner.
+
+Direct-teacher result folders are named `results/masks/teacher_masks_<UTC timestamp>/`.
 
 Start with these files:
 

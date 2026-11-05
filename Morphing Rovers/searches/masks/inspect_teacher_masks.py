@@ -1,4 +1,4 @@
-"""Record how all four existing masks match terrain on direct-teacher journeys.
+"""Record how all four existing masks match terrain on teacher journeys.
 
 This observes the existing mode policy and replaces only steering with the
 predictive teacher. It does not change any mask or train/export a new controller.
@@ -17,13 +17,16 @@ import torch
 
 SEARCHES = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SEARCHES))
-from _paths import BASELINES, MASK_RESULTS as RESULTS
+from _paths import BASELINES, ROOT, MASK_RESULTS as RESULTS
 sys.path.insert(0, str(SEARCHES / "predictive"))
 from train_predictive_all_scenarios import predictive_steering, scenario_score
-from morphing_udp import MAX_DV, Rover, SCENARIO_POSITIONS, udp, velocity_function
+from terrain_lookahead_teacher import choose_turn
+from inspect_mask_contribution import analyze_contribution
+from morphing_udp import Record, Rover, SCENARIO_POSITIONS, udp, velocity_function, minimal_angle_diff
 
 
-def record_scenario(rover, map_index, scenario_index, patches, factors, rows):
+def record_scenario(rover, map_index, scenario_index, patches, factors, rows,
+                    teacher="direct", horizon=4, route_record=None):
     target = SCENARIO_POSITIONS[map_index][scenario_index][2:4]
     scenario_start = len(rows)
 
@@ -60,17 +63,23 @@ def record_scenario(rover, map_index, scenario_index, patches, factors, rows):
             "available_speed_gap": float(speeds[best] - speeds[active]),
         }
         row.update({f"mode_{m}_speed_factor": float(v) for m, v in enumerate(speeds)})
+        distance_vector = (target - rover.position).detach().cpu().numpy()
+        bearing = float(np.arctan2(distance_vector[1], distance_vector[0]))
+        row["distance_to_target"] = float(np.linalg.norm(distance_vector))
+        row["heading_error_degrees"] = float(minimal_angle_diff(bearing, float(rover.angle))) * 180/np.pi
+        if teacher == "lookahead":
+            command = choose_turn(rover, inputs[0], target.cpu().numpy(), map_index,
+                                  bool(mode_command.item() > 0), horizon)
+        else:
+            command = predictive_steering(distance_vector, float(rover.angle), float(speeds[active]))
+        row["steering_command"] = command
         rows.append(row)
-        command = predictive_steering(
-            (target - rover.position).detach().cpu().numpy(),
-            float(rover.angle), float(speeds[active]),
-        )
         return mode_command, torch.full_like(steering, command), memory
 
     hook = rover.Control.register_forward_hook(observe_and_steer)
     try:
         with torch.no_grad():
-            result = udp.run_single_scenario(rover, map_index, scenario_index)
+            result = udp.run_single_scenario(rover, map_index, scenario_index, route_record)
     finally:
         hook.remove()
     return {
@@ -119,32 +128,51 @@ def plot_weakest(output, patches, factors, rows, order, count=12):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--candidate", type=Path, default=BASELINES / "baseline_6_649377.npy",
-                        help="Default matches the original direct-teacher experiment.")
+    parser.add_argument("--teacher", choices=["direct", "lookahead"], default="direct")
+    parser.add_argument("--horizon", type=int, default=4)
+    parser.add_argument("--candidate", type=Path,
+                        help="Default: original baseline for direct teacher; saved 3.380890 network for lookahead.")
     parser.add_argument("--output", type=Path)
     parser.add_argument("--poor-threshold", type=float, default=0.5,
                         help="Descriptive cutoff for best speed factor; not an optimization target.")
     parser.add_argument("--scenario-limit", type=int, default=30,
                         help="Use 1 for a quick check; default covers all 30 scenarios.")
     args = parser.parse_args()
-    if not 0 <= args.poor_threshold <= 1 or not 1 <= args.scenario_limit <= 30:
-        parser.error("Threshold must be in [0,1]; scenario limit must be in [1,30].")
+    if not 0 <= args.poor_threshold <= 1 or not 1 <= args.scenario_limit <= 30 or not 2 <= args.horizon <= 4:
+        parser.error("Threshold must be in [0,1]; scenario limit in [1,30]; horizon in [2,4].")
     start = perf_counter()
     torch.set_num_threads(1)
+    args.candidate = args.candidate or (
+        ROOT / "results/kaggle/learning_rate_comparison_20261104_185320_475817Z/best_candidate.npy"
+        if args.teacher == "lookahead" else BASELINES / "baseline_6_649377.npy"
+    )
     candidate = np.load(args.candidate, allow_pickle=False)
     rover = Rover(candidate.copy())
-    output = args.output or RESULTS / ("teacher_masks_" + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%fZ"))
+    prefix = "lookahead_masks_" if args.teacher == "lookahead" else "teacher_masks_"
+    output = args.output or RESULTS / (prefix + datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%fZ"))
     output.mkdir(parents=True, exist_ok=False)
     np.save(output / "source_candidate.npy", candidate)
     patches, factors, rows, scenarios = [], [], [], []
-    print("Recording all four masks on direct predictive-teacher journeys.", flush=True)
+    print(f"Recording all four masks on {args.teacher} teacher journeys.", flush=True)
     print("Source:", args.candidate, flush=True)
     print("Results:", output, flush=True)
+    route_record = Record()
     for map_index, map_scenarios in enumerate(SCENARIO_POSITIONS):
         for scenario_index in range(len(map_scenarios)):
             if len(scenarios) >= args.scenario_limit:
                 break
-            result = record_scenario(rover, map_index, scenario_index, patches, factors, rows)
+            result = record_scenario(rover, map_index, scenario_index, patches, factors, rows,
+                                     args.teacher, args.horizon, route_record)
+            scenario_rows = rows[-result["movement_steps"]:]
+            result["mean_active_speed_factor"] = float(np.mean([r["active_speed_factor"] for r in scenario_rows]))
+            result["mean_best_speed_factor"] = float(np.mean([r["best_speed_factor"] for r in scenario_rows]))
+            result["poor_matching_steps"] = sum(r["best_speed_factor"] < args.poor_threshold for r in scenario_rows)
+            result["poor_matching_while_aligned_steps"] = sum(
+                r["best_speed_factor"] < args.poor_threshold and abs(r["heading_error_degrees"]) <= 15
+                for r in scenario_rows)
+            result["cooldown_with_speed_gap_steps"] = sum(
+                r["cooldown_before_command"] > 0 and r["available_speed_gap"] > 0.05 for r in scenario_rows)
+            result["large_heading_error_steps"] = sum(abs(r["heading_error_degrees"]) > 45 for r in scenario_rows)
             scenarios.append(result)
             print(f"Map {result['map']}, scenario {result['scenario']} | "
                   f"{result['movement_steps']} patches | fitness {result['fitness']:.6f} | "
@@ -165,6 +193,9 @@ def main():
     write_csv(output / "steps.csv", rows)
     write_csv(output / "weakest_patches.csv", [rows[i] for i in order[:min(100, len(rows))]])
     write_csv(output / "scenario_scores.csv", scenarios)
+    contribution = analyze_contribution(factors)
+    write_csv(output / "mask_contribution.csv", contribution)
+    (output / "routes.json").write_text(json.dumps(route_record.data, default=lambda value: value.item()), encoding="utf-8")
     tied_best = np.isclose(factors, best[:, None], rtol=0, atol=1e-7)
     first_best = factors.argmax(axis=1)
     per_mode = [{
@@ -177,6 +208,7 @@ def main():
     write_csv(output / "mask_usage.csv", per_mode)
     summary = {
         "source_candidate": str(args.candidate.resolve()),
+        "teacher": args.teacher, "lookahead_horizon": args.horizon if args.teacher == "lookahead" else None,
         "scenarios": len(scenarios), "patches": len(rows),
         "teacher_fitness": float(np.mean([s["fitness"] for s in scenarios])),
         "collected": sum(s["collected"] for s in scenarios),
@@ -187,11 +219,18 @@ def main():
         "patches_below_threshold_even_with_best_mask": int((best < args.poor_threshold).sum()),
         "best_speed_quantiles": {str(q): float(np.quantile(best, q)) for q in [0, 0.1, 0.5, 0.9, 1]},
         "mask_usage": per_mode,
+        "mask_contribution": contribution,
+        "least_average_contribution_mode": min(contribution, key=lambda row: row["mean_removal_loss"])["mask"],
+        "poor_matching_while_aligned_steps": sum(s["poor_matching_while_aligned_steps"] for s in scenarios),
+        "cooldown_with_speed_gap_steps": sum(s["cooldown_with_speed_gap_steps"] for s in scenarios),
+        "large_heading_error_steps": sum(s["large_heading_error_steps"] for s in scenarios),
         "torch_version": str(torch.__version__), "numpy_version": np.__version__,
         "minutes": (perf_counter()-start)/60,
-        "note": "Direct teacher diagnostic. Per-step frequencies weight slow/long journeys more heavily. "
+        "note": "Teacher diagnostic, not a trained NN. Per-step frequencies weight slow/long journeys more heavily. "
                 "Unused on these routes does not mean useless elsewhere. Available gap ignores morph cooldown. "
-                "Movement uses the pre-switch mode; no masks or controller weights were changed.",
+                "Movement uses the pre-switch mode; no masks or controller weights were changed. "
+                "Diagnostic thresholds (15-degree alignment, 45-degree heading error, 0.05 speed gap) are descriptive; "
+                "categories can overlap and do not establish causes or recoverable time.",
     }
     plot_weakest(output, patches, factors, rows, order)
     summary["minutes"] = (perf_counter()-start)/60

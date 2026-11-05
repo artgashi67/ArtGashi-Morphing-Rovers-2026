@@ -14,23 +14,25 @@ evidence behind each decision.
 [[01 - How to use these notes|How this works]] · [[Project map.canvas|Visual map]] · [[02 - Learning questions|My questions]]
 
 > [!success] Current milestone
-> Learning rate **0.0001** improved the saved network from **3.5567 to 3.3809 on Kaggle**,
-> with sample collections rising from **15/30 to 18/30**.
-> [[15 - Learning rate comparison|Open the comparison and evidence]].
+> Mask tuning on the new-route recordings improved actual-network fitness from
+> **3.380891 to 3.350656 locally**, with collections rising from
+> **18/30 to 19/30**.
+> [[20 - Retune mask 2 on lookahead routes|Open the paired comparison]].
 
 > [!important] Saved network vs direct teacher
-> Our best tested saved network scores **3.380890 on Kaggle**, collecting **18/30**.
+> Our best tested saved network scores **3.350656 locally**, collecting **19/30**.
 > The direct teacher scored **2.361953 locally**, collecting **27/30**.
 > The teacher's commands were supplied directly; that score is a diagnostic,
 > not an exported neural-network result. See [[09 - Predictive teacher validation]].
 
 ## Right now
-[[15 - Learning rate comparison|Keep the 0.0001 winner]]. Its fitness improves by 4.94%.
-All four tested rates used identical starting weights and recorded examples;
-the 0.001 result came from the earlier Round 2 job.
-
-Lower copying error did not reliably mean better driving. Select checkpoints by
-fresh-journey fitness and retain their matching example datasets.
+[[21 - Larger-view waypoint teacher|Full larger-view teacher comparison]].
+The waypoint method is rejected: Kaggle fitness **2.111872 vs 1.738586**,
+with both collecting 28/30. It worsens 29 scenarios and improves one, while
+taking 5.83 times as much computation. Inspect planner/follower behavior on
+one costly journey before proposing another route-planning change.
+The saved network remains **3.350656 / 19 samples** and the established lookahead
+teacher remains **1.738586 / 28 samples**. No new network was trained.
 
 ## Experiment register
 This table reads the properties at the top of the experiment notes.
@@ -62,6 +64,14 @@ This table reads the properties at the top of the experiment notes.
 | Mask coverage | All four forms contribute; record terrain where even the best form is slow | [[16 - Terrain coverage of existing masks]] |
 
 | Average terrain mask | Averaging difficult patches improved matching but worsened journeys; retain original | [[17 - Average difficult terrain for mask 2]] |
+
+| Masks vs routes | Local lookahead improves the teacher; keep network results separate | [[18 - Compare mask updates and route lookahead]] |
+
+| New-route diagnostics | Recalculate mask contribution on lookahead routes; identify slow aligned sections | [[19 - Mask bottlenecks on lookahead routes]] |
+
+| New-route mask trial | Repeat small mask updates using the lookahead recordings; verify full missions | [[20 - Retune mask 2 on lookahead routes]] |
+
+| Larger local road | Reject waypoints: 2.111872 vs 1.738586, both 28 samples; retain four-step teacher | [[21 - Larger-view waypoint teacher]] |
 
 ## Understand the pieces
 - [[Chromosome and output layer]] — which numbers define the design?

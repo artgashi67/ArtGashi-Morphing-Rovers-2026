@@ -1,0 +1,50 @@
+{
+  "archive_sha256": "6e88d518239e1a2da2e9bea4a8d66843d989b259030292f336e4623dd53f13f4",
+  "zip_integrity_passed": true,
+  "all_30_unique_cases_per_policy": true,
+  "summary_means_and_counts_match_csv": true,
+  "source_candidate_matches_local_teacher_reference": true,
+  "route_arrays_finite_and_aligned": true,
+  "movement_and_turn_limits_passed": true,
+  "maximum_movement": {
+    "lookahead": 10.962471716614866,
+    "waypoints": 10.93322428371739
+  },
+  "maximum_turn_degrees": {
+    "lookahead": 45.00001525878906,
+    "waypoints": 45.000030517578125
+  },
+  "total_movement_steps": {
+    "lookahead": 7409,
+    "waypoints": 8615
+  },
+  "scenarios_improved": 1,
+  "scenarios_worsened": 29,
+  "scenarios_unchanged": 0,
+  "fitness_increase_percent": 21.4706849891255,
+  "compute_time_ratio": 5.832988958480108,
+  "average_controller_calls_per_plan": 3.5525773195876287,
+  "missed_cases": {
+    "lookahead": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "waypoints": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "interpretation": "Retain four-step teacher. Results concern these 30 challenge scenarios; no network was trained."
+}

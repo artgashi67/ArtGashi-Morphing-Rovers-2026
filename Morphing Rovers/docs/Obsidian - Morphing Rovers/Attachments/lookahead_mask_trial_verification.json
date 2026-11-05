@@ -1,0 +1,7 @@
+{
+  "all_120_scores_and_collection_counts_verified": true,
+  "unchanged_lookahead_trajectories_match_recording_exactly": true,
+  "proposal_changes_only_mask2": true,
+  "source_candidate_unchanged": true,
+  "teacher_and_network_retained_separately": true
+}

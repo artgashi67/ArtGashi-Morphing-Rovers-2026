@@ -1,0 +1,35 @@
+{
+  "scenario_count": 30,
+  "source_candidate": "/kaggle/input/datasets/artgashi/rover-waypoint-teacher/results/masks/mask2_lookahead_updates_20261105_171752_582126Z/best_teacher_candidate.npy",
+  "reference_cached": false,
+  "reference_run": "/kaggle/input/datasets/artgashi/rover-waypoint-teacher/results/masks/mask2_lookahead_updates_20261105_171752_582126Z",
+  "replan_steps": 6,
+  "grid_spacing": 8,
+  "grid_shape": [
+    9,
+    9
+  ],
+  "timing": {
+    "lookahead_seconds": 152.252326718,
+    "waypoints_seconds": 888.086140649
+  },
+  "policies": {
+    "lookahead": {
+      "fitness": 1.738585682710012,
+      "collected": 28
+    },
+    "waypoints": {
+      "fitness": 2.1118719379107156,
+      "collected": 28
+    }
+  },
+  "torch_version": "2.11.0+cpu",
+  "numpy_version": "2.1.3",
+  "waypoint_plans": 2425,
+  "waypoint_controller_calls": 8615,
+  "planning_failures": 0,
+  "near_target_fallbacks": 83,
+  "winner": "lookahead",
+  "note": "Teacher diagnostics only; no weights or masks changed and no imitation training performed. Grid costs and turning penalties are approximations, with a fixed post-command form during each plan. Four-step steering is used near the target or when planning fails. All terrain samples come from the current view. Same challenge scenarios, not unseen validation. A partial run is only a pilot.",
+  "minutes": 19.0739471786
+}

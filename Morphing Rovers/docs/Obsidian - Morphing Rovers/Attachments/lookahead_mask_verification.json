@@ -1,0 +1,6 @@
+{
+  "all_30_scores_and_collections_match_prior_lookahead": true,
+  "complete_trajectories_match_prior_lookahead_exactly": true,
+  "source_candidate_unchanged": true,
+  "recorded_arrays_shapes_and_finiteness_verified": true
+}

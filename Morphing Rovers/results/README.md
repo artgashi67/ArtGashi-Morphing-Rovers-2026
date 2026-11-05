@@ -16,5 +16,5 @@ retain their original recorded paths and settings; see `docs/guides/file_moves.t
 when locating a moved run.
 
 The latest best network is in
-`kaggle/learning_rate_comparison_20261104_185320_475817Z/best_candidate.npy`.
+`masks/mask2_lookahead_updates_20261105_171752_582126Z/best_network_candidate.npy`.
 The project's main README explains which candidates and recordings to use.

@@ -3,6 +3,7 @@
 This reuses recorded speed factors; it does not rerun journeys or change masks.
 """
 
+import argparse
 import csv
 import sys
 from pathlib import Path
@@ -14,14 +15,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _paths import MASK_RESULTS as RESULTS
 
 
-def main():
-    start = perf_counter()
-    recording = RESULTS / "teacher_masks_20261104_223151_305122Z"
-
-    with np.load(recording / "terrain_patches.npz", allow_pickle=False) as data:
-        # Each row is one terrain patch; each column is one mask's speed factor.
-        speed_factors = data["speed_factors"]
-
+def analyze_contribution(speed_factors):
+    """Return each mask's removal loss on the same collection of patches."""
     if speed_factors.ndim != 2 or speed_factors.shape[1] != 4:
         raise ValueError("Expected four mask speed factors per terrain patch.")
     if len(speed_factors) == 0 or not np.isfinite(speed_factors).all():
@@ -50,6 +45,21 @@ def main():
             "patches_with_loss_above_1e_7": int((loss_per_patch > 1e-7).sum()),
         }
         results.append(row)
+
+    return results
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--recording", type=Path,
+                        default=RESULTS / "teacher_masks_20261104_223151_305122Z")
+    args = parser.parse_args()
+    start = perf_counter()
+    recording = args.recording
+    with np.load(recording / "terrain_patches.npz", allow_pickle=False) as data:
+        speed_factors = data["speed_factors"]
+    results = analyze_contribution(speed_factors)
+    best_with_all = speed_factors.max(axis=1)
 
     print(f"Recorded patches: {len(speed_factors):,}")
     print(f"Average best speed with all four masks: {best_with_all.mean():.6f}")

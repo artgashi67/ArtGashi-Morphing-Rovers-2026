@@ -1,0 +1,93 @@
+{
+  "source_candidate": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\kaggle\\learning_rate_comparison_20261104_185320_475817Z\\best_candidate.npy",
+  "teacher": "lookahead",
+  "lookahead_horizon": 4,
+  "scenarios": 30,
+  "patches": 7409,
+  "teacher_fitness": 1.7385856906572978,
+  "collected": 28,
+  "mean_active_speed_factor": 0.6472645998001099,
+  "mean_best_available_speed_factor": 0.6766846776008606,
+  "mean_available_speed_gap": 0.02942013181746006,
+  "poor_threshold": 0.5,
+  "patches_below_threshold_even_with_best_mask": 2379,
+  "best_speed_quantiles": {
+    "0": 0.12676316499710083,
+    "0.1": 0.2273811250925064,
+    "0.5": 0.7845319509506226,
+    "0.9": 0.9884949922561646,
+    "1": 0.9965769648551941
+  },
+  "mask_usage": [
+    {
+      "mode": 0,
+      "movement_steps": 2417,
+      "best_steps_first_on_tie": 2646,
+      "best_steps_including_ties": 2646,
+      "mean_speed_factor_on_all_patches": 0.5812346339225769
+    },
+    {
+      "mode": 1,
+      "movement_steps": 2162,
+      "best_steps_first_on_tie": 1971,
+      "best_steps_including_ties": 1971,
+      "mean_speed_factor_on_all_patches": 0.6331474781036377
+    },
+    {
+      "mode": 2,
+      "movement_steps": 1583,
+      "best_steps_first_on_tie": 1657,
+      "best_steps_including_ties": 1657,
+      "mean_speed_factor_on_all_patches": 0.6001086831092834
+    },
+    {
+      "mode": 3,
+      "movement_steps": 1247,
+      "best_steps_first_on_tie": 1135,
+      "best_steps_including_ties": 1135,
+      "mean_speed_factor_on_all_patches": 0.5969635248184204
+    }
+  ],
+  "mask_contribution": [
+    {
+      "mask": 0,
+      "mean_individual_speed_factor": 0.5812346339225769,
+      "mean_best_speed_without_mask": 0.6474384069442749,
+      "mean_removal_loss": 0.029246320948004723,
+      "maximum_removal_loss": 0.3016430735588074,
+      "patches_with_loss_above_1e_7": 2646
+    },
+    {
+      "mask": 1,
+      "mean_individual_speed_factor": 0.6331474781036377,
+      "mean_best_speed_without_mask": 0.6687058806419373,
+      "mean_removal_loss": 0.007978809997439384,
+      "maximum_removal_loss": 0.139129638671875,
+      "patches_with_loss_above_1e_7": 1971
+    },
+    {
+      "mask": 2,
+      "mean_individual_speed_factor": 0.6001086831092834,
+      "mean_best_speed_without_mask": 0.6744253635406494,
+      "mean_removal_loss": 0.0022593135945498943,
+      "maximum_removal_loss": 0.06966203451156616,
+      "patches_with_loss_above_1e_7": 1657
+    },
+    {
+      "mask": 3,
+      "mean_individual_speed_factor": 0.5969635248184204,
+      "mean_best_speed_without_mask": 0.6738229990005493,
+      "mean_removal_loss": 0.0028617435600608587,
+      "maximum_removal_loss": 0.07401514053344727,
+      "patches_with_loss_above_1e_7": 1135
+    }
+  ],
+  "least_average_contribution_mode": 2,
+  "poor_matching_while_aligned_steps": 1307,
+  "cooldown_with_speed_gap_steps": 1090,
+  "large_heading_error_steps": 633,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "minutes": 2.527947975000037,
+  "note": "Teacher diagnostic, not a trained NN. Per-step frequencies weight slow/long journeys more heavily. Unused on these routes does not mean useless elsewhere. Available gap ignores morph cooldown. Movement uses the pre-switch mode; no masks or controller weights were changed. Diagnostic thresholds (15-degree alignment, 45-degree heading error, 0.05 speed gap) are descriptive; categories can overlap and do not establish causes or recoverable time."
+}

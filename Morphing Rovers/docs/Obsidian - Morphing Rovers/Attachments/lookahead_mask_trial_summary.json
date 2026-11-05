@@ -1,0 +1,47 @@
+{
+  "candidate": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\kaggle\\learning_rate_comparison_20261104_185320_475817Z\\best_candidate.npy",
+  "scenario_count": 30,
+  "mask_search": {
+    "trials": 16,
+    "amount": 0.05,
+    "accepted_updates": 4,
+    "original_patch_score": 0.6766846776008606,
+    "proposed_patch_score": 0.6987644305136188,
+    "note": "Patch-screen acceptance only. Full-journey fitness decides whether to retain the design."
+  },
+  "lookahead_horizon": 4,
+  "reference_teacher": "lookahead",
+  "recording": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\masks\\lookahead_masks_20261105_170833_781606Z",
+  "arms": {
+    "original_teacher": {
+      "fitness": 1.7385856906572978,
+      "collected": 28,
+      "seconds": 130.1212719999894
+    },
+    "mask_teacher": {
+      "fitness": 1.7831065694491068,
+      "collected": 28,
+      "seconds": 152.05877940001665
+    },
+    "original_network": {
+      "fitness": 3.380890703201294,
+      "collected": 18,
+      "seconds": 29.530416299996432
+    },
+    "mask_network": {
+      "fitness": 3.3506561795870464,
+      "collected": 19,
+      "seconds": 25.91401829998358
+    }
+  },
+  "note": "In lookahead-reference mode, only masks change; the lookahead steering algorithm and settings stay fixed. Actual paths can change because changed speeds affect planning and later states. In direct-reference mode, teacher arms change only masks OR steering. Local planner has no access to terrain outside the current 89x89 view; future morph requests are held constant during its forecast. Route teacher is NOT an exported NN. These are the same challenge scenarios, not unseen validation; one setting per method.",
+  "teacher_fitness_improvements": {
+    "mask_teacher": -0.04452087879180899
+  },
+  "promising_teacher_direction": "neither in this test",
+  "retained_network": "modified mask",
+  "minutes": 6.908786263333362,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "retained_teacher_masks": "original masks"
+}

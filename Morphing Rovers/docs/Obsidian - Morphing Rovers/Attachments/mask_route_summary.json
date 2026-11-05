@@ -1,0 +1,50 @@
+{
+  "candidate": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\kaggle\\learning_rate_comparison_20261104_185320_475817Z\\best_candidate.npy",
+  "scenario_count": 30,
+  "mask_search": {
+    "trials": 16,
+    "amount": 0.05,
+    "accepted_updates": 14,
+    "original_patch_score": 0.48413416743278503,
+    "proposed_patch_score": 0.5378225299245006,
+    "note": "Patch-screen acceptance only. Full-journey fitness decides whether to retain the design."
+  },
+  "lookahead_horizon": 4,
+  "arms": {
+    "original_teacher": {
+      "fitness": 2.3619526505470274,
+      "collected": 27,
+      "seconds": 43.65481670000008
+    },
+    "mask_teacher": {
+      "fitness": 2.4039370894432066,
+      "collected": 26,
+      "seconds": 37.18760450000991
+    },
+    "route_teacher": {
+      "fitness": 1.7385856906572978,
+      "collected": 28,
+      "seconds": 154.18393289999221
+    },
+    "original_network": {
+      "fitness": 3.380890703201294,
+      "collected": 18,
+      "seconds": 25.613681899994845
+    },
+    "mask_network": {
+      "fitness": 3.467110478878021,
+      "collected": 14,
+      "seconds": 26.121577300014906
+    }
+  },
+  "note": "Teacher arms share a common reference and change only masks OR steering. Local planner has no access to terrain outside the current 89x89 view; future morph requests are held constant during its forecast. Route teacher is NOT an exported NN. These are the same challenge scenarios, not unseen validation; one setting per method.",
+  "teacher_fitness_improvements": {
+    "mask_teacher": -0.0419844388961792,
+    "route_teacher": 0.6233669598897296
+  },
+  "promising_teacher_direction": "route_teacher",
+  "retained_network": "original network",
+  "minutes": 6.998809728333436,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4"
+}

@@ -12,7 +12,12 @@ rover_own_journey_round2.zip
 rover_learning_rate_comparison.zip
 Morphing Rovers/results/predictive/learning_rate_comparison*/
 Morphing Rovers/results/masks/teacher_masks_*/
+Morphing Rovers/results/masks/lookahead_masks_*/
+Morphing Rovers/results/masks/mask2_lookahead_updates_*/
 Morphing Rovers/results/masks/mask2_average_*/
+Morphing Rovers/results/teacher/mask_vs_route_*/
+Morphing Rovers/results/teacher/waypoint_comparison_*/
+rover_waypoint_teacher.zip
 Morphing Rovers/results/predictive/predictive_own_journeys_*/
 Morphing Rovers/results/predictive/predictive_comparison_*/
 Morphing Rovers/results/predictive/predictive_all*/

@@ -9,7 +9,9 @@ training live together in **`searches/predictive/`**.
 
 | Task | Open this file |
 |---|---|
-| Record terrain and compare masks | `searches/masks/inspect_teacher_masks.py` |
+| Compare four-step and larger-view teachers | `searches/diagnostics/compare_waypoint_teachers.py` |
+| Compare mask changes and terrain-aware routes | `searches/diagnostics/compare_masks_and_routes.py` |
+| Record terrain and compare masks | `searches/masks/inspect_teacher_masks.py` (use `--teacher lookahead` for current routes) |
 | Measure each mask's unique contribution | `searches/masks/inspect_mask_contribution.py` |
 | Test the average-terrain mask | `searches/masks/test_mask2_average_terrain.py` |
 | Test direct teacher steering | `searches/predictive/test_predictive_teacher.py` |
@@ -65,16 +67,31 @@ contains the external repository we examined.
 The best tested saved network is in:
 
 ```text
-results/kaggle/learning_rate_comparison_20261104_185320_475817Z/best_candidate.npy
+results/masks/mask2_lookahead_updates_20261105_171752_582126Z/best_network_candidate.npy
 ```
 
-Its Kaggle fitness is **3.380890**, with **18/30 collections**. The matching
-accumulated examples are `training_examples.npz` in that same run folder.
-The older `results/output/best_candidate.npy` belongs to the earlier random
-search; it is not the latest imitation-training winner.
+Its local fitness is **3.350656**, with **19/30 collections**.
+This changes only mask 2 from the earlier 3.380890 checkpoint; network weights
+stay unchanged. The original is reevaluated locally in the same run for comparison.
+No new training-example dataset was collected for this mask change. Earlier
+accumulated examples remain in
+`results/kaggle/learning_rate_comparison_20261104_185320_475817Z/training_examples.npz`.
+
+The lookahead teacher separately retains the original masks at fitness 1.738586.
+Its retained input candidate is `best_teacher_candidate.npy` in the new run.
+That teacher score is not an exported-network result. Fixed-reference experiments
+retain their explicit original checkpoint defaults for reproducibility.
+
+The larger-view waypoint teacher was tested on all 30 cases on Kaggle and
+rejected: fitness **2.111872 vs 1.738586** for four-step lookahead, both with
+28 collections. It improved one scenario and worsened 29. Evidence and plots
+are in `results/kaggle/waypoint_comparison_20261105_174918_833383Z/`; see
+`docs/guides/waypoint_teacher.md`. No network was trained in that comparison.
 
 Current mask evidence:
 
+- `results/masks/lookahead_masks_20261105_170833_781606Z/`: current lookahead-route
+  terrain, mask contributions, and slow/aligned-section diagnostics.
 - `results/masks/teacher_masks_20261104_223151_305122Z/`: terrain patches, mask
   usage, contribution report, and weakest-patch picture.
 - `results/masks/mask2_average_20261105_162813_934248Z/`: average-terrain trial,

@@ -1,0 +1,35 @@
+{
+  "scenario_count": 1,
+  "source_candidate": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\masks\\mask2_lookahead_updates_20261105_171752_582126Z\\best_teacher_candidate.npy",
+  "reference_cached": true,
+  "reference_run": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\masks\\mask2_lookahead_updates_20261105_171752_582126Z",
+  "replan_steps": 6,
+  "grid_spacing": 8,
+  "grid_shape": [
+    9,
+    9
+  ],
+  "timing": {
+    "lookahead_seconds": null,
+    "waypoints_seconds": 31.5226145000197
+  },
+  "policies": {
+    "lookahead": {
+      "fitness": 1.8792551755905151,
+      "collected": 1
+    },
+    "waypoints": {
+      "fitness": 2.016059160232544,
+      "collected": 1
+    }
+  },
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "waypoint_plans": 86,
+  "waypoint_controller_calls": 281,
+  "planning_failures": 0,
+  "near_target_fallbacks": 2,
+  "winner": "lookahead",
+  "note": "Teacher diagnostics only; no weights or masks changed and no imitation training performed. Grid costs and turning penalties are approximations, with a fixed post-command form during each plan. Four-step steering is used near the target or when planning fails. All terrain samples come from the current view. Same challenge scenarios, not unseen validation. A partial run is only a pilot.",
+  "minutes": 0.5831993816662968
+}

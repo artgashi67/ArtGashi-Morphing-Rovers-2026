@@ -44,6 +44,22 @@ A fresh journey uses the full controller to compute new commands at every step.
 
 See [[08 - Single-scenario imitation]] for why we check both.
 
+## Learning a planning teacher
+A road planner can choose waypoints and turn them into a recommended steering
+command. That command becomes the target for one training example; the road
+itself is not added as another controller input.
+
+For example, network prediction `+0.2` and teacher target `-0.5` give squared
+error `0.49`. Backpropagation computes gradients of that error through the
+network, and Adam updates its parameters. The teacher is removed when evaluating
+the student driving by itself.
+
+So far we train only 40 steering weights and one bias. The preceding network
+produces fixed features; those features may not be rich enough to reproduce a
+more complicated planner. Improving the teacher and learning its behavior are
+two distinct experiments. For a stateful waypoint teacher, reset its route plan
+for each journey when collecting labels.
+
 ## Explain it yourself
 > [!question]- Does backward change the weights?
 > It calculates gradients. The optimizer's step changes the weights.
