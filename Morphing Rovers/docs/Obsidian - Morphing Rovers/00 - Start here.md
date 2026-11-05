@@ -14,23 +14,23 @@ evidence behind each decision.
 [[01 - How to use these notes|How this works]] · [[Project map.canvas|Visual map]] · [[02 - Learning questions|My questions]]
 
 > [!success] Current milestone
-> Direct predictive steering improved all 30 scenarios:
-> **6.6494 → 2.3620**, with **27/30 samples collected**.
-> [[09 - Predictive teacher validation|Open the evidence and route plots]].
+> Learning rate **0.0001** improved the saved network from **3.5567 to 3.3809 on Kaggle**,
+> with sample collections rising from **15/30 to 18/30**.
+> [[15 - Learning rate comparison|Open the comparison and evidence]].
 
 > [!important] Saved network vs direct teacher
-> The fixed baseline is **6.649377 locally** and about **6.641085 on Kaggle**.
-> All-scenario imitation produced a saved network scoring **6.257537 on Kaggle**.
-> One own-journey aggregation round improved the student locally from
-> **6.251583 to 5.106116**, collecting **7/30 samples**.
-> The 1,000-epoch student is now our best tested network: **4.999583 on Kaggle**,
-> **5.005036 locally**, collecting **8/30 samples**.
-> **2.361953** belongs to direct teacher steering, evaluated locally.
+> Our best tested saved network scores **3.380890 on Kaggle**, collecting **18/30**.
+> The direct teacher scored **2.361953 locally**, collecting **27/30**.
+> The teacher's commands were supplied directly; that score is a diagnostic,
+> not an exported neural-network result. See [[09 - Predictive teacher validation]].
 
 ## Right now
-[[12 - Thousand-epoch imitation|Review the 1,000-epoch result and local comparison]].
-The proposed next step is collecting own-journey examples from this stronger
-student, then testing another aggregation round.
+[[15 - Learning rate comparison|Keep the 0.0001 winner]]. Its fitness improves by 4.94%.
+All four tested rates used identical starting weights and recorded examples;
+the 0.001 result came from the earlier Round 2 job.
+
+Lower copying error did not reliably mean better driving. Select checkpoints by
+fresh-journey fitness and retain their matching example datasets.
 
 ## Experiment register
 This table reads the properties at the top of the experiment notes.
@@ -55,6 +55,11 @@ This table reads the properties at the top of the experiment notes.
 | Current | All-scenario training improved fitness by 5.8 percent; room remains | [[10 - All-scenario imitation]] |
 | Own journeys | Aggregate old and student examples, then train again: local fitness 5.106116 | [[11 - Own-journey aggregation]] |
 | Longer training | 1,000 epochs: Kaggle 4.999583; local 5.005036; 8 samples | [[12 - Thousand-epoch imitation]] |
+| Two-method comparison | Own-journey training wins: 3.556707 and 15 samples | [[13 - Compare longer training and own journeys]] |
+| Next round | Copying improved but mission fitness worsened; keep 3.556707 | [[14 - Own Journey Round 2]] |
+| Learning rates | 0.0001 wins: 3.380890 and 18 samples; lower copying loss alone does not win | [[15 - Learning rate comparison]] |
+
+| Mask coverage | All four forms contribute; record terrain where even the best form is slow | [[16 - Terrain coverage of existing masks]] |
 
 ## Understand the pieces
 - [[Chromosome and output layer]] — which numbers define the design?

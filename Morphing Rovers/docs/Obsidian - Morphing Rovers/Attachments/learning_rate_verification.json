@@ -1,0 +1,8 @@
+{
+  "scenario_means_and_counts_verified": true,
+  "winner_matches_saved_candidate": true,
+  "chromosome_roundtrip_exact": true,
+  "only_steering_output_changed": true,
+  "round2_starting_weights_and_examples_byte_identical": true,
+  "note": "Verified saved artifacts; full simulator evaluations were not rerun locally."
+}

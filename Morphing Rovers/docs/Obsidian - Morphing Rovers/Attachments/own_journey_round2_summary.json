@@ -1,0 +1,31 @@
+{
+  "starting_fitness": 3.5567068537076314,
+  "updated_fitness": 3.764608363310496,
+  "best_fitness": 3.5567068537076314,
+  "decision": "keep starting student",
+  "starting_collected": 15,
+  "updated_collected": 15,
+  "scenarios_improved": 17,
+  "scenarios_worsened": 13,
+  "old_examples": 23655,
+  "new_examples": 11891,
+  "combined_examples": 35546,
+  "additional_epochs": 1000,
+  "learning_rate": 0.001,
+  "previous_run": "/kaggle/input/datasets/artgashi/rover-own-journey-round2/checkpoint",
+  "source_candidate": "/kaggle/input/datasets/artgashi/rover-own-journey-round2/checkpoint/best_candidate.npy",
+  "before_training": {
+    "command_mse": 0.3196886479854584,
+    "command_mae": 0.445142537355423,
+    "turn_mae_degrees": 20.031414180994034
+  },
+  "after_training": {
+    "command_mse": 0.2820144593715668,
+    "command_mae": 0.4128531217575073,
+    "turn_mae_degrees": 18.57839047908783
+  },
+  "minutes": 1.117502510033333,
+  "torch_version": "2.11.0+cpu",
+  "numpy_version": "2.1.3",
+  "note": "One aggregation round plus additional training. Copying errors use the combined training examples; fitness uses fresh journeys on the same 30 challenge scenarios, not unseen maps."
+}

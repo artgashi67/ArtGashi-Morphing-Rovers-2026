@@ -1,0 +1,46 @@
+{
+  "old_examples": {
+    "before": {
+      "raw_mse": 0.27748042345046997,
+      "command_mse": 0.2693936228752136,
+      "turn_mae_degrees": 17.932479679584503
+    },
+    "after": {
+      "raw_mse": 0.2560528814792633,
+      "command_mse": 0.2476789355278015,
+      "turn_mae_degrees": 16.92524179816246
+    }
+  },
+  "new_examples": {
+    "before": {
+      "raw_mse": 0.42130589485168457,
+      "command_mse": 0.4197414517402649,
+      "turn_mae_degrees": 24.206863939762115
+    },
+    "after": {
+      "raw_mse": 0.3515370786190033,
+      "command_mse": 0.3503187894821167,
+      "turn_mae_degrees": 21.867042928934097
+    }
+  },
+  "lost_collections": [
+    [
+      3,
+      2
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "new_collections": [
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      4
+    ]
+  ]
+}

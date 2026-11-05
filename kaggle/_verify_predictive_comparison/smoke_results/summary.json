@@ -1,0 +1,72 @@
+{
+  "starting_fitness": 3.9757864475250244,
+  "starting_collected": 0,
+  "scenario_count": 1,
+  "source_candidate": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\kaggle\\_verify_predictive_comparison\\checkpoint\\best_candidate.npy",
+  "old_examples": 10629,
+  "new_examples": 500,
+  "additional_epochs_per_method": 2,
+  "learning_rate": 0.001,
+  "methods": {
+    "longer_training": {
+      "fitness": 4.34529447555542,
+      "samples_collected": 0,
+      "scenarios_improved": 0,
+      "scenarios_worsened": 1,
+      "training_examples": 10629,
+      "before_training": {
+        "command_mse": 0.21633656322956085,
+        "command_mae": 0.3037433922290802,
+        "turn_mae_degrees": 13.668452650308609
+      },
+      "after_training": {
+        "command_mse": 0.21567009389400482,
+        "command_mae": 0.3030882179737091,
+        "turn_mae_degrees": 13.63896980881691
+      },
+      "copying_on_old_examples": {
+        "command_mse": 0.21567009389400482,
+        "command_mae": 0.3030882179737091,
+        "turn_mae_degrees": 13.63896980881691
+      },
+      "copying_on_student_examples": {
+        "command_mse": 0.6083576083183289,
+        "command_mae": 0.6961208581924438,
+        "turn_mae_degrees": 31.32543861865997
+      }
+    },
+    "own_journeys": {
+      "fitness": 4.370049953460693,
+      "samples_collected": 0,
+      "scenarios_improved": 0,
+      "scenarios_worsened": 1,
+      "training_examples": 11129,
+      "before_training": {
+        "command_mse": 0.23389117419719696,
+        "command_mae": 0.32133814692497253,
+        "turn_mae_degrees": 14.460216611623766
+      },
+      "after_training": {
+        "command_mse": 0.23517701029777527,
+        "command_mae": 0.33479979634284973,
+        "turn_mae_degrees": 15.06599083542824
+      },
+      "copying_on_old_examples": {
+        "command_mse": 0.21941953897476196,
+        "command_mae": 0.3188309967517853,
+        "turn_mae_degrees": 14.347394853830338
+      },
+      "copying_on_student_examples": {
+        "command_mse": 0.570149302482605,
+        "command_mae": 0.674264669418335,
+        "turn_mae_degrees": 30.341910123825073
+      }
+    }
+  },
+  "note": "Same starting weights, CPU settings, learning rate and additional optimizer-step count. Each method uses a fresh Adam optimizer. Method B has more examples per step; this is not an equal-data or equal-runtime comparison.",
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "winner": "starting_student",
+  "best_fitness": 3.9757864475250244,
+  "minutes": 0.07705298166692956
+}

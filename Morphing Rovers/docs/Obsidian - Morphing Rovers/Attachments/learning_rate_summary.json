@@ -1,0 +1,104 @@
+{
+  "starting_fitness": 3.5567068537076314,
+  "starting_collected": 15,
+  "scenario_count": 30,
+  "source_candidate": "/kaggle/input/datasets/artgashi/rover-learning-rate-comparison2/checkpoint/best_candidate.npy",
+  "old_examples": 23655,
+  "new_examples": 11891,
+  "combined_examples": 35546,
+  "additional_epochs_per_rate": 1000,
+  "learning_rates": [
+    0.0001,
+    0.0003,
+    0.003
+  ],
+  "trials": {
+    "lr_0_0001": {
+      "learning_rate": 0.0001,
+      "fitness": 3.3808900276819864,
+      "samples_collected": 18,
+      "scenarios_improved": 15,
+      "scenarios_worsened": 14,
+      "before_training": {
+        "command_mse": 0.3196886479854584,
+        "command_mae": 0.445142537355423,
+        "turn_mae_degrees": 20.031414180994034
+      },
+      "after_training": {
+        "command_mse": 0.3092605769634247,
+        "command_mae": 0.44018736481666565,
+        "turn_mae_degrees": 19.808431416749954
+      },
+      "copying_on_old_examples": {
+        "command_mse": 0.2690817415714264,
+        "command_mae": 0.4013463854789734,
+        "turn_mae_degrees": 18.060587346553802
+      },
+      "copying_on_new_examples": {
+        "command_mse": 0.38918909430503845,
+        "command_mae": 0.5174545049667358,
+        "turn_mae_degrees": 23.285452723503113
+      }
+    },
+    "lr_0_0003": {
+      "learning_rate": 0.0003,
+      "fitness": 4.503269934654236,
+      "samples_collected": 16,
+      "scenarios_improved": 15,
+      "scenarios_worsened": 15,
+      "before_training": {
+        "command_mse": 0.3196886479854584,
+        "command_mae": 0.445142537355423,
+        "turn_mae_degrees": 20.031414180994034
+      },
+      "after_training": {
+        "command_mse": 0.29871004819869995,
+        "command_mae": 0.4307120442390442,
+        "turn_mae_degrees": 19.38204199075699
+      },
+      "copying_on_old_examples": {
+        "command_mse": 0.26138025522232056,
+        "command_mae": 0.3933873176574707,
+        "turn_mae_degrees": 17.70242929458618
+      },
+      "copying_on_new_examples": {
+        "command_mse": 0.37297093868255615,
+        "command_mae": 0.5049628019332886,
+        "turn_mae_degrees": 22.72332608699799
+      }
+    },
+    "lr_0_003": {
+      "learning_rate": 0.003,
+      "fitness": 4.205053389072418,
+      "samples_collected": 14,
+      "scenarios_improved": 14,
+      "scenarios_worsened": 16,
+      "before_training": {
+        "command_mse": 0.3196886479854584,
+        "command_mae": 0.445142537355423,
+        "turn_mae_degrees": 20.031414180994034
+      },
+      "after_training": {
+        "command_mse": 0.2708996534347534,
+        "command_mae": 0.39874398708343506,
+        "turn_mae_degrees": 17.943479418754578
+      },
+      "copying_on_old_examples": {
+        "command_mse": 0.23947903513908386,
+        "command_mae": 0.36374953389167786,
+        "turn_mae_degrees": 16.368729025125504
+      },
+      "copying_on_new_examples": {
+        "command_mse": 0.3334052860736847,
+        "command_mae": 0.468359112739563,
+        "turn_mae_degrees": 21.076160073280334
+      }
+    }
+  },
+  "torch_version": "2.11.0+cpu",
+  "numpy_version": "2.1.3",
+  "note": "All rates start from independent copies of the same weights and train on the exact same combined examples for the same number of additional full-batch updates. Each uses a fresh Adam optimizer. The separate 0.001 Round 2 job may have regenerated different examples, so it is a reference rather than an identical-data control.",
+  "winner": "lr_0_0001",
+  "best_fitness": 3.3808900276819864,
+  "minutes": 2.1390688136666673
+}

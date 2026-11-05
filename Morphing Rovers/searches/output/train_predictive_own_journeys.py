@@ -1,5 +1,6 @@
 """Collect the student's own journeys, aggregate examples, retrain, and evaluate."""
 
+import argparse
 import csv
 import json
 import sys
@@ -15,26 +16,53 @@ from _paths import RESULTS
 from morphing_udp import Rover, udp
 from train_predictive_all_scenarios import collect_examples, scenario_score, train_output
 
-# This is separate from the 1,000-epoch Kaggle experiment.
-EPOCHS = 100
+# Next aggregation round: start from the 3.5567 winner and retain its dataset.
+EPOCHS = 1000
 LEARNING_RATE = 0.001
-PREVIOUS_RUN = RESULTS / "kaggle" / "predictive_all_20261103_184009_769715"
+PREVIOUS_RUN = RESULTS / "kaggle" / "predictive_comparison_20261104_173509_155046Z"
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", type=Path, default=PREVIOUS_RUN)
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--epochs", type=int, default=EPOCHS,
+                        help="Additional epochs on the accumulated examples.")
+    parser.add_argument("--learning-rate", type=float, default=LEARNING_RATE)
+    parser.add_argument("--check-only", action="store_true")
+    args = parser.parse_args()
+    if args.epochs < 1 or args.learning_rate <= 0:
+        parser.error("Epochs and learning rate must be positive.")
     start = perf_counter()
     torch.set_num_threads(1)
     torch.manual_seed(44)
 
-    # 1. Load the student and the examples used in its first training.
-    trained_candidate = np.load(PREVIOUS_RUN / "trained_candidate.npy", allow_pickle=False)
-    with np.load(PREVIOUS_RUN / "training_examples.npz", allow_pickle=False) as saved:
+    # 1. Load the retained best student and ALL accumulated examples.
+    # Comparison results store the winner as best_candidate.npy at their root.
+    source_file = args.input / "best_candidate.npy"
+    if not source_file.exists():
+        source_file = args.input / "trained_candidate.npy"
+    trained_candidate = np.load(source_file, allow_pickle=False)
+    immutable_start = trained_candidate.copy()
+    with np.load(args.input / "training_examples.npz", allow_pickle=False) as saved:
         # Convert old NumPy arrays to tensors, matching the collector's output.
         old_features = torch.from_numpy(saved["features"]).to(dtype=torch.float32)
         old_targets = torch.from_numpy(saved["targets"]).to(dtype=torch.float32)
 
+    if (old_features.ndim != 2 or old_features.shape[1] != 40
+            or old_targets.shape != (len(old_features),) or len(old_targets) == 0):
+        raise ValueError("Expected nonempty saved features (N, 40) and targets (N,).")
+    if not torch.isfinite(old_features).all() or not torch.isfinite(old_targets).all():
+        raise ValueError("Saved examples contain non-finite values.")
+    Rover(trained_candidate.copy())  # Confirm the saved design can be reconstructed.
+    print("Starting candidate:", source_file, flush=True)
+    print("Retained examples:", len(old_targets), flush=True)
+    if args.check_only:
+        print("Setup OK: winning candidate and accumulated examples load.", flush=True)
+        return
+
     run_id = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%fZ")
-    output = RESULTS / f"predictive_own_journeys_{run_id}"
+    output = args.output or RESULTS / f"predictive_own_journeys_{run_id}"
     output.mkdir(parents=True, exist_ok=False)
     np.save(output / "starting_candidate.npy", trained_candidate)
     print("Results:", output, flush=True)
@@ -43,7 +71,7 @@ def main():
 
     # 2. The student drives; the teacher's suggestions are only RECORDED.
     print("Collecting examples from the student's own journeys...", flush=True)
-    new_features, new_targets, journey_results = collect_examples(trained_candidate)
+    new_features, new_targets, journey_results = collect_examples(trained_candidate.copy())
     print("New features:", tuple(new_features.shape), flush=True)
     print("New targets:", tuple(new_targets.shape), flush=True)
     np.savez_compressed(output / "new_examples.npz",
@@ -63,10 +91,11 @@ def main():
                         features=features.numpy(), targets=targets.numpy())
 
     # 4. Start from the existing student's weights, not the original baseline.
-    print(f"Training for {EPOCHS} additional epochs on both datasets...", flush=True)
+    print(f"Training for {args.epochs} additional epochs on both datasets...", flush=True)
     updated_candidate, before, after = train_output(
-        trained_candidate, features, targets, EPOCHS, LEARNING_RATE
+        trained_candidate.copy(), features, targets, args.epochs, args.learning_rate
     )
+    assert np.array_equal(trained_candidate, immutable_start), "Starting candidate was modified."
     candidate_file = output / "trained_candidate.npy"
     np.save(candidate_file, updated_candidate)
     evaluation_rover = Rover(np.load(candidate_file, allow_pickle=False))
@@ -109,14 +138,16 @@ def main():
     np.save(output / "best_candidate.npy", updated_candidate if improved else trained_candidate)
     summary = {
         "starting_fitness": starting_score, "updated_fitness": updated_score,
+        "best_fitness": min(starting_score, updated_score),
         "decision": "accept updated student" if improved else "keep starting student",
         "starting_collected": sum(r["starting_collected"] for r in rows),
         "updated_collected": sum(r["updated_collected"] for r in rows),
         "scenarios_improved": sum(r["difference"] < 0 for r in rows),
         "scenarios_worsened": sum(r["difference"] > 0 for r in rows),
         "old_examples": len(old_targets), "new_examples": len(new_targets),
-        "combined_examples": len(targets), "additional_epochs": EPOCHS,
-        "learning_rate": LEARNING_RATE, "previous_run": str(PREVIOUS_RUN.resolve()),
+        "combined_examples": len(targets), "additional_epochs": args.epochs,
+        "learning_rate": args.learning_rate, "previous_run": str(args.input.resolve()),
+        "source_candidate": str(source_file.resolve()),
         "before_training": before, "after_training": after,
         "minutes": (perf_counter() - start) / 60,
         "torch_version": str(torch.__version__), "numpy_version": np.__version__,

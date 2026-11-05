@@ -1,0 +1,72 @@
+{
+  "starting_fitness": 5.020301047960917,
+  "starting_collected": 8,
+  "scenario_count": 30,
+  "source_candidate": "/kaggle/input/datasets/artgashi/rover-predictive-comparison/checkpoint/best_candidate.npy",
+  "old_examples": 10629,
+  "new_examples": 13026,
+  "additional_epochs_per_method": 1000,
+  "learning_rate": 0.001,
+  "methods": {
+    "longer_training": {
+      "fitness": 8.740841929117838,
+      "samples_collected": 4,
+      "scenarios_improved": 8,
+      "scenarios_worsened": 22,
+      "training_examples": 10629,
+      "before_training": {
+        "command_mse": 0.21633656322956085,
+        "command_mae": 0.3037433922290802,
+        "turn_mae_degrees": 13.668452650308609
+      },
+      "after_training": {
+        "command_mse": 0.13957823812961578,
+        "command_mae": 0.2308797389268875,
+        "turn_mae_degrees": 10.389588251709938
+      },
+      "copying_on_old_examples": {
+        "command_mse": 0.13957823812961578,
+        "command_mae": 0.2308797389268875,
+        "turn_mae_degrees": 10.389588251709938
+      },
+      "copying_on_student_examples": {
+        "command_mse": 0.5877515077590942,
+        "command_mae": 0.6604718565940857,
+        "turn_mae_degrees": 29.721233546733856
+      }
+    },
+    "own_journeys": {
+      "fitness": 3.5567068537076314,
+      "samples_collected": 15,
+      "scenarios_improved": 22,
+      "scenarios_worsened": 8,
+      "training_examples": 23655,
+      "before_training": {
+        "command_mse": 0.42219796776771545,
+        "command_mae": 0.5073899030685425,
+        "turn_mae_degrees": 22.83254563808441
+      },
+      "after_training": {
+        "command_mse": 0.2693936228752136,
+        "command_mae": 0.3984995484352112,
+        "turn_mae_degrees": 17.932479679584503
+      },
+      "copying_on_old_examples": {
+        "command_mse": 0.19640019536018372,
+        "command_mae": 0.3021237254142761,
+        "turn_mae_degrees": 13.595567643642427
+      },
+      "copying_on_student_examples": {
+        "command_mse": 0.32895511388778687,
+        "command_mae": 0.47714054584503174,
+        "turn_mae_degrees": 21.471324563026425
+      }
+    }
+  },
+  "note": "Same starting weights, CPU settings, learning rate and additional optimizer-step count. Each method uses a fresh Adam optimizer. Method B has more examples per step; this is not an equal-data or equal-runtime comparison.",
+  "torch_version": "2.11.0+cpu",
+  "numpy_version": "2.1.3",
+  "winner": "own_journeys",
+  "best_fitness": 3.5567068537076314,
+  "minutes": 1.8259241110999995
+}

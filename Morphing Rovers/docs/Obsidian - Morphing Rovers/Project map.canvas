@@ -1,24 +1,299 @@
 {
-	"nodes":[
-		{"id":"validation","type":"file","file":"Experiments/09 - Predictive teacher validation.md","x":110,"y":440,"width":900,"height":640,"color":"4"},
-		{"id":"teacher","type":"file","file":"Concepts/Predictive steering.md","x":-1240,"y":440,"width":760,"height":640,"color":"5"},
-		{"id":"imitation","type":"file","file":"Concepts/Imitation learning and loss.md","x":-1240,"y":1220,"width":760,"height":900},
-		{"id":"evidence","type":"file","file":"Attachments/map_4_comparison.png","x":1540,"y":280,"width":1720,"height":3153},
-		{"id":"title","type":"text","text":"# Morphing Rovers - how the pieces connect\nFollow the arrows, then open a note to inspect the explanation or evidence.","x":-215,"y":-680,"width":1500,"height":240,"color":"5"},
-		{"id":"design","type":"file","file":"Concepts/Chromosome and output layer.md","x":-1240,"y":-285,"width":760,"height":450},
-		{"id":"fitness","type":"file","file":"Concepts/Fitness and fair comparisons.md","x":110,"y":-285,"width":850,"height":450},
-		{"id":"search","type":"file","file":"Experiments/01 - Output-layer hill climbing.md","x":1840,"y":-285,"width":680,"height":450},
-		{"id":"aggregation","type":"file","file":"Concepts/Training on the students own journeys.md","x":110,"y":2440,"width":880,"height":947},
-		{"id":"training","type":"file","file":"Experiments/10 - All-scenario imitation.md","x":110,"y":1280,"width":880,"height":900,"color":"3"}
-	],
-	"edges":[
-		{"id":"edge0","fromNode":"design","fromSide":"right","toNode":"fitness","toSide":"left","label":"evaluate a design"},
-		{"id":"edge1","fromNode":"fitness","fromSide":"right","toNode":"search","toSide":"left","label":"keep actual improvements"},
-		{"id":"edge2","fromNode":"teacher","fromSide":"right","toNode":"validation","toSide":"left","label":"test the rule directly"},
-		{"id":"edge3","fromNode":"validation","fromSide":"right","toNode":"evidence","toSide":"left","label":"inspect the journeys"},
-		{"id":"edge4","fromNode":"teacher","fromSide":"bottom","toNode":"imitation","toSide":"top","label":"turn suggestions into labels"},
-		{"id":"edge5","fromNode":"imitation","fromSide":"right","toNode":"training","toSide":"left","label":"fit the steering output"},
-		{"id":"edge6","fromNode":"validation","fromSide":"bottom","toNode":"training","toSide":"top","label":"can the network learn this?"},
-		{"id":"edge7","fromNode":"training","fromSide":"bottom","toNode":"aggregation","toSide":"top","label":"possible next step after checking results"}
-	]
+  "nodes": [
+    {
+      "id": "recent_experiments",
+      "type": "group",
+      "x": -1360,
+      "y": 3760,
+      "width": 4800,
+      "height": 2820,
+      "label": "Recent experiments - green: accepted; red: rejected; yellow: pending"
+    },
+    {
+      "id": "validation",
+      "type": "file",
+      "file": "Experiments/09 - Predictive teacher validation.md",
+      "x": 110,
+      "y": 440,
+      "width": 900,
+      "height": 640,
+      "color": "4"
+    },
+    {
+      "id": "teacher",
+      "type": "file",
+      "file": "Concepts/Predictive steering.md",
+      "x": -1240,
+      "y": 440,
+      "width": 760,
+      "height": 640,
+      "color": "5"
+    },
+    {
+      "id": "imitation",
+      "type": "file",
+      "file": "Concepts/Imitation learning and loss.md",
+      "x": -1240,
+      "y": 1220,
+      "width": 760,
+      "height": 900
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "text": "# Morphing Rovers - how the pieces connect\nCurrent saved network: **3.3809 on Kaggle, 18/30 samples**.\nRecent experiments and the completed learning-rate comparison are below the original map.\nOpen a linked card to inspect the explanation or evidence.",
+      "x": -215,
+      "y": -680,
+      "width": 1500,
+      "height": 240,
+      "color": "5"
+    },
+    {
+      "id": "design",
+      "type": "file",
+      "file": "Concepts/Chromosome and output layer.md",
+      "x": -1240,
+      "y": -285,
+      "width": 760,
+      "height": 450
+    },
+    {
+      "id": "fitness",
+      "type": "file",
+      "file": "Concepts/Fitness and fair comparisons.md",
+      "x": 110,
+      "y": -285,
+      "width": 850,
+      "height": 450
+    },
+    {
+      "id": "search",
+      "type": "file",
+      "file": "Experiments/01 - Output-layer hill climbing.md",
+      "x": 1840,
+      "y": -285,
+      "width": 680,
+      "height": 450
+    },
+    {
+      "id": "training",
+      "type": "file",
+      "file": "Experiments/10 - All-scenario imitation.md",
+      "x": 110,
+      "y": 1280,
+      "width": 880,
+      "height": 900,
+      "color": "3"
+    },
+    {
+      "id": "evidence",
+      "type": "file",
+      "file": "Attachments/map_4_comparison.png",
+      "x": 1400,
+      "y": 400,
+      "width": 1720,
+      "height": 3153
+    },
+    {
+      "id": "aggregation",
+      "type": "file",
+      "file": "Concepts/Training on the students own journeys.md",
+      "x": 400,
+      "y": 2440,
+      "width": 880,
+      "height": 947
+    },
+    {
+      "id": "own_journey_first",
+      "type": "file",
+      "file": "Experiments/11 - Own-journey aggregation.md",
+      "subpath": "#Results",
+      "x": -1240,
+      "y": 3940,
+      "width": 1000,
+      "height": 650,
+      "color": "4"
+    },
+    {
+      "id": "thousand_epochs",
+      "type": "file",
+      "file": "Experiments/12 - Thousand-epoch imitation.md",
+      "subpath": "#Kaggle results",
+      "x": 110,
+      "y": 3940,
+      "width": 1000,
+      "height": 650,
+      "color": "4"
+    },
+    {
+      "id": "two_method_winner",
+      "type": "file",
+      "file": "Experiments/13 - Compare longer training and own journeys.md",
+      "subpath": "#Full Kaggle results",
+      "x": 1460,
+      "y": 3940,
+      "width": 1000,
+      "height": 650,
+      "color": "4"
+    },
+    {
+      "id": "current_decision",
+      "type": "text",
+      "text": "# Current decision\n\n**Keep the 0.0001 network: 3.3809, 18/30 samples.**\n\nPrevious best: 3.5567, 15 samples. Fitness improves by 4.94%.\n\nAll four rates used identical starting weights and examples; 0.001 came from the earlier Round 2 job.\n\nLarger rates copied the recorded commands more closely but drove worse. Choose by fresh-journey fitness.\n\nThe direct teacher's 2.3620 / 27 samples is a separate local diagnostic.\n\n[[15 - Learning rate comparison|Results and evidence]] · [[00 - Start here|Project home]]",
+      "x": -1240,
+      "y": 4930,
+      "width": 1000,
+      "height": 650,
+      "color": "5"
+    },
+    {
+      "id": "experiment_register",
+      "type": "file",
+      "file": "Experiment register.base",
+      "x": -1240,
+      "y": 5810,
+      "width": 3700,
+      "height": 310
+    },
+    {
+      "id": "learning_rate_pending",
+      "type": "file",
+      "file": "Experiments/15 - Learning rate comparison.md",
+      "subpath": "#Results",
+      "x": 320,
+      "y": 4930,
+      "width": 1000,
+      "height": 650,
+      "color": "4"
+    },
+    {
+      "id": "round2_rejected",
+      "type": "file",
+      "file": "Experiments/14 - Own Journey Round 2.md",
+      "subpath": "#Results",
+      "x": 1960,
+      "y": 4930,
+      "width": 1000,
+      "height": 650,
+      "color": "1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge0",
+      "fromNode": "design",
+      "fromSide": "right",
+      "toNode": "fitness",
+      "toSide": "left",
+      "label": "evaluate a design"
+    },
+    {
+      "id": "edge1",
+      "fromNode": "fitness",
+      "fromSide": "right",
+      "toNode": "search",
+      "toSide": "left",
+      "label": "keep actual improvements"
+    },
+    {
+      "id": "edge2",
+      "fromNode": "teacher",
+      "fromSide": "right",
+      "toNode": "validation",
+      "toSide": "left",
+      "label": "test the rule directly"
+    },
+    {
+      "id": "edge3",
+      "fromNode": "validation",
+      "fromSide": "right",
+      "toNode": "evidence",
+      "toSide": "left",
+      "label": "teacher diagnostic: compare routes"
+    },
+    {
+      "id": "edge4",
+      "fromNode": "teacher",
+      "fromSide": "bottom",
+      "toNode": "imitation",
+      "toSide": "top",
+      "label": "turn suggestions into labels"
+    },
+    {
+      "id": "edge5",
+      "fromNode": "imitation",
+      "fromSide": "right",
+      "toNode": "training",
+      "toSide": "left",
+      "label": "fit the steering output"
+    },
+    {
+      "id": "edge6",
+      "fromNode": "validation",
+      "fromSide": "bottom",
+      "toNode": "training",
+      "toSide": "top",
+      "label": "can the network learn this?"
+    },
+    {
+      "id": "edge7",
+      "fromNode": "training",
+      "fromSide": "bottom",
+      "toNode": "aggregation",
+      "toSide": "top",
+      "label": "own-journey training: now tested"
+    },
+    {
+      "id": "recent_own_first",
+      "fromNode": "aggregation",
+      "fromSide": "bottom",
+      "toNode": "own_journey_first",
+      "toSide": "top",
+      "color": "4",
+      "label": "first own-journey test: 5.1061"
+    },
+    {
+      "id": "recent_longer",
+      "fromNode": "training",
+      "fromSide": "left",
+      "toNode": "thousand_epochs",
+      "toSide": "left",
+      "label": "separate 1,000-epoch run from fixed baseline"
+    },
+    {
+      "id": "recent_two_methods",
+      "fromNode": "thousand_epochs",
+      "fromSide": "right",
+      "toNode": "two_method_winner",
+      "toSide": "left",
+      "color": "4",
+      "label": "same student; compare both methods"
+    },
+    {
+      "id": "recent_rejected",
+      "fromNode": "two_method_winner",
+      "fromSide": "bottom",
+      "toNode": "round2_rejected",
+      "toSide": "top",
+      "color": "1",
+      "label": "another 0.001 round: reject 3.7646"
+    },
+    {
+      "id": "recent_rates",
+      "fromNode": "two_method_winner",
+      "fromSide": "bottom",
+      "toNode": "learning_rate_pending",
+      "toSide": "top",
+      "color": "4",
+      "label": "0.0001 wins: 3.3809, 18 samples"
+    },
+    {
+      "id": "recent_decision",
+      "fromNode": "learning_rate_pending",
+      "fromSide": "left",
+      "toNode": "current_decision",
+      "toSide": "right",
+      "label": "select by mission fitness"
+    }
+  ]
 }
