@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from time import perf_counter
 
 start_time = perf_counter()
-from _paths import BASELINES, RESULTS
+from _paths import BASELINES, HIDDEN_RESULTS as RESULTS
 import winsound
 import numpy as np 
 from morphing_udp import udp, Rover

@@ -48,6 +48,6 @@ features and remaining imitation error may also matter.
 Read [[Imitation learning and loss]] and [[Training on the students own journeys]].
 
 ## Code
-`searches/output/train_predictive_output_layer.py`
+`searches/predictive/train_predictive_output_layer.py`
 
 **Next:** [[09 - Predictive teacher validation]].

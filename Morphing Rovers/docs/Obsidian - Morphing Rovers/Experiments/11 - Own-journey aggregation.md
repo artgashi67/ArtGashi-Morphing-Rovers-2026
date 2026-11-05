@@ -64,8 +64,8 @@ The combined-example MAE is measured on a different dataset from the 17.49-degre
 figure in Experiment 10; those figures should not be compared directly.
 
 ## Code and evidence
-- Script: `searches/output/train_predictive_own_journeys.py`
-- Result folder: `results/predictive_own_journeys_20261104_165430_794422Z/`
+- Script: `searches/predictive/train_predictive_own_journeys.py`
+- Result folder: `results/predictive/predictive_own_journeys_20261104_165430_794422Z/`
 - [[own_journeys_summary.json|Saved summary]]
 - [[own_journeys_scores.csv|Per-scenario scores]]
 

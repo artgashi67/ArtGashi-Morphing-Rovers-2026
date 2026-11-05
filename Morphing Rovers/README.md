@@ -1,77 +1,93 @@
 # Morphing Rovers
 
-ESA's SpOC2 Morphing Rovers simulator, with our learning experiments and optimisation scripts.
-Original challenge: https://github.com/esa/SpOC2/tree/main/Morphing%20Rovers
+ESA's SpOC2 Morphing Rovers simulator and our learning experiments.
+
+## Start here
+
+Our current mask work is in **`searches/masks/`**. Predictive steering and imitation
+training live together in **`searches/predictive/`**.
+
+| Task | Open this file |
+|---|---|
+| Record terrain and compare masks | `searches/masks/inspect_teacher_masks.py` |
+| Measure each mask's unique contribution | `searches/masks/inspect_mask_contribution.py` |
+| Test the average-terrain mask | `searches/masks/test_mask2_average_terrain.py` |
+| Test direct teacher steering | `searches/predictive/test_predictive_teacher.py` |
+| Train on all scenarios | `searches/predictive/train_predictive_all_scenarios.py` |
+| Train on the student's journeys | `searches/predictive/train_predictive_own_journeys.py` |
+| Compare learning rates | `searches/predictive/compare_predictive_learning_rates.py` |
+
+Run from VS Code, or from the `Projekti` terminal:
+
+```powershell
+.\.venv\Scripts\python.exe "Morphing Rovers/searches/masks/inspect_mask_contribution.py"
+```
+
+Scripts find their inputs through `searches/_paths.py`, independently of the
+terminal's current folder.
 
 ## Folder guide
 
-| Location | Contents |
-| --- | --- |
-| `morphing_udp.py` | ESA simulator, controller, and evaluation code |
-| `data/` | Terrain maps, scenario coordinates, and ESA example candidate |
-| `baselines/` | Fixed comparison candidate and its verified score metadata |
-| `searches/` | Search scripts, experiments, examples, and verification scripts |
-| `results/` | Saved candidates and cached experiment scores |
-| `results/kaggle/` | Default local output of the multi-seed script |
-| `docs/` | ESA challenge description |
-
-## Scripts
-
-### Output-layer experiments: `searches/output/`
-
-- `search.py`: continue output-layer hill climbing from `results/best_candidate.npy` (or ESA's example if absent).
-- `search_output.py`: output-layer comparison from the fixed baseline; saves `results/best_output.npy`.
-- `search_output_single_parameter.py`: empty starting file for the next single-parameter experiment.
-- `kaggle_search.py`: independent multi-seed output searches with resumable checkpoints.
-- `experiment.py`: steering-bias offset experiment and cached scores.
-
-### Hidden-layer experiments: `searches/hidden/`
-
-- `search_hidden_bias.py`: random mutations to the 40 `lin4` biases.
-- `search_hidden_bias_specific.py`: controlled positive/negative changes to one `lin4` bias.
-
-### Checks and analysis: `searches/diagnostics/`
-
-- `check_best.py`: evaluate `results/best_candidate.npy`.
-- `check_roundtrip.py`: verify that constructing and exporting a rover preserves its parameters and score.
-- `compare_trajectories.py`: compare baseline and modified journeys on Map 4 and report distances.
-- `verify_bias.py`: reproduce the isolated steering-bias test.
-
-### Examples and shared setup
-
-- `searches/examples/run_example.py`: evaluate and plot ESA's example.
-- `searches/_paths.py`: shared folder paths and simulator import setup.
-
-Run a script using VS Code's Run Python File button, or from `Projekti`:
-
-```powershell
-.\.venv\Scripts\python.exe "Morphing Rovers\searches\diagnostics\check_best.py"
+```text
+Morphing Rovers/
+  morphing_udp.py          ESA simulator and controller
+  data/                    Maps and scenario coordinates
+  baselines/               Fixed reference candidate
+  searches/
+    masks/                 Mask experiments and mask diagnostics
+    predictive/            Teacher steering and imitation training
+    output/                Earlier output-weight and steering searches
+    hidden/                Earlier hidden-layer searches
+    diagnostics/           General verification and trajectory checks
+    examples/              Original example runner
+    _paths.py              Shared input and result paths
+  results/
+    masks/                 Mask candidates, recordings, and reports
+    predictive/            Local imitation-training runs
+    teacher/               Direct-teacher routes and comparison plots
+    output/                Earlier output-search candidates and scores
+    hidden/                Earlier hidden-layer candidates
+    kaggle/                Imported Kaggle runs, kept as downloaded
+  docs/
+    guides/                Experiment instructions and relocation table
+    kaggle/                Notebooks and pasteable notebook cells
+    reference/             Original challenge description
+    exports/               Downloadable Obsidian vault ZIP
+    Obsidian - Morphing Rovers/   Your existing vault
 ```
 
-The scripts resolve their files relative to the project, rather than the terminal's current folder.
-The local search scripts use `winsound` for Windows notifications; the Kaggle script does not.
+At the workspace level, `kaggle/packages/` contains upload ZIPs and
+`kaggle/archive/` contains an old package-verification copy. `references/`
+contains the external repository we examined.
 
-## Kaggle
+## Current saved network
 
-Upload a ZIP of the project preserving this folder structure. The script is now
-`searches/output/kaggle_search.py`; include the shared helper at
-`searches/_paths.py` and preserve the folder structure.
+The best tested saved network is in:
 
-```python
-subprocess.run([
-    sys.executable, "-u", str(script),
-    "--runs", "10", "--trials", "10", "--first-seed", "44",
-    "--output", "/kaggle/working/rover_results",
-], check=True)
+```text
+results/kaggle/learning_rate_comparison_20261104_185320_475817Z/best_candidate.npy
 ```
 
-After extracting an updated ZIP, find the script with
-`script = next(project.rglob("kaggle_search.py"))`.
-Existing notebook versions and datasets retain their old files until explicitly updated.
+Its Kaggle fitness is **3.380890**, with **18/30 collections**. The matching
+accumulated examples are `training_examples.npz` in that same run folder.
+The older `results/output/best_candidate.npy` belongs to the earlier random
+search; it is not the latest imitation-training winner.
 
-## Keeping results
+Current mask evidence:
 
-`baselines/` is a fixed reference; search scripts never overwrite it.
-`results/best_candidate.npy` is the working winner and can be overwritten by `search.py`.
-Commit selected candidates and metadata. Bulk multi-seed outputs are ignored by Git;
-download or otherwise preserve Kaggle outputs before starting a new session.
+- `results/masks/teacher_masks_20261104_223151_305122Z/`: terrain patches, mask
+  usage, contribution report, and weakest-patch picture.
+- `results/masks/mask2_average_20261105_162813_934248Z/`: average-terrain trial,
+  comparison picture, and paired journey results. The mask change was rejected.
+
+## Kaggle and notes
+
+- Open notebooks or copy cells from `docs/kaggle/`.
+- Upload the appropriate ZIP from the workspace's `kaggle/packages/` folder.
+- Existing upload ZIPs are self-contained snapshots with their original internal
+  layout. Notebook launchers discover scripts by name and support either layout.
+- A local reorganization does not update a dataset already attached to Kaggle.
+- The Obsidian vault stays at its existing location. Start with `00 - Start here.md`.
+- `docs/guides/file_moves.tsv` records every relocated file/folder.
+
+Original challenge source: https://github.com/esa/SpOC2/tree/main/Morphing%20Rovers

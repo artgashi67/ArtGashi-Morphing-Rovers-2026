@@ -32,7 +32,7 @@ Baseline fitness: 6.649377346
 - Accepted changes: 0 of 6
 - Final fitness: unchanged
 - Total runtime: 3.68 minutes
-- Saved file: results/best_steering_coordinate.npy
+- Saved file: results/output/best_steering_coordinate.npy
 
 ## Conclusion
 None of these steering-bias changes improved the candidate.

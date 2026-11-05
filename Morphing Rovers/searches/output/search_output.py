@@ -4,7 +4,7 @@ from pathlib import Path
 # Locate the shared path helper when running this file directly.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from _paths import BASELINES, RESULTS
+from _paths import BASELINES, OUTPUT_RESULTS as RESULTS
 import winsound
 import numpy as np 
 import torch

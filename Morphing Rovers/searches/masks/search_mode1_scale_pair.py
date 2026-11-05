@@ -9,7 +9,7 @@ start = perf_counter()
 # Locate the shared paths and simulator.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from _paths import BASELINES, RESULTS
+from _paths import BASELINES, MASK_RESULTS as RESULTS
 import numpy as np
 import winsound
 from morphing_udp import udp, Rover

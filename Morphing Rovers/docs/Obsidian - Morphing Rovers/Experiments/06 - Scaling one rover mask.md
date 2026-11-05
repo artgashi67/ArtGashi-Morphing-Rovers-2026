@@ -43,8 +43,8 @@ and must not substitute for mission fitness.
 The precise causes of deterioration remain unconfirmed.
 
 ## Files
-- results/mode1_scale_4_75.npy
-- results/mode1_scale_4_75.json
+- results/masks/mode1_scale_4_75.npy
+- results/masks/mode1_scale_4_75.json
 
 ## Next step
 Compare per-scenario mission scores before further mask tuning.

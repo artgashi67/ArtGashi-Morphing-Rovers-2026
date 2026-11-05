@@ -11,7 +11,7 @@ start = perf_counter()
 # Locate the shared paths and simulator.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from _paths import BASELINES, RESULTS
+from _paths import BASELINES, MASK_RESULTS as RESULTS
 from morphing_udp import udp, Rover, NUM_MODE_PARAMETERS
 
 baseline_file = BASELINES / "baseline_6_649377.npy"

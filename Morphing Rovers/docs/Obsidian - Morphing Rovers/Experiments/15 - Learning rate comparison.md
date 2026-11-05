@@ -80,6 +80,6 @@ Saved artifacts passed score/count checks, exact chromosome round-trip, and chec
 that masks, earlier layers, mode output, and configuration remain unchanged.
 Full simulator evaluations were not rerun locally.
 
-Script: `searches/output/compare_predictive_learning_rates.py`.
+Script: `searches/predictive/compare_predictive_learning_rates.py`.
 
 [[14 - Own Journey Round 2]] · [[Imitation learning and loss]] · [[Fitness and fair comparisons]]

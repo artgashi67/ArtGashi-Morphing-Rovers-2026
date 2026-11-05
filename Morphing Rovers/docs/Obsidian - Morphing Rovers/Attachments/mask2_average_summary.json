@@ -1,0 +1,60 @@
+{
+  "candidate": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\kaggle\\learning_rate_comparison_20261104_185320_475817Z\\best_candidate.npy",
+  "recording": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\teacher_masks_20261104_223151_305122Z",
+  "patches": 9561,
+  "difficult_patches": 5750,
+  "threshold": 0.5,
+  "selected_amount_by_patch_screen": 1.0,
+  "patch_screen": [
+    {
+      "amount": 0.0,
+      "all_patch_group_mean": 0.48413416743278503,
+      "difficult_patch_group_mean": 0.26487091183662415,
+      "other_patch_group_mean": 0.814956545829773
+    },
+    {
+      "amount": 0.1,
+      "all_patch_group_mean": 0.4840292425528317,
+      "difficult_patch_group_mean": 0.2647762508366419,
+      "other_patch_group_mean": 0.8148360392907197
+    },
+    {
+      "amount": 0.25,
+      "all_patch_group_mean": 0.4841839454241308,
+      "difficult_patch_group_mean": 0.26505767219869986,
+      "other_patch_group_mean": 0.8147995505267883
+    },
+    {
+      "amount": 0.5,
+      "all_patch_group_mean": 0.48432850364613966,
+      "difficult_patch_group_mean": 0.2659277132296044,
+      "other_patch_group_mean": 0.8138495072921847
+    },
+    {
+      "amount": 1.0,
+      "all_patch_group_mean": 0.48795595691395083,
+      "difficult_patch_group_mean": 0.27369797435273296,
+      "other_patch_group_mean": 0.8112263320719154
+    }
+  ],
+  "check_only": false,
+  "note": "Average uses every difficult patch equally, including correlated neighboring steps. An average can cancel different slopes. Only the best screened blend gets journey testing; this does not establish the best blend by mission fitness. Same challenge maps, not unseen validation.",
+  "journeys": {
+    "teacher": {
+      "original_fitness": 2.3619526505470274,
+      "modified_fitness": 2.4486170291900633,
+      "original_collected": 27,
+      "modified_collected": 26
+    },
+    "network": {
+      "original_fitness": 3.380890703201294,
+      "modified_fitness": 3.38747949997584,
+      "original_collected": 18,
+      "modified_collected": 15
+    }
+  },
+  "decision": "keep original network",
+  "minutes": 2.0601119850000638,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4"
+}

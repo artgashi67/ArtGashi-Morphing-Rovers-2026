@@ -3,6 +3,7 @@
     "python.analysis.extraPaths": [
         "./Morphing Rovers",
         "./Morphing Rovers/searches",
-        "./Morphing Rovers/searches/output"
+        "./Morphing Rovers/searches/predictive",
+        "./Morphing Rovers/searches/masks"
     ]
 }

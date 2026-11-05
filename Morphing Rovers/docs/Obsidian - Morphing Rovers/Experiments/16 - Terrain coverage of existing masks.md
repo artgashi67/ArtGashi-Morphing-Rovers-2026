@@ -55,9 +55,9 @@ adjacent steps often contain similar terrain. A future fitting experiment should
 consider that sampling imbalance instead of treating these as independent maps.
 
 ## Files
-- Script: `searches/diagnostics/inspect_teacher_masks.py`
-- Usage guide: `docs/teacher_mask_diagnostic.md`
-- Recorded run: `results/teacher_masks_20261104_223151_305122Z/`
+- Script: `searches/masks/inspect_teacher_masks.py`
+- Usage guide: `docs/guides/teacher_mask_diagnostic.md`
+- Recorded run: `results/masks/teacher_masks_20261104_223151_305122Z/`
 - `terrain_patches.npz`: all patches and their four matching factors.
 - `steps.csv`: patch indices, position, heading, active mode, and factors.
 - `weakest_patches.csv`: the 100 lowest best-available factors.
@@ -70,6 +70,22 @@ The images show actual centre-relative terrain values, not rover mask designs.
 Colour scales differ per patch.
 
 ## Next investigation
+The follow-up `inspect_mask_contribution.py` measures the best factor on each
+recorded patch with all four masks, then with each mask removed in turn.
+
+| Removed mask | Average loss of best speed factor | Largest loss on a patch |
+|---|---:|---:|
+| 0 | 0.025317 | 0.291879 |
+| 1 | 0.003320 | 0.133972 |
+| 2 | **0.001763** | 0.072493 |
+| 3 | 0.004695 | 0.080903 |
+
+Mask 2 has the smallest average unique contribution on these patches, so it is
+a reasonable first candidate for a specialist redesign. This does not show that
+replacing it improves mission fitness. Mask 0 has the lowest individual average
+but the largest removal loss, illustrating why individual averages alone mislead.
+Full results are saved as `mask_contribution.csv` in the recorded run folder.
+
 Inspect representative poorly matched patches before choosing a mask change.
 Then compare complete journeys with the unchanged candidate; better local
 matching alone did not guarantee better missions in [[06 - Scaling one rover mask]].

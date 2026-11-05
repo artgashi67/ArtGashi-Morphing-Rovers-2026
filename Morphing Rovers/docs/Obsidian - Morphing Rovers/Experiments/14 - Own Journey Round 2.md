@@ -85,10 +85,10 @@ separate [[15 - Learning rate comparison]] tests other rates.
 - [x] Import its results ZIP and compare mission fitness and sample collection.
 
 ## Files
-- Training script: `searches/output/train_predictive_own_journeys.py`
-- Kaggle upload: `kaggle/rover_own_journey_round2.zip`
-- Notebook: `docs/kaggle_own_journey_round2.ipynb`
-- Plain cell: `docs/kaggle_own_journey_round2_cell.py`
+- Training script: `searches/predictive/train_predictive_own_journeys.py`
+- Kaggle upload: `kaggle/packages/rover_own_journey_round2.zip`
+- Notebook: `docs/kaggle/kaggle_own_journey_round2.ipynb`
+- Plain cell: `docs/kaggle/kaggle_own_journey_round2_cell.py`
 
 Results include starting, trial, and best candidates; new and accumulated
 examples; per-scenario scores; and a summary.

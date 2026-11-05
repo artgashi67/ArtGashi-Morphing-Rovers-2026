@@ -63,7 +63,7 @@ The command replacement: [[Hooks and recording]].
 The next experiment: [[10 - All-scenario imitation]].
 
 ## Evidence and code
-- Script: `searches/diagnostics/test_predictive_teacher.py`
-- Result folder: `results/predictive_teacher_20261103_194346_794055/`
+- Script: `searches/predictive/test_predictive_teacher.py`
+- Result folder: `results/teacher/predictive_teacher_20261103_194346_794055/`
 - [[teacher_validation_summary.json|Saved summary]]
 - [[teacher_validation_scores.csv|Saved per-scenario scores]]

@@ -66,9 +66,9 @@ Collect examples from this stronger student's own journeys and compare another
 aggregation round. Do not assume the two improvements automatically combine.
 
 ## Code and evidence
-- Script: `searches/output/train_predictive_all_scenarios.py`, called with 1,000 epochs.
+- Script: `searches/predictive/train_predictive_all_scenarios.py`, called with 1,000 epochs.
 - Imported run: `results/kaggle/predictive_all_20261104_163141_181959/`.
-- Local comparison: `results/predictive_comparison_20261104_170536_364443Z/`.
+- Local comparison: `results/predictive/predictive_comparison_20261104_170536_364443Z/`.
 - [[thousand_epoch_summary.json|Kaggle summary]]
 - [[thousand_epoch_scores.csv|Kaggle scenario scores]]
 - [[predictive_candidate_comparison.json|Local comparison summary]]

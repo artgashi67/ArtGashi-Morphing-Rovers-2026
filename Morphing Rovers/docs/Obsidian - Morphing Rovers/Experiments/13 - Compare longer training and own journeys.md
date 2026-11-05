@@ -93,10 +93,10 @@ student, retain the accumulated examples, and test another aggregation round.
 Improvement is not guaranteed; compare with this same starting student afresh.
 
 ## Files
-- Script: `searches/output/compare_predictive_training.py`
-- Kaggle upload: `kaggle/rover_predictive_comparison.zip`
-- Notebook: `docs/kaggle_predictive_comparison.ipynb`
-- Plain pasteable cell: `docs/kaggle_predictive_comparison_cell.py`
+- Script: `searches/predictive/compare_predictive_training.py`
+- Kaggle upload: `kaggle/packages/rover_predictive_comparison.zip`
+- Notebook: `docs/kaggle/kaggle_predictive_comparison.ipynb`
+- Plain pasteable cell: `docs/kaggle/kaggle_predictive_comparison_cell.py`
 
 The job executes both methods sequentially and creates one downloadable result ZIP.
 

@@ -61,6 +61,8 @@ This table reads the properties at the top of the experiment notes.
 
 | Mask coverage | All four forms contribute; record terrain where even the best form is slow | [[16 - Terrain coverage of existing masks]] |
 
+| Average terrain mask | Averaging difficult patches improved matching but worsened journeys; retain original | [[17 - Average difficult terrain for mask 2]] |
+
 ## Understand the pieces
 - [[Chromosome and output layer]] — which numbers define the design?
 - [[Fitness and fair comparisons]] — what counts as an improvement?

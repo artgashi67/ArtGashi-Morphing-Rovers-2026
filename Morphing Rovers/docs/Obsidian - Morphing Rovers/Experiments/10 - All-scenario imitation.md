@@ -89,8 +89,8 @@ The direct teacher's 2.361953 is a diagnostic reference, not a guaranteed score
 the network can reach.
 
 ## Code and outputs
-- Script: `searches/output/train_predictive_all_scenarios.py`
-- Upload: `kaggle/rover_predictive_kaggle.zip`
+- Script: `searches/predictive/train_predictive_all_scenarios.py`
+- Upload: `kaggle/packages/rover_predictive_kaggle.zip`
 - Outputs: `summary.json`, `scenario_scores.csv`, `trained_candidate.npy`,
   `best_candidate.npy`, `training_examples.npz`.
 - Imported results: `results/kaggle/predictive_all_20261103_184009_769715/`.
