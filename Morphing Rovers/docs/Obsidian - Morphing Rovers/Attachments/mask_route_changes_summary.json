@@ -1,0 +1,280 @@
+{
+  "study": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\masks\\map4_aggressive_mask3_20261106_115147_211420Z",
+  "mask_index": 3,
+  "blend_percent": 25,
+  "selected_scenario": {
+    "map": 4,
+    "scenario": 2,
+    "baseline_fitness": 3.1437292098999023,
+    "trial_fitness": 3.458101987838745,
+    "baseline_steps": 71,
+    "trial_steps": 78,
+    "baseline_path_length": 262.51706074540465,
+    "trial_path_length": 254.415995960301,
+    "baseline_mean_speed_factor": 0.33612935853676057,
+    "trial_mean_speed_factor": 0.2965219777363997,
+    "baseline_final_distance": 4.707826781417399,
+    "trial_final_distance": 5.624426612504856,
+    "first_different_steering_step": 8,
+    "first_different_speed_step": 9,
+    "first_different_movement_mode_step": 11,
+    "first_separated_position_after_step": 9,
+    "fitness_difference": 0.3143727779388428,
+    "same_state_active_speed_gains": 16,
+    "same_state_active_speed_losses": 3
+  },
+  "scenarios_improved": 7,
+  "scenarios_worsened": 19,
+  "scenarios_unchanged": 4,
+  "baseline_fitness": 1.7385856906572978,
+  "trial_fitness": 1.7990334947903952,
+  "same_state_active_speed_gains": 215,
+  "same_state_active_speed_losses": 1032,
+  "same_state_active_speed_unchanged": 6162,
+  "original_mean_speed_when_changed_mask_active": 0.6588736837423603,
+  "trial_mean_speed_at_those_same_states": 0.2515009686577865,
+  "same_patch_best_mode_changes": 1545,
+  "worst_scenarios": [
+    {
+      "map": 3,
+      "scenario": 4,
+      "baseline_fitness": 1.3615859746932983,
+      "trial_fitness": 2.0002682209014893,
+      "baseline_steps": 195,
+      "trial_steps": 286,
+      "baseline_path_length": 1656.4585768357215,
+      "trial_path_length": 1681.7047401694194,
+      "baseline_mean_speed_factor": 0.7722416845651773,
+      "trial_mean_speed_factor": 0.5345534832848535,
+      "baseline_final_distance": 3.2914865250617336,
+      "trial_final_distance": 1.678176388742332,
+      "first_different_steering_step": 4,
+      "first_different_speed_step": 2,
+      "first_different_movement_mode_step": 2,
+      "first_separated_position_after_step": 2,
+      "fitness_difference": 0.6386822462081909,
+      "same_state_active_speed_gains": 7,
+      "same_state_active_speed_losses": 47
+    },
+    {
+      "map": 4,
+      "scenario": 2,
+      "baseline_fitness": 3.1437292098999023,
+      "trial_fitness": 3.458101987838745,
+      "baseline_steps": 71,
+      "trial_steps": 78,
+      "baseline_path_length": 262.51706074540465,
+      "trial_path_length": 254.415995960301,
+      "baseline_mean_speed_factor": 0.33612935853676057,
+      "trial_mean_speed_factor": 0.2965219777363997,
+      "baseline_final_distance": 4.707826781417399,
+      "trial_final_distance": 5.624426612504856,
+      "first_different_steering_step": 8,
+      "first_different_speed_step": 9,
+      "first_different_movement_mode_step": 11,
+      "first_separated_position_after_step": 9,
+      "fitness_difference": 0.3143727779388428,
+      "same_state_active_speed_gains": 16,
+      "same_state_active_speed_losses": 3
+    },
+    {
+      "map": 6,
+      "scenario": 1,
+      "baseline_fitness": 1.6353143453598022,
+      "trial_fitness": 1.86124587059021,
+      "baseline_steps": 305,
+      "trial_steps": 347,
+      "baseline_path_length": 2178.606583377136,
+      "trial_path_length": 2228.897215184601,
+      "baseline_mean_speed_factor": 0.6493611980168545,
+      "trial_mean_speed_factor": 0.5839397248299389,
+      "baseline_final_distance": 4.733020485233834,
+      "trial_final_distance": 2.1729072874402986,
+      "first_different_steering_step": 1,
+      "first_different_speed_step": 2,
+      "first_different_movement_mode_step": 4,
+      "first_separated_position_after_step": 2,
+      "fitness_difference": 0.22593152523040771,
+      "same_state_active_speed_gains": 9,
+      "same_state_active_speed_losses": 24
+    }
+  ],
+  "same_state_probes": [
+    {
+      "step": 1,
+      "position": [
+        2301.60009765625,
+        1703.5999755859375
+      ],
+      "heading_degrees": 0.0,
+      "movement_mode": 0,
+      "cooldown": 0,
+      "morph_requested": true,
+      "original_speed": 0.2852188050746918,
+      "trial_speed_same_state": 0.2852188050746918,
+      "original_movement": [
+        3.1374068558216095,
+        0.0
+      ],
+      "trial_movement_same_state": [
+        3.1374068558216095,
+        0.0
+      ],
+      "original_remaining_vector": [
+        -47.93745568394661,
+        240.800048828125
+      ],
+      "trial_remaining_vector_same_state": [
+        -47.93745568394661,
+        240.800048828125
+      ],
+      "original_teacher_command": 1.0,
+      "trial_teacher_command_same_state": 1.0,
+      "recorded_original_command": 1.0,
+      "teacher_reconstruction_error": 0.0
+    },
+    {
+      "step": 8,
+      "position": [
+        2305.48486328125,
+        1726.18505859375
+      ],
+      "heading_degrees": 102.57696533203125,
+      "movement_mode": 1,
+      "cooldown": 2,
+      "morph_requested": true,
+      "original_speed": 0.26689469814300537,
+      "trial_speed_same_state": 0.26689469814300537,
+      "original_movement": [
+        -0.6392820951265326,
+        2.8653943481428508
+      ],
+      "trial_movement_same_state": [
+        -0.6392820951265326,
+        2.8653943481428508
+      ],
+      "original_remaining_vector": [
+        -48.04553235799847,
+        215.34957147216966
+      ],
+      "trial_remaining_vector_same_state": [
+        -48.04553235799847,
+        215.34957147216966
+      ],
+      "original_teacher_command": 5.339170602397384e-07,
+      "trial_teacher_command_same_state": -0.5,
+      "recorded_original_command": 5.086263021013511e-07,
+      "teacher_reconstruction_error": 2.5290758138387323e-08
+    },
+    {
+      "step": 9,
+      "position": [
+        2304.845458984375,
+        1729.0504150390625
+      ],
+      "heading_degrees": 102.57698822021484,
+      "movement_mode": 1,
+      "cooldown": 1,
+      "morph_requested": true,
+      "original_speed": 0.37452128529548645,
+      "trial_speed_same_state": 0.37452128529548645,
+      "original_movement": [
+        -0.8970773203634118,
+        4.020878218891361
+      ],
+      "trial_movement_same_state": [
+        -0.8970773203634118,
+        4.020878218891361
+      ],
+      "original_remaining_vector": [
+        -47.148332835886585,
+        211.32873115610863
+      ],
+      "trial_remaining_vector_same_state": [
+        -47.148332835886585,
+        211.32873115610863
+      ],
+      "original_teacher_command": -7.241071736006034e-07,
+      "trial_teacher_command_same_state": -1.0,
+      "recorded_original_command": -8.477105034080132e-07,
+      "teacher_reconstruction_error": 1.2360332980740978e-07
+    },
+    {
+      "step": 11,
+      "position": [
+        2303.459228515625,
+        1735.2642822265625
+      ],
+      "heading_degrees": 125.07694244384766,
+      "movement_mode": 1,
+      "cooldown": 0,
+      "morph_requested": true,
+      "original_speed": 0.28686997294425964,
+      "trial_speed_same_state": 0.28686997294425964,
+      "original_movement": [
+        -1.8134300394750318,
+        2.5824584485624267
+      ],
+      "trial_movement_same_state": [
+        -1.8134300394750318,
+        2.5824584485624267
+      ],
+      "original_remaining_vector": [
+        -44.84574964802497,
+        206.55328373893758
+      ],
+      "trial_remaining_vector_same_state": [
+        -44.84574964802497,
+        206.55328373893758
+      ],
+      "original_teacher_command": -1.0,
+      "trial_teacher_command_same_state": -0.507273419702069,
+      "recorded_original_command": -1.0,
+      "teacher_reconstruction_error": 0.0
+    },
+    {
+      "step": 34,
+      "position": [
+        2284.875244140625,
+        1804.077392578125
+      ],
+      "heading_degrees": 101.31409454345703,
+      "movement_mode": 3,
+      "cooldown": 7,
+      "morph_requested": true,
+      "original_speed": 0.1336422711610794,
+      "trial_speed_same_state": 0.6300109624862671,
+      "original_movement": [
+        -0.2884081764970274,
+        1.441496367425783
+      ],
+      "trial_movement_same_state": [
+        -1.3596021025772416,
+        6.795443582126566
+      ],
+      "original_remaining_vector": [
+        -27.78678713600297,
+        138.88113546851173
+      ],
+      "trial_remaining_vector_same_state": [
+        -26.71559320992276,
+        133.52718825381095
+      ],
+      "original_teacher_command": 5.9738114382546e-07,
+      "trial_teacher_command_same_state": 6.213339260105672e-07,
+      "recorded_original_command": 5.086263021013511e-07,
+      "teacher_reconstruction_error": 8.875484172410886e-08
+    }
+  ],
+  "new_rover_journeys": 0,
+  "verification": {
+    "only_selected_mask_changes": true,
+    "all_30_route_pairs_pass_movement_and_turn_checks": true,
+    "all_baseline_active_speeds_reconstructed": true,
+    "maximum_teacher_reconstruction_error": 1.2360332980740978e-07
+  },
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "note": "Own-route averages describe different visited terrain. Fixed-patch speeds isolate the design change but hold modes/positions fixed and are not recoverable time or mission scores. Teacher probes hold the baseline state and morph request fixed, including a previous-speed state input. The four-step forecast is approximate. Saved full mission scores remain authoritative.",
+  "seconds": 21.916911700041965
+}

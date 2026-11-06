@@ -1,0 +1,64 @@
+{
+  "source_recording_patches": 7409,
+  "all_four_masks_searched_independently": true,
+  "neural_parameters_and_other_masks_unchanged": true,
+  "centre_cells_fixed": true,
+  "accepted_updates_replay_to_saved_candidates": true,
+  "accepted_scores_increase": true,
+  "final_proposals_check_against_actual_simulator_speed": true,
+  "maximum_fast_speed_error": 2.2470428318044355e-07,
+  "old_regression_speed_alignment_error": 1.0728836059570312e-06,
+  "old_damaging_mask3_proposal_rejected_by_guards": true,
+  "old_trial_train_guards": {
+    "objective": -0.7579749420297869,
+    "coverage_gain": 0.028139003217352593,
+    "hard_coverage_gain": 0.07982150224858947,
+    "protected_mean_loss": 0.4130123481857171,
+    "worst_protected_patch_loss": 0.8183054029941559,
+    "worst_protected_case_mean_loss": 0.6402177611986796,
+    "worst_case_coverage_mean_loss": 0.0028759469428370076,
+    "passes_guards": false
+  },
+  "old_trial_held_guards": {
+    "objective": -0.8370385413821886,
+    "coverage_gain": 0.024220618136173964,
+    "hard_coverage_gain": 0.0833343945646677,
+    "protected_mean_loss": 0.4514631784003482,
+    "worst_protected_patch_loss": 0.8188496381044388,
+    "worst_protected_case_mean_loss": 0.7449360218915072,
+    "worst_case_coverage_mean_loss": 0.0006783986091613769,
+    "passes_guards": false
+  },
+  "saved_and_reloaded_network_fitness": 3.0870697498321533,
+  "score_matches_original_network_evaluation": true,
+  "only_mask2_changes_from_previous_network_champion": true,
+  "network_chromosome_roundtrip_exact": true,
+  "teacher_winner_is_original": true,
+  "all_120_new_case_scores_reconstructed_from_routes": true,
+  "maximum_reconstructed_score_error": 6.519579631714123e-07,
+  "new_network_cases_improved": 16,
+  "new_network_cases_worsened": 11,
+  "new_network_cases_unchanged": 3,
+  "new_network_gained_collections": [
+    [
+      3,
+      1
+    ]
+  ],
+  "new_network_lost_collections": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "completed_network_resume_repeats_zero_scenarios": true,
+  "network_results_use_network_filenames": true
+}

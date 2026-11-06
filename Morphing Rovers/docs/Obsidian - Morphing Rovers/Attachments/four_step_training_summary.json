@@ -1,0 +1,46 @@
+{
+  "baseline_fitness": 3.0870697697003684,
+  "baseline_collected": 17,
+  "winner": "baseline",
+  "best_fitness": 3.0870697697003684,
+  "complete": true,
+  "trials": [
+    {
+      "epoch": 25,
+      "fitness": 3.627809774875641,
+      "collected": 17,
+      "difference_from_baseline": 0.5407400051752727,
+      "candidate_fingerprint": "1b915c0b97b60256525d8ad194d6c70d05f40f2315c0d432cf257d347bf725b4",
+      "raw_mse": 0.5079591870307922,
+      "command_mse": 0.506079912185669,
+      "turn_mae_degrees": 27.18544363975525
+    },
+    {
+      "epoch": 100,
+      "fitness": 3.139300759633382,
+      "collected": 19,
+      "difference_from_baseline": 0.05223098993301356,
+      "candidate_fingerprint": "ffdf3d93183b21d8f67211a22b476342a706849d2d6e6e99961923f02c292d6d",
+      "raw_mse": 0.5056041479110718,
+      "command_mse": 0.5037305951118469,
+      "turn_mae_degrees": 27.125917375087738
+    }
+  ],
+  "trainable_parameters": 41,
+  "masks_fixed": true,
+  "teacher": "four-step, labels on starting NN journeys",
+  "note": "No direct-teacher examples mixed in. Training fits fixed features; full journeys can diverge after updates. All examples and checkpoint selection use the same 30 known challenge scenarios, not unseen validation.",
+  "examples": 11229,
+  "learning_rate": 0.0001,
+  "before_training": {
+    "raw_mse": 0.5109650492668152,
+    "command_mse": 0.5090459585189819,
+    "turn_mae_degrees": 27.25136697292328
+  },
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "minutes": 10.948383704999772,
+  "collection_winner": "epoch_100",
+  "best_collection_count": 19,
+  "best_collection_fitness": 3.139300759633382
+}

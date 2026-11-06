@@ -1,0 +1,18 @@
+{
+  "candidate_unchanged": true,
+  "sampled_terrain_inside_recorded_view": true,
+  "maximum_baseline_speed_error": 9.5367431640625e-07,
+  "maximum_small_crop_vs_full_view_speed_error": 3.5762786865234375e-07,
+  "csv_speed_factors_match_npz": true,
+  "summary_counts_recalculated": {
+    "slow_positions_reaching_threshold_any_heading": 8,
+    "slow_positions_remaining_below_threshold_all_sampled_headings": 52,
+    "slow_positions_reaching_threshold_within_45": 3,
+    "slow_positions_reaching_threshold_in_target_sector": 3
+  },
+  "persistent_slow_patch_subset_shape": [
+    52,
+    11,
+    11
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "all_three_proposals_start_from_original": true,
+  "exact_blends_and_mask_bounds_valid": true,
+  "only_mask_2_changes": true,
+  "summary_means_and_collection_counts_match_csv": true,
+  "all_case_rows_complete_and_unique_within_arm": true,
+  "finite_aligned_route_arrays": true,
+  "maximum_movement": {
+    "baseline": 10.962471716614866,
+    "blend_25": 10.94033363148251,
+    "blend_50": 10.955760711641584,
+    "blend_100": 10.959779981424354
+  },
+  "maximum_turn_degrees": {
+    "baseline": 45.00001525878906,
+    "blend_25": 45.00001525878906,
+    "blend_50": 45.00001525878906,
+    "blend_100": 45.00001525878906
+  },
+  "maximum_reconstructed_fitness_error": 2.757723036594939e-07,
+  "case_comparisons": {
+    "blend_25": {
+      "improved": 11,
+      "worsened": 17,
+      "unchanged": 2
+    },
+    "blend_50": {
+      "improved": 11,
+      "worsened": 16,
+      "unchanged": 3
+    },
+    "blend_100": {
+      "improved": 10,
+      "worsened": 16,
+      "unchanged": 4
+    }
+  },
+  "map4_scenario2": {
+    "baseline": {
+      "fitness": 3.1437292098999023,
+      "steps": 71,
+      "path_length": 262.51706074540465,
+      "mean_movement": 3.6974233907803473,
+      "collected": true
+    },
+    "blend_25": {
+      "fitness": 3.458101987838745,
+      "steps": 78,
+      "path_length": 254.3102739072364,
+      "mean_movement": 3.260388127015851,
+      "collected": true
+    },
+    "blend_50": {
+      "fitness": 3.1437292098999023,
+      "steps": 71,
+      "path_length": 256.6775416776065,
+      "mean_movement": 3.61517664334657,
+      "collected": true
+    },
+    "blend_100": {
+      "fitness": 3.1437292098999023,
+      "steps": 71,
+      "path_length": 256.73238999226623,
+      "mean_movement": 3.615949154820651,
+      "collected": true
+    }
+  },
+  "retained_teacher_matches_lowest_fitness": true,
+  "winner": "baseline",
+  "reference_candidate_and_source_patch_unchanged": true,
+  "actual_network_evaluated": false
+}

@@ -1,0 +1,60 @@
+{
+  "only_mask_2_changed": true,
+  "mask_bounds_valid": true,
+  "previous_champion_files_unchanged": true,
+  "retained_candidates_match_winners": true,
+  "all_120_case_rows_unique_and_complete": true,
+  "summary_scores_and_collection_counts_match_csv": true,
+  "route_arrays_finite_and_aligned": true,
+  "maximum_movement": {
+    "original_teacher": 10.962471716614866,
+    "mask_teacher": 10.944536726181857,
+    "original_network": 10.939813991043858,
+    "mask_network": 10.921663956417724
+  },
+  "maximum_turn_degrees": {
+    "original_teacher": 45.00001525878906,
+    "mask_teacher": 45.000030517578125,
+    "original_network": 45.00048828125,
+    "mask_network": 45.00001525878906
+  },
+  "maximum_fitness_reconstruction_error": 5.469704031924039e-07,
+  "case_comparisons": {
+    "teacher": {
+      "improved": 7,
+      "worsened": 21,
+      "unchanged": 2
+    },
+    "network": {
+      "improved": 18,
+      "worsened": 12,
+      "unchanged": 0
+    }
+  },
+  "map4_scenario2": {
+    "original_teacher": {
+      "steps": 71,
+      "path_length": 262.51706074540465,
+      "mean_movement_distance": 3.6974233907803473,
+      "fitness": 3.1437292098999023
+    },
+    "mask_teacher": {
+      "steps": 76,
+      "path_length": 256.87000135330356,
+      "mean_movement_distance": 3.3798684388592575,
+      "fitness": 3.368281126022339
+    },
+    "original_network": {
+      "steps": 154,
+      "path_length": 424.73993595836185,
+      "mean_movement_distance": 2.758051532197155,
+      "fitness": 6.871293544769287
+    },
+    "mask_network": {
+      "steps": 124,
+      "path_length": 339.4376931830202,
+      "mean_movement_distance": 2.7374007514759695,
+      "fitness": 5.523981094360352
+    }
+  }
+}

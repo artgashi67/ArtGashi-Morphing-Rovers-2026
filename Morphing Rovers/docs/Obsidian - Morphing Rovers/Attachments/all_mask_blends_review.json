@@ -1,0 +1,60 @@
+{
+  "archive_sha256": "b3a0bb7d2b063d9cde4b976ed9cfb20fc2040959e2898e690ff8b320dfeb844a",
+  "archive_crc_ok": true,
+  "all_24_candidates_match_requested_blends": true,
+  "all_720_case_scores_and_collection_flags_verified": true,
+  "maximum_reconstructed_score_error": 2.4760103523036037e-07,
+  "saved_winner_is_unchanged_baseline": true,
+  "source_counts": {
+    "historical_other_versions": 11,
+    "mixed_versions_checkpoint": 1,
+    "new": 12
+  },
+  "baseline_fitness": 1.738585682710012,
+  "baseline_collected": 28,
+  "same_environment_trials": 12,
+  "same_environment_improvements": 0,
+  "closest_same_environment_proposal": {
+    "stage": "small",
+    "mask_index": 3,
+    "amount": 0.02,
+    "fitness": 1.7610673427581787,
+    "collected": 29,
+    "candidate_fingerprint": "72479f72fac4cc531a84f60afb7c6b71ba3b0ee7994f2b5bb3fd10a51890515f",
+    "result_source": "new",
+    "eligible_for_current_winner": true,
+    "folder": "small/mask_3_blend_02"
+  },
+  "closest_relative_fitness_increase_percent": 1.2931004937946744,
+  "closest_case_comparison": {
+    "improved": 12,
+    "worsened": 14,
+    "unchanged": 4
+  },
+  "higher_collection_candidates": [
+    {
+      "stage": "small",
+      "mask_index": 3,
+      "amount": 0.02,
+      "fitness": 1.7610673427581787,
+      "collected": 29,
+      "candidate_fingerprint": "72479f72fac4cc531a84f60afb7c6b71ba3b0ee7994f2b5bb3fd10a51890515f",
+      "result_source": "new",
+      "eligible_for_current_winner": true,
+      "folder": "small/mask_3_blend_02"
+    }
+  ],
+  "gained_collections": {
+    "small/mask_3_blend_02": [
+      {
+        "map": 2,
+        "scenario": 1,
+        "old_fitness": 1.6669301986694336,
+        "new_fitness": 1.5673919916152954
+      }
+    ]
+  },
+  "kaggle_minutes": 31.73735280658333,
+  "actual_network_evaluated": false,
+  "new_rover_simulations_for_review": 0
+}

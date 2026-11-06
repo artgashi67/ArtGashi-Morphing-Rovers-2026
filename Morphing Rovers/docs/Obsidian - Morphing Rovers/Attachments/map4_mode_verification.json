@@ -1,0 +1,10 @@
+{
+  "candidate_unchanged": true,
+  "movement_matches_pre_switch_speed": true,
+  "mode_and_cooldown_transitions_match_simulator": true,
+  "previous_local_trajectory_exactly_reproduced": true,
+  "csv_and_patch_array_agree": true,
+  "summary_counts_and_means_match_csv": true,
+  "reference_recording": "Morphing Rovers\\results\\masks\\lookahead_masks_20261105_170833_781606Z",
+  "recorded_steps": 71
+}

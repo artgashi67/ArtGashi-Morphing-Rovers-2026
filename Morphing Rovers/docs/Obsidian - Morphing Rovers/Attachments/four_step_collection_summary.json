@@ -1,0 +1,13 @@
+{
+  "cases": 30,
+  "examples": 11229,
+  "source_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+  "teacher": "four-step",
+  "horizon": 4,
+  "old_direct_teacher_examples": 0,
+  "collection_minutes": 9.026627063333097,
+  "sources": {
+    "new_observed_journey": 29,
+    "verified_single_case_diagnostic": 1
+  }
+}

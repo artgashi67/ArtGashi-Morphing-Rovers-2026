@@ -1,0 +1,149 @@
+{
+  "source_recording": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\masks\\lookahead_masks_20261105_170833_781606Z",
+  "recording_sha256": "4160c8fff13e15666b41de6589a99650c7cf29710b676db87823a9397837ec79",
+  "seed": 44,
+  "coordinate_steps": [
+    0.02,
+    0.005
+  ],
+  "limits": {
+    "max_cell_change": 0.1,
+    "max_protected_patch_loss": 0.02,
+    "max_protected_case_mean_loss": 0.002,
+    "max_case_coverage_mean_loss": 0.001
+  },
+  "patches": 7409,
+  "train_scenarios": 18,
+  "held_scenarios": 12,
+  "baseline_fast_speed_error": 2.2470428318044355e-07,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "proposals": [
+    {
+      "mask_index": 0,
+      "folder": "mask_0",
+      "candidate_fingerprint": "a6c3e85681371cb2a0658efd95be448355af720e7a7054c2667cba07a62d2102",
+      "changed_cells": 0,
+      "maximum_cell_change": 0.0,
+      "accepted_coordinate_updates": 0,
+      "eligible": false,
+      "training": {
+        "objective": 0.0,
+        "coverage_gain": 0.0,
+        "hard_coverage_gain": 0.0,
+        "protected_mean_loss": 0.0,
+        "worst_protected_patch_loss": 0.0,
+        "worst_protected_case_mean_loss": 0.0,
+        "worst_case_coverage_mean_loss": 0.0,
+        "passes_guards": true
+      },
+      "held_scenarios": {
+        "objective": 0.0,
+        "coverage_gain": 0.0,
+        "hard_coverage_gain": 0.0,
+        "protected_mean_loss": 0.0,
+        "worst_protected_patch_loss": 0.0,
+        "worst_protected_case_mean_loss": 0.0,
+        "worst_case_coverage_mean_loss": 0.0,
+        "passes_guards": true
+      },
+      "maximum_fast_speed_error": 2.2470428318044355e-07,
+      "rank_score": 0.0
+    },
+    {
+      "mask_index": 1,
+      "folder": "mask_1",
+      "candidate_fingerprint": "a6c3e85681371cb2a0658efd95be448355af720e7a7054c2667cba07a62d2102",
+      "changed_cells": 0,
+      "maximum_cell_change": 0.0,
+      "accepted_coordinate_updates": 0,
+      "eligible": false,
+      "training": {
+        "objective": 0.0,
+        "coverage_gain": 0.0,
+        "hard_coverage_gain": 0.0,
+        "protected_mean_loss": 0.0,
+        "worst_protected_patch_loss": 0.0,
+        "worst_protected_case_mean_loss": 0.0,
+        "worst_case_coverage_mean_loss": 0.0,
+        "passes_guards": true
+      },
+      "held_scenarios": {
+        "objective": 0.0,
+        "coverage_gain": 0.0,
+        "hard_coverage_gain": 0.0,
+        "protected_mean_loss": 0.0,
+        "worst_protected_patch_loss": 0.0,
+        "worst_protected_case_mean_loss": 0.0,
+        "worst_case_coverage_mean_loss": 0.0,
+        "passes_guards": true
+      },
+      "maximum_fast_speed_error": 1.8805639800945073e-07,
+      "rank_score": 0.0
+    },
+    {
+      "mask_index": 2,
+      "folder": "mask_2",
+      "candidate_fingerprint": "62d7e7f57c7cba5107cbf046a3f9f18bfda5137e6de97960e2cd82b26ac1760a",
+      "changed_cells": 105,
+      "maximum_cell_change": 0.02499997615814209,
+      "accepted_coordinate_updates": 131,
+      "eligible": true,
+      "training": {
+        "objective": 0.00014403816356790814,
+        "coverage_gain": 0.0001554741717885761,
+        "hard_coverage_gain": 2.6877657875286345e-05,
+        "protected_mean_loss": 1.243741857915557e-05,
+        "worst_protected_patch_loss": 0.0010600090026855469,
+        "worst_protected_case_mean_loss": 0.0,
+        "worst_case_coverage_mean_loss": 0.0,
+        "passes_guards": true
+      },
+      "held_scenarios": {
+        "objective": 0.00017921075102786104,
+        "coverage_gain": 0.00018568706013499567,
+        "hard_coverage_gain": 4.971320238073425e-05,
+        "protected_mean_loss": 1.566645514875088e-05,
+        "worst_protected_patch_loss": 0.0007827281951904297,
+        "worst_protected_case_mean_loss": 0.0,
+        "worst_case_coverage_mean_loss": 0.0,
+        "passes_guards": true
+      },
+      "maximum_fast_speed_error": 2.0434863579055218e-07,
+      "rank_score": 0.00014403816356790814
+    },
+    {
+      "mask_index": 3,
+      "folder": "mask_3",
+      "candidate_fingerprint": "1f0dbbd00a4ad137524e91897fd21d140e98bd36d755b86fe09495b452673204",
+      "changed_cells": 108,
+      "maximum_cell_change": 0.02499997615814209,
+      "accepted_coordinate_updates": 171,
+      "eligible": true,
+      "training": {
+        "objective": 0.00039274996567698994,
+        "coverage_gain": 0.0003817864671808531,
+        "hard_coverage_gain": 0.0003252522461532405,
+        "protected_mean_loss": 7.583131229024167e-05,
+        "worst_protected_patch_loss": 0.005124807357788086,
+        "worst_protected_case_mean_loss": 0.0,
+        "worst_case_coverage_mean_loss": 0.0,
+        "passes_guards": true
+      },
+      "held_scenarios": {
+        "objective": 0.00030592687413859396,
+        "coverage_gain": 0.0003367404210143688,
+        "hard_coverage_gain": 0.0003326038677100957,
+        "protected_mean_loss": 9.855774036541131e-05,
+        "worst_protected_patch_loss": 0.004240810871124268,
+        "worst_protected_case_mean_loss": 0.0,
+        "worst_case_coverage_mean_loss": 0.0,
+        "passes_guards": true
+      },
+      "maximum_fast_speed_error": 2.1545114936571963e-07,
+      "rank_score": 0.00030592687413859396
+    }
+  ],
+  "objective": "scenario-balanced coverage gain + 0.5 * difficult-coverage gain - 2 * protected-speed loss",
+  "note": "Held scenarios screen four final proposals; selecting among them uses that holdout. All are recorded known challenge cases, not unseen maps. Fixed-patch guards cannot guarantee preservation on new routes. Original centre cells and all neural parameters remain fixed."
+}

@@ -1,4 +1,5 @@
 .venv/
+/Morphing Rovers - Your Build/
 __pycache__/
 *.pyc
 .env
@@ -14,9 +15,14 @@ Morphing Rovers/results/predictive/learning_rate_comparison*/
 Morphing Rovers/results/masks/teacher_masks_*/
 Morphing Rovers/results/masks/lookahead_masks_*/
 Morphing Rovers/results/masks/mask2_lookahead_updates_*/
+Morphing Rovers/results/masks/map4_specialist_*/
+Morphing Rovers/results/masks/map4_aggressive_*/
+Morphing Rovers/results/masks/all_mask_blends_*/
 Morphing Rovers/results/masks/mask2_average_*/
 Morphing Rovers/results/teacher/mask_vs_route_*/
 Morphing Rovers/results/teacher/waypoint_comparison_*/
+Morphing Rovers/results/teacher/scenario_modes_*/
+Morphing Rovers/results/teacher/scenario_headings_*/
 rover_waypoint_teacher.zip
 Morphing Rovers/results/predictive/predictive_own_journeys_*/
 Morphing Rovers/results/predictive/predictive_comparison_*/
@@ -26,3 +32,8 @@ Morphing Rovers/results/kaggle/
 references/
 
 kaggle/archive/
+rover_all_mask_blends.zip
+Morphing Rovers/results/teacher/mask_route_changes_*/
+Morphing Rovers/results/masks/mask_coverage_*/
+Morphing Rovers/results/teacher/lost_sample_*/
+Morphing Rovers/results/predictive/four_step_steering_*/

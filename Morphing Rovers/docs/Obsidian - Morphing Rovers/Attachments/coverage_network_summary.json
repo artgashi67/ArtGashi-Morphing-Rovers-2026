@@ -1,0 +1,28 @@
+{
+  "baseline_fitness": 3.3506561795870464,
+  "baseline_collected": 19,
+  "winner": "mask_2",
+  "best_fitness": 3.0870697697003684,
+  "trials": [
+    {
+      "mask_index": 3,
+      "fitness": 3.4975114464759827,
+      "collected": 18,
+      "difference_from_baseline": 0.14685526688893624,
+      "candidate_fingerprint": "c23ee765382e92f7c26bc806ec3848de85e6f1be0a26c8635340ee5699eef771",
+      "maximum_cell_change_from_network_baseline": 0.02499997615814209
+    },
+    {
+      "mask_index": 2,
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "difference_from_baseline": -0.26358640988667803,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "maximum_cell_change_from_network_baseline": 0.02500009536743164
+    }
+  ],
+  "complete": true,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "note": "Actual saved controller, no steering override and no neural training. Coordinate deltas are added to its existing champion masks; other masks and NN parameters remain unchanged. The patch-screen guarantees concern the original teacher masks, not these new network routes."
+}

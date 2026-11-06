@@ -1,0 +1,104 @@
+{
+  "only_mask3_changes_and_mask2_original": true,
+  "fresh_original_and_exact_blends_verified": true,
+  "same_source_inputs_as_mask2_experiment": true,
+  "bounds_valid": true,
+  "summary_scores_and_collection_counts_match_csv": true,
+  "all_120_rows_complete_with_unique_cases_per_arm": true,
+  "finite_aligned_trajectories_and_movement_limits_valid": true,
+  "route_limits": {
+    "baseline": {
+      "maximum_movement": 10.962471716614866,
+      "maximum_turn_degrees": 45.00001525878906
+    },
+    "blend_25": {
+      "maximum_movement": 10.947173655359277,
+      "maximum_turn_degrees": 45.00001525878906
+    },
+    "blend_50": {
+      "maximum_movement": 10.940918360996278,
+      "maximum_turn_degrees": 45.000030517578125
+    },
+    "blend_100": {
+      "maximum_movement": 10.94091650940305,
+      "maximum_turn_degrees": 45.00001525878906
+    }
+  },
+  "maximum_fitness_reconstruction_error": 2.757723036594939e-07,
+  "case_comparisons": {
+    "blend_25": {
+      "improved": 7,
+      "worsened": 19,
+      "unchanged": 4
+    },
+    "blend_50": {
+      "improved": 9,
+      "worsened": 15,
+      "unchanged": 6
+    },
+    "blend_100": {
+      "improved": 5,
+      "worsened": 19,
+      "unchanged": 6
+    }
+  },
+  "map4_scenario2": {
+    "baseline": {
+      "fitness": 3.1437292098999023,
+      "steps": 71,
+      "path_length": 262.51706074540465,
+      "mean_movement": 3.6974233907803473
+    },
+    "blend_25": {
+      "fitness": 3.458101987838745,
+      "steps": 78,
+      "path_length": 254.415995960301,
+      "mean_movement": 3.2617435379525768
+    },
+    "blend_50": {
+      "fitness": 3.458101987838745,
+      "steps": 78,
+      "path_length": 258.07159003541506,
+      "mean_movement": 3.3086101286591676
+    },
+    "blend_100": {
+      "fitness": 3.1437292098999023,
+      "steps": 71,
+      "path_length": 263.73803004219786,
+      "mean_movement": 3.7146201414394064
+    }
+  },
+  "mask2_vs_mask3": [
+    {
+      "amount": 0.25,
+      "mask2_fitness": 1.7928103804588318,
+      "mask3_fitness": 1.7990334947903952,
+      "mask2_collected": 28,
+      "mask3_collected": 28
+    },
+    {
+      "amount": 0.5,
+      "mask2_fitness": 1.7856713692347208,
+      "mask3_fitness": 1.8006727576255799,
+      "mask2_collected": 28,
+      "mask3_collected": 28
+    },
+    {
+      "amount": 1.0,
+      "mask2_fitness": 1.7934472680091857,
+      "mask3_fitness": 1.8368510127067565,
+      "mask2_collected": 28,
+      "mask3_collected": 28
+    }
+  ],
+  "source_patch_speed_response": {
+    "original": 0.1336422711610794,
+    "blend_25": 0.6300110816955566,
+    "blend_50": 0.9742259979248047,
+    "blend_100": 1.0
+  },
+  "saved_teacher_matches_winner": true,
+  "winner": "baseline",
+  "source_files_unchanged": true,
+  "actual_network_evaluated": false
+}

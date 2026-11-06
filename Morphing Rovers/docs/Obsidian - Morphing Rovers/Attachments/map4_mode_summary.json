@@ -1,0 +1,38 @@
+{
+  "map": 4,
+  "scenario": 2,
+  "movement_steps": 71,
+  "fitness": 3.1437292098999023,
+  "collected": true,
+  "teacher": "four-step lookahead",
+  "source_candidate": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\masks\\mask2_lookahead_updates_20261105_171752_582126Z\\best_teacher_candidate.npy",
+  "slow_threshold": 0.5,
+  "gap_threshold": 0.05,
+  "mean_active_speed_factor": 0.33612935853676057,
+  "mean_best_available_speed_factor": 0.35116626700045356,
+  "slow_steps": 60,
+  "all_masks_slow_steps": 60,
+  "slow_step_categories": {
+    "all_masks_slow": 60,
+    "not_slow": 11
+  },
+  "speed_gap_categories_all_steps": {
+    "cooldown": 6,
+    "no_gap_above_threshold": 64,
+    "switch_after_speed_measurement": 1
+  },
+  "morph_requests": 71,
+  "accepted_switches": 8,
+  "path_length": 262.51706074540465,
+  "start_distance": 244.9320526123047,
+  "average_movement_distance": 3.6974233907803473,
+  "verification": {
+    "candidate_unchanged": true,
+    "movement_matches_pre_switch_speed": true,
+    "mode_and_cooldown_transitions_match_simulator": true
+  },
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "note": "Descriptive diagnostic on the actual route, not an intervention. Best speed is measured at the same position and heading, ignoring whether switching is currently legal. Movement uses the old mode even on a switching step. Counts are not recoverable-time estimates. No weights or masks changed.",
+  "minutes": 0.07617845833301544
+}

@@ -1,0 +1,11 @@
+{
+  "observer_preserves_all_cached_NN_route_fields_exactly": true,
+  "observer_preserves_cached_score": true,
+  "takeover_prefix_state_and_memory_verified": true,
+  "masks_and_weights_unchanged": true,
+  "recorded_features_reproduce_NN_commands": true,
+  "feature_command_max_error": 9.5367431640625e-07,
+  "saved_takeover_prefixes_match_all_NN_route_fields": true,
+  "control_scores_independently_reconstructed": true,
+  "maximum_control_score_error": 1.0441705766695009e-07
+}

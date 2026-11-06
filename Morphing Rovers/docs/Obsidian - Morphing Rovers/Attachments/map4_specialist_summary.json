@@ -1,0 +1,60 @@
+{
+  "scenario_count": 30,
+  "mask_screen": {
+    "mask_index": 2,
+    "representative_steps": [
+      57,
+      34,
+      18,
+      10
+    ],
+    "minimum_representative_separation": 22,
+    "amounts": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "difficult_patch_count": 52,
+    "broader_patch_count": 7409,
+    "baseline_difficult_group_speed": 0.2502292271416921,
+    "proposed_difficult_group_speed": 0.30496994148080164,
+    "baseline_broader_group_speed": 0.6766846953398593,
+    "proposed_broader_group_speed": 0.6923534381058168,
+    "selected_proposal": {
+      "trial": 6,
+      "source_step": 34,
+      "amount": 0.1
+    },
+    "note": "Screen scores are mean best-of-four speed factors on fixed recorded patches. The broader average must not decrease, but individual patches can worsen. Screened matching does not guarantee better missions. Nearby source patches overlap."
+  },
+  "lookahead_horizon": 4,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "teacher_reference_cached": true,
+  "arms": {
+    "original_teacher": {
+      "fitness": 1.7385856906572978,
+      "collected": 28,
+      "seconds": null
+    },
+    "mask_teacher": {
+      "fitness": 1.8017879088719686,
+      "collected": 28,
+      "seconds": 160.57084060000489
+    },
+    "original_network": {
+      "fitness": 3.3506561795870464,
+      "collected": 19,
+      "seconds": 40.4393530000234
+    },
+    "mask_network": {
+      "fitness": 3.8199729561805724,
+      "collected": 16,
+      "seconds": 27.17997070000274
+    }
+  },
+  "retained_teacher_masks": "original teacher masks",
+  "retained_network": "previous best network mask",
+  "note": "Teacher and network compared separately on all 30 known challenge cases; not unseen validation. Teacher steering rule and weights are fixed; only mask 2 can change. Network reference uses the current 3.350656 candidate, not the older 3.380891 candidate. Matching screen is a proxy; full fitness selects winners. No neural training was performed.",
+  "minutes": 5.225769430000218
+}

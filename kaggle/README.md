@@ -8,3 +8,19 @@ Notebooks and pasteable cells live in `Morphing Rovers/docs/kaggle/`.
 The ZIPs retain their original internal structure and experiment settings.
 Updated notebook launchers find entry scripts by filename, so they work with
 these snapshots as well as the reorganized source tree.
+
+The current individual-mask continuation uses `packages/rover_all_mask_blends.zip`.
+Upload it as dataset `rover-all-mask-blends`, then open
+`Morphing Rovers/docs/kaggle/kaggle_all_mask_blends.ipynb` (or paste its companion
+`kaggle_all_mask_blends_cell.py`). Choose CPU and Save Version → Save & Run All.
+Eleven completed full sweeps and three partial scenarios are included; 387
+scenario simulations remain. Different-library history is retained but excluded
+from winner selection. If no included baseline matches the runtime versions,
+the runner evaluates a fresh baseline control. Outputs include a score heatmap,
+per-scenario checkpoints, candidates, routes, provenance, and a downloadable ZIP.
+
+Checkpoint-loader repair: the updated all-mask cell also repairs the initial
+uploaded package in its writable working copy. JSON-loaded routes are merged
+into `Record`'s default-list dictionaries, so untouched scenarios can record
+their first coordinates. Existing saved scenarios are preserved; a dataset
+re-upload is not required when using the updated cell.

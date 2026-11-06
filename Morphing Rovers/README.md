@@ -9,6 +9,15 @@ training live together in **`searches/predictive/`**.
 
 | Task | Open this file |
 |---|---|
+| Train the current steering row from four-step teacher labels on NN journeys | `searches/predictive/train_four_step_steering.py` (25/100 updates; masks fixed) |
+| Diagnose a lost NN collection and check teacher takeover from identical states | `searches/diagnostics/diagnose_lost_sample.py` (default Map 1, Scenario 2; no training) |
+| Search small individual mask-cell changes with coverage protection | `searches/masks/search_mask_coverage.py` (`--screen-only`; then `--resume FOLDER --evaluate-top 2`) |
+| Explain where a saved mask trial changes movement and teacher decisions | `searches/diagnostics/diagnose_mask_route_changes.py` (offline; no new journeys) |
+| Small changes on all masks, then aggressive changes, reusing finished tests | `searches/masks/compare_all_mask_blends.py` (`--plan-only` previews; `--resume FOLDER` continues) |
+| Compare 25%, 50%, and 100% blends by full teacher fitness | `searches/masks/test_map4_aggressive_blends.py` (default mask 2; `--mask-index 3` for mask 3) |
+| Test a small mask-2 change using difficult Map 4 patches | `searches/masks/test_map4_specialist_mask.py` |
+| Explain slow movement on Map 4, Scenario 2 | `searches/diagnostics/inspect_scenario_modes.py` |
+| Compare headings at the recorded slow positions | `searches/diagnostics/inspect_scenario_headings.py` |
 | Compare four-step and larger-view teachers | `searches/diagnostics/compare_waypoint_teachers.py` |
 | Compare mask changes and terrain-aware routes | `searches/diagnostics/compare_masks_and_routes.py` |
 | Record terrain and compare masks | `searches/masks/inspect_teacher_masks.py` (use `--teacher lookahead` for current routes) |
@@ -64,23 +73,37 @@ contains the external repository we examined.
 
 ## Current saved network
 
-The best tested saved network is in:
+The best tested saved candidate by challenge fitness is:
 
 ```text
-results/masks/mask2_lookahead_updates_20261105_171752_582126Z/best_network_candidate.npy
+results/masks/mask_coverage_20261106_133215_245804Z/best_network_candidate.npy
 ```
 
-Its local fitness is **3.350656**, with **19/30 collections**.
-This changes only mask 2 from the earlier 3.380890 checkpoint; network weights
-stay unchanged. The original is reevaluated locally in the same run for comparison.
-No new training-example dataset was collected for this mask change. Earlier
-accumulated examples remain in
-`results/kaggle/learning_rate_comparison_20261104_185320_475817Z/training_examples.npz`.
+Local fitness is **3.087070**, with **17/30 collections**. That file remains
+the lowest-fitness saved NN. Only mask-2 cell values differ from its source;
+it was freshly reevaluated after saving.
 
-The lookahead teacher separately retains the original masks at fitness 1.738586.
-Its retained input candidate is `best_teacher_candidate.npy` in the new run.
-That teacher score is not an exported-network result. Fixed-reference experiments
-retain their explicit original checkpoint defaults for reproducibility.
+A newer **19/30-collection alternative** has fitness **3.139301**:
+
+```text
+results/predictive/four_step_steering_20261106_144038_138607Z/best_collection_candidate.npy
+```
+
+Four-step teacher imitation changes only 40 steering weights and one bias.
+Its all-30-case evaluation recovers Map 1, Scenario 2. This is 6.31% lower
+fitness than the previous 19-collection checkpoint at **3.350656**, which remains
+in `results/masks/mask2_lookahead_updates_20261105_171752_582126Z/best_network_candidate.npy`.
+Keep the fitness winner and higher-collection alternative separately.
+
+Method: `docs/guides/mask_coverage_search.md`; Obsidian experiment 29.
+The lookahead teacher separately retains original masks at **1.738586 / 28**.
+Its candidate remains in the earlier mask2_lookahead_updates run. Neither new
+cell proposal improved its teacher fitness. Teacher scores require the steering
+override and are separate from actual saved-controller results.
+
+Four-step teacher training uses 11,229 newly labelled NN states in `results/predictive/four_step_steering_20261106_144038_138607Z/training_examples.npz`. Earlier direct-teacher training data remain
+in `results/kaggle/learning_rate_comparison_20261104_185320_475817Z/training_examples.npz`.
+Existing fixed-reference experiments retain their original defaults.
 
 The larger-view waypoint teacher was tested on all 30 cases on Kaggle and
 rejected: fitness **2.111872 vs 1.738586** for four-step lookahead, both with
@@ -88,8 +111,37 @@ rejected: fitness **2.111872 vs 1.738586** for four-step lookahead, both with
 are in `results/kaggle/waypoint_comparison_20261105_174918_833383Z/`; see
 `docs/guides/waypoint_teacher.md`. No network was trained in that comparison.
 
+Latest imitation test: `results/predictive/four_step_steering_20261106_144038_138607Z/`.
+Neither trained checkpoint beats the starting NN's full fitness of 3.087070. Keep its 17-collection checkpoint. Separately preserve update 100: **3.139301 / 19 collections**. It recovers Map 1, Scenario 2 and improves on the earlier 3.350656 / 19-collection NN by 6.31% in fitness. This is a useful higher-collection alternative, while 3.087070 remains the fitness winner. The method uses four-step labels on the starting NN's own journeys,
+with masks fixed and only 41 output parameters trainable. See Obsidian experiment
+31 and `docs/guides/four_step_steering_training.md`.
+
+Current steering diagnostic: `results/teacher/lost_sample_20261106_142213_453099Z/`.
+On Map 1, Scenario 2 the current NN misses at 500 steps, about 60 units away.
+The teacher with the same candidate collects at 301 steps; takeover at step 400
+collects at 445. Prefix state and recurrent memory match exactly. No training or
+exported-controller update was performed; see Obsidian experiment 30.
+
 Current mask evidence:
 
+- `results/kaggle/all_mask_blends_20261106_b3a0bb7d/`: completed 24-combination blend study;
+  12 fresh Kaggle sweeps, 11 historical local sweeps, and one mixed checkpoint.
+  The original teacher wins mean fitness at 1.738586 / 28 samples. Mask 3 at 2%
+  reaches 29 samples at 1.761067; it fixes Map 2, Scenario 1 and is retained in
+  `alternatives/teacher_29_samples_mask3_blend02.npy`. This requires the teacher
+  steering override and is not a saved-neural-controller score. All 720 stored
+  case scores and candidate fingerprints passed import validation.
+
+- `results/masks/map4_aggressive_mask3_20261106_115147_211420Z/`: same blends
+  applied to the form active at the original source step, with mask 2 original.
+  Local source-patch speed improves strongly; full teacher fitness worsens for
+  all three proposals. The original teacher masks remain retained.
+- `results/masks/map4_aggressive_20261106_111947_179401Z/`: 25%, 50%, and 100%
+  blends toward the same step-34 patch, each driven on all 30 teacher cases.
+  All are worse than the original teacher masks; the actual network was not evaluated.
+- `results/masks/map4_specialist_20261106_110645_494212Z/`: 12 small mask-2
+  proposals screened on difficult Map 4 terrain. The selected proposal improved
+  recorded matching but worsened full teacher and network fitness; it was rejected.
 - `results/masks/lookahead_masks_20261105_170833_781606Z/`: current lookahead-route
   terrain, mask contributions, and slow/aligned-section diagnostics.
 - `results/masks/teacher_masks_20261104_223151_305122Z/`: terrain patches, mask
@@ -98,6 +150,14 @@ Current mask evidence:
   comparison picture, and paired journey results. The mask change was rejected.
 
 ## Kaggle and notes
+
+Current mask continuation: `docs/kaggle/kaggle_all_mask_blends.ipynb`, with
+workspace `kaggle/packages/rover_all_mask_blends.zip` uploaded as dataset
+`rover-all-mask-blends`. It tests small changes on every mask before aggressive
+changes, preserving 11 completed sweeps and three partial scenarios. There are
+387 remaining scenario simulations. Historical/mixed-library results are
+labelled separately and excluded from current-environment winner selection.
+See Obsidian experiment 27 for the local progress and continuation rules.
 
 - Open notebooks or copy cells from `docs/kaggle/`.
 - Upload the appropriate ZIP from the workspace's `kaggle/packages/` folder.

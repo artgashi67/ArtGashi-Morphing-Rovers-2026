@@ -1,0 +1,90 @@
+{
+  "map": 1,
+  "scenario": 2,
+  "metrics": {
+    "previous_nn": {
+      "fitness": 2.84002685546875,
+      "collected": true,
+      "movement_steps": 479,
+      "closest_endpoint_distance": 5.32040154010427,
+      "closest_after_step": 479,
+      "final_distance": 5.32040154010427,
+      "path_length": 2271.7990944891767,
+      "mean_speed_factor": 0.43116315947320616,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0
+    },
+    "current_nn": {
+      "fitness": 3.0669610500335693,
+      "collected": false,
+      "movement_steps": 500,
+      "closest_endpoint_distance": 59.96607658699396,
+      "closest_after_step": 500,
+      "final_distance": 59.96607658699396,
+      "path_length": 2376.3479123195243,
+      "mean_speed_factor": 0.43206299890577793,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0
+    },
+    "teacher_from_1": {
+      "teacher_starts_at_movement_step": 1,
+      "fitness": 1.782443642616272,
+      "collected": true,
+      "identical_prefix_state_and_memory_verified": true,
+      "teacher_controlled_steps": 301,
+      "movement_steps": 301,
+      "closest_endpoint_distance": 0.15945155383134516,
+      "closest_after_step": 301,
+      "final_distance": 0.15945155383134516,
+      "path_length": 2031.1014359422734,
+      "mean_speed_factor": 0.6134408216341786,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0
+    },
+    "teacher_from_250": {
+      "teacher_starts_at_movement_step": 250,
+      "fitness": 2.1924057006835938,
+      "collected": true,
+      "identical_prefix_state_and_memory_verified": true,
+      "teacher_controlled_steps": 121,
+      "movement_steps": 370,
+      "closest_endpoint_distance": 1.2210378740996382,
+      "closest_after_step": 370,
+      "final_distance": 1.2210378740996382,
+      "path_length": 2153.918252766306,
+      "mean_speed_factor": 0.5292179242783301,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0
+    },
+    "teacher_from_400": {
+      "teacher_starts_at_movement_step": 400,
+      "fitness": 2.638016700744629,
+      "collected": true,
+      "identical_prefix_state_and_memory_verified": true,
+      "teacher_controlled_steps": 46,
+      "movement_steps": 445,
+      "closest_endpoint_distance": 5.692122084176021,
+      "closest_after_step": 445,
+      "final_distance": 5.692122084176021,
+      "path_length": 2275.493814864846,
+      "mean_speed_factor": 0.464860604067197,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0
+    }
+  },
+  "observed_controller_calls": 500,
+  "command_mse_at_student_states": 0.5587786454049898,
+  "turn_mae_degrees_at_student_states": 28.355811301041395,
+  "states_with_turn_disagreement_above_22_5_degrees": 291,
+  "current_candidate_sha256": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+  "verification": {
+    "observer_preserves_all_cached_NN_route_fields_exactly": true,
+    "observer_preserves_cached_score": true,
+    "takeover_prefix_state_and_memory_verified": true,
+    "masks_and_weights_unchanged": true,
+    "recorded_features_reproduce_NN_commands": true,
+    "feature_command_max_error": 9.5367431640625e-07,
+    "saved_takeover_prefixes_match_all_NN_route_fields": true,
+    "control_scores_independently_reconstructed": true,
+    "maximum_control_score_error": 1.0441705766695009e-07
+  },
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "note": "One known lost-collection scenario. Teacher labels are observations at NN states; they are not applied in the observed NN run. Takeovers use the same current candidate, mode-request policy, recurrent update, movement physics and total deadline. External steering override only: no training, no exported-controller improvement, and no all-scenario validation. Teacher disagreement alone does not prove superiority.",
+  "seconds": 29.718207199999597
+}

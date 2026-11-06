@@ -17,11 +17,21 @@
 		{"id":"imitation","type":"file","file":"Concepts/Imitation learning and loss.md","x":-1240,"y":1220,"width":760,"height":900},
 		{"id":"training","type":"file","file":"Experiments/10 - All-scenario imitation.md","x":110,"y":1280,"width":880,"height":900,"color":"3"},
 		{"id":"experiment_register","type":"file","file":"Experiment register.base","x":-740,"y":5840,"width":3700,"height":310},
-		{"id":"current_decision","type":"text","text":"# Current decision\n\nReject this waypoint teacher: full Kaggle fitness 2.111872 vs 1.738586 for four-step lookahead. Both collect 28/30.\n\nWaypoints improve 1 scenario and worsen 29; computation takes 5.83 times longer.\n\nKeep network 3.350656 / 19 samples and established teacher 1.738586 / 28 samples.\n\nInspect predicted road vs actual movement on one poor journey before another planner change. No network was trained.\n\n[[21 - Larger-view waypoint teacher|Full results and route pictures]]","x":-1240,"y":4930,"width":1000,"height":650,"color":"5"},
+		{"id":"current_decision","type":"text","text":"# Current decision\n\nFirst four-step imitation experiment complete: 11,229 teacher-labelled NN states; only 41 steering parameters trainable.\n\nNeither trained checkpoint beats the starting NN's full fitness of 3.087070. Keep its 17-collection checkpoint. Separately preserve update 100: **3.139301 / 19 collections**. It recovers Map 1, Scenario 2 and improves on the earlier 3.350656 / 19-collection NN by 6.31% in fitness. This is a useful higher-collection alternative, while 3.087070 remains the fitness winner.\n\nTeacher advice was observed while the NN drove. Neither masks nor earlier layers changed. Selection used full 30-case NN fitness, with sample counts recorded.\n\nCurrent saved NN choices: 3.087070 / 17 for fitness; new 3.139301 / 19 for more collections. Earlier 3.350656 / 19 remains preserved. Teacher references: 1.738586 / 28 and 1.761067 / 29.\n\n[[31 - Learn four-step teacher steering on NN journeys|Fit errors versus actual journeys]]","x":-1240,"y":4930,"width":1000,"height":650,"color":"5"},
 		{"id":"learning_rate_pending","type":"file","file":"Experiments/15 - Learning rate comparison.md","subpath":"#Results","x":460,"y":4930,"width":1000,"height":650,"color":"4"},
 		{"id":"round2_rejected","type":"file","file":"Experiments/14 - Own Journey Round 2.md","subpath":"#Results","x":1960,"y":4930,"width":1000,"height":650,"color":"1"},
 		{"id":"two_method_winner","type":"file","file":"Experiments/13 - Compare longer training and own journeys.md","subpath":"#Full Kaggle results","x":1960,"y":3940,"width":1000,"height":650,"color":"4"},
-		{"id":"thousand_epochs","type":"file","file":"Experiments/12 - Thousand-epoch imitation.md","subpath":"#Kaggle results","x":10,"y":3940,"width":1000,"height":650,"color":"4"}
+		{"id":"thousand_epochs","type":"file","file":"Experiments/12 - Thousand-epoch imitation.md","subpath":"#Kaggle results","x":10,"y":3940,"width":1000,"height":650,"color":"4"},
+		{"id":"map4_slow_modes","type":"file","file":"Experiments/22 - Map 4 slow movement diagnosis.md","subpath":"#Results","x":110,"y":10680,"width":1800,"height":750,"color":"5"},
+		{"id":"map4_heading_checks","type":"file","file":"Experiments/23 - Heading checks on difficult Map 4 terrain.md","subpath":"#Results","x":110,"y":11650,"width":1800,"height":750,"color":"5"},
+		{"id":"map4_specialist_trial","type":"file","file":"Experiments/24 - Map 4 specialist mask trial.md","subpath":"#Full mission results","x":110,"y":12620,"width":1800,"height":750,"color":"1"},
+		{"id":"aggressive_mask_trial","type":"file","file":"Experiments/25 - Aggressive mask 2 blends.md","subpath":"#Results","x":110,"y":13590,"width":1800,"height":750,"color":"1"},
+		{"id":"active_mask3_trial","type":"file","file":"Experiments/26 - Improve the active mask 3.md","subpath":"#Results","x":110,"y":14560,"width":1800,"height":750,"color":"1"},
+		{"id": "all_mask_blends_trial", "type": "file", "file": "Experiments/27 - Small then aggressive blends on every mask.md", "subpath": "#Results", "x": 110, "y": 15530, "width": 1800, "height": 750, "color": "5"},
+		{"id": "mask_route_changes_diagnostic", "type": "file", "file": "Experiments/28 - Why a better patch match worsened the journey.md", "subpath": "#Finding 2: steering changes before mask 3 becomes active", "x": 110, "y": 16500, "width": 1800, "height": 750, "color": "5"},
+		{"id": "coverage_cell_search", "type": "file", "file": "Experiments/29 - Protect coverage while changing individual mask cells.md", "subpath": "#Result", "x": 110, "y": 17470, "width": 1800, "height": 750, "color": "4"},
+		{"id": "lost_sample_teacher_check", "type": "file", "file": "Experiments/30 - Teacher steering recovers a lost NN collection.md", "subpath": "#Result", "x": 110, "y": 18440, "width": 1800, "height": 750, "color": "5"},
+		{"id": "four_step_steering_training", "type": "file", "file": "Experiments/31 - Learn four-step teacher steering on NN journeys.md", "subpath": "#Result", "x": 110, "y": 19410, "width": 1800, "height": 750, "color": "5"}
 	],
 	"edges":[
 		{"id":"edge0","fromNode":"design","fromSide":"right","toNode":"fitness","toSide":"left","label":"evaluate a design"},
@@ -41,6 +51,16 @@
 		{"id":"mask_route_decision","fromNode":"current_decision","fromSide":"bottom","toNode":"mask_route_comparison","toSide":"top","label":"test both ideas separately"},
 		{"id":"route_to_mask_diagnosis","fromNode":"mask_route_comparison","fromSide":"bottom","toNode":"lookahead_mask_bottlenecks","toSide":"top","label":"freeze routes; record all mask factors again"},
 		{"id":"diagnose_then_retune","fromNode":"lookahead_mask_bottlenecks","fromSide":"bottom","toNode":"new_route_mask_trial","toSide":"top","label":"repeat mask updates on new-route terrain"},
-		{"id":"compare_larger_local_road","fromNode":"new_route_mask_trial","fromSide":"bottom","toNode":"larger_view_waypoints","toSide":"top","label":"keep teacher masks; compare larger local planning"}
+		{"id":"compare_larger_local_road","fromNode":"new_route_mask_trial","fromSide":"bottom","toNode":"larger_view_waypoints","toSide":"top","label":"keep teacher masks; compare larger local planning"},
+		{"id":"diagnose_map4_modes","fromNode":"larger_view_waypoints","fromSide":"bottom","toNode":"map4_slow_modes","toSide":"top","label":"retain four-step teacher; inspect slow movement on Map 4"},
+		{"id":"modes_to_heading_checks","fromNode":"map4_slow_modes","fromSide":"bottom","toNode":"map4_heading_checks","toSide":"top","label":"same positions and masks; vary headings before mask fitting"},
+		{"id":"headings_to_specialist_trial","fromNode":"map4_heading_checks","fromSide":"bottom","toNode":"map4_specialist_trial","toSide":"top","label":"test one changed mask; reject based on full journeys"},
+		{"id":"specialist_to_aggressive_trial","fromNode":"map4_specialist_trial","fromSide":"bottom","toNode":"aggressive_mask_trial","toSide":"top","label":"try 25%, 50%, 100%; choose by actual full fitness"},
+		{"id":"aggressive_to_active_mask","fromNode":"aggressive_mask_trial","fromSide":"bottom","toNode":"active_mask3_trial","toSide":"top","label":"change active form 3; compare same patch and amounts"},
+		{"id": "active_mask3_to_all_masks", "fromNode": "active_mask3_trial", "fromSide": "bottom", "toNode": "all_mask_blends_trial", "toSide": "top", "label": "Every mask individually; reuse completed work"},
+		{"id": "all_masks_to_route_diagnostic", "fromNode": "all_mask_blends_trial", "fromSide": "bottom", "toNode": "mask_route_changes_diagnostic", "toSide": "top", "label": "While Kaggle runs: explain an existing rejection"},
+		{"id": "route_diagnostic_to_cell_search", "fromNode": "mask_route_changes_diagnostic", "fromSide": "bottom", "toNode": "coverage_cell_search", "toSide": "top", "label": "Protect coverage; change individual values; verify full NN fitness"},
+		{"id": "cell_search_to_lost_sample", "fromNode": "coverage_cell_search", "fromSide": "bottom", "toNode": "lost_sample_teacher_check", "toSide": "top", "label": "Explain a lost collection; test teacher corrections at NN states"},
+		{"id": "lost_sample_to_fourstep_training", "fromNode": "lost_sample_teacher_check", "fromSide": "bottom", "toNode": "four_step_steering_training", "toSide": "top", "label": "Label NN journeys with four-step teacher; train steering row only"}
 	]
 }

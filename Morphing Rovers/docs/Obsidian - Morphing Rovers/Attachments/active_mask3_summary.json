@@ -1,0 +1,64 @@
+{
+  "scenario_count": 30,
+  "mask_index": 3,
+  "source_step": 34,
+  "amounts": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "lookahead_horizon": 4,
+  "teacher_reference_cached": true,
+  "arms": {
+    "baseline": {
+      "fitness": 1.7385856906572978,
+      "collected": 28,
+      "seconds": null
+    },
+    "blend_25": {
+      "fitness": 1.7990334947903952,
+      "collected": 28,
+      "seconds": 127.66436270001577
+    },
+    "blend_50": {
+      "fitness": 1.8006727576255799,
+      "collected": 28,
+      "seconds": 135.8820546999923
+    },
+    "blend_100": {
+      "fitness": 1.8368510127067565,
+      "collected": 28,
+      "seconds": 138.37623679998796
+    }
+  },
+  "trials": [
+    {
+      "name": "blend_25",
+      "amount": 0.25,
+      "valid_bounds": true,
+      "fitness": 1.7990334947903952,
+      "collected": 28
+    },
+    {
+      "name": "blend_50",
+      "amount": 0.5,
+      "valid_bounds": true,
+      "fitness": 1.8006727576255799,
+      "collected": 28
+    },
+    {
+      "name": "blend_100",
+      "amount": 1.0,
+      "valid_bounds": true,
+      "fitness": 1.8368510127067565,
+      "collected": 28
+    }
+  ],
+  "winner": "baseline",
+  "best_fitness": 1.7385856906572978,
+  "actual_network_evaluated": false,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "minutes": 6.9933920016667495,
+  "note": "Each valid proposal is evaluated on all 30 known challenge cases, regardless of recorded matching. Only mask 3 changes; all proposals start from the same original masks. Source patch stays fixed. Selection uses full mean mission fitness, lower is better. Same challenge cases, not unseen validation. Teacher result requires steering override; it is not an actual-network score. No neural training or actual-network evaluation was performed. Existing champion files are not overwritten."
+}

@@ -14,25 +14,24 @@ evidence behind each decision.
 [[01 - How to use these notes|How this works]] · [[Project map.canvas|Visual map]] · [[02 - Learning questions|My questions]]
 
 > [!success] Current milestone
-> Mask tuning on the new-route recordings improved actual-network fitness from
-> **3.380891 to 3.350656 locally**, with collections rising from
-> **18/30 to 19/30**.
-> [[20 - Retune mask 2 on lookahead routes|Open the paired comparison]].
+> Individual mask-2 cell changes improve saved-controller fitness from
+> **3.350656 to 3.087070 locally** (7.87% lower). Collections change
+> **19/30 → 17/30**, so both checkpoints are preserved.
+> [[29 - Protect coverage while changing individual mask cells|Results, method, and tradeoff]].
 
-> [!important] Saved network vs direct teacher
-> Our best tested saved network scores **3.350656 locally**, collecting **19/30**.
-> The direct teacher scored **2.361953 locally**, collecting **27/30**.
-> The teacher's commands were supplied directly; that score is a diagnostic,
-> not an exported neural-network result. See [[09 - Predictive teacher validation]].
+> [!important] Saved network and teacher are separate
+> Best saved candidate by fitness: **3.087070 / 17 samples**.
+> New higher-collection checkpoint: **3.139301 / 19 samples** (update 100).
+> Earlier **3.350656 / 19** is preserved in the history.
+> Four-step teacher: **1.738586 / 28 samples**, with its original masks.
+> The teacher's steering override is not an exported neural-network result.
 
 ## Right now
-[[21 - Larger-view waypoint teacher|Full larger-view teacher comparison]].
-The waypoint method is rejected: Kaggle fitness **2.111872 vs 1.738586**,
-with both collecting 28/30. It worsens 29 scenarios and improves one, while
-taking 5.83 times as much computation. Inspect planner/follower behavior on
-one costly journey before proposing another route-planning change.
-The saved network remains **3.350656 / 19 samples** and the established lookahead
-teacher remains **1.738586 / 28 samples**. No new network was trained.
+[[31 - Learn four-step teacher steering on NN journeys|The first four-step imitation update is complete]].
+Neither trained checkpoint beats the starting NN's full fitness of 3.087070. Keep its 17-collection checkpoint. Separately preserve update 100: **3.139301 / 19 collections**. It recovers Map 1, Scenario 2 and improves on the earlier 3.350656 / 19-collection NN by 6.31% in fitness. This is a useful higher-collection alternative, while 3.087070 remains the fitness winner.
+Only 41 steering-output parameters were trainable; masks and earlier layers
+stayed fixed. The 25/100-update exports were compared on full journeys.
+Teacher diagnostics and higher-collection checkpoints remain separate.
 
 ## Experiment register
 This table reads the properties at the top of the experiment notes.
@@ -72,6 +71,26 @@ This table reads the properties at the top of the experiment notes.
 | New-route mask trial | Repeat small mask updates using the lookahead recordings; verify full missions | [[20 - Retune mask 2 on lookahead routes]] |
 
 | Larger local road | Reject waypoints: 2.111872 vs 1.738586, both 28 samples; retain four-step teacher | [[21 - Larger-view waypoint teacher]] |
+
+| Map 4 diagnosis | Scenario 2: all four masks are slow on all 60 slow steps at the observed headings | [[22 - Map 4 slow movement diagnosis]] |
+
+| Heading checks | 52/60 slow positions stay below half speed across all sampled headings; investigate a mask trial | [[23 - Heading checks on difficult Map 4 terrain]] |
+
+| Targeted mask trial | Better matching, worse missions; reject the selected Map 4 specialist proposal | [[24 - Map 4 specialist mask trial]] |
+
+| Aggressive blends | Full testing of 25%, 50%, and 100% changes still retains the original teacher masks | [[25 - Aggressive mask 2 blends]] |
+
+| Active-form trial | Mask 3 matches the source patch better but full missions worsen; retain original masks | [[26 - Improve the active mask 3]] |
+
+| Individual mask phases | Completed: original teacher wins fitness; 2% mask 3 collects 29 samples | [[27 - Small then aggressive blends on every mask]] |
+
+| Explain the rejection | Fixed-state speed losses and the first changed teacher decision | [[28 - Why a better patch match worsened the journey]] |
+
+| Coverage-protected cell search | NN fitness improves to 3.087070; collections fall to 17 | [[29 - Protect coverage while changing individual mask cells]] |
+
+| Lost collection | Teacher takeover at step 400 collects at 445 with the same masks and deadline | [[30 - Teacher steering recovers a lost NN collection]] |
+
+| Four-step imitation | Fitness winner unchanged at 3.087070 / 17; new higher-collection alternative 3.139301 / 19 | [[31 - Learn four-step teacher steering on NN journeys]] |
 
 ## Understand the pieces
 - [[Chromosome and output layer]] — which numbers define the design?
