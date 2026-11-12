@@ -9,6 +9,22 @@ training live together in **`searches/predictive/`**.
 
 | Task | Open this file |
 |---|---|
+| Compare recorded-memory and sequence training | `searches/predictive/compare_sequence_steering.py` |
+| Evaluate the four exact steering fits on actual journeys | `searches/predictive/test_approach_fit_journeys.py` |
+| Diagnose the best fixed-feature fit and cost of forcing the approach turn | `searches/diagnostics/diagnose_approach_fit.py` |
+| Compare ordinary and 3x approach-weighted steering training | `searches/predictive/compare_approach_weighting.py` |
+| Test one steering correction during the failed approach | `searches/diagnostics/test_approach_steering_correction.py` |
+| Inspect a failed working-rover journey from saved routes | `searches/diagnostics/inspect_working_failures.py` |
+| Test second-convolution strength on the 0.95 working rover | `searches/predictive/test_conv2_scales.py` |
+| Test two scales before merged Sigmoid on saved-NN journeys | `searches/predictive/test_merged_sigmoid_scales.py` |
+| Trace close-feature pairs through the existing controller, offline | `searches/diagnostics/trace_feature_pairs.py` |
+| Check distance-scale ambiguity and close-feature teacher disagreements offline | `searches/diagnostics/inspect_steering_representation.py` |
+| Train one near-sample own-journey aggregation round with a matched control | `searches/predictive/train_near_sample_journeys.py` |
+| Inspect a lost lin4 collection, teacher recovery and memory effects | `searches/diagnostics/inspect_lin4_lost_collection.py` |
+| Train lin4 and steering together on recorded four-step examples | `searches/predictive/train_lin4_steering.py` |
+| Evaluate the direct-fit output-only control on complete journeys | `searches/predictive/test_least_squares_control.py` |
+| Diagnose remaining output-fitting room versus frozen features, offline | `searches/diagnostics/diagnose_steering_fit.py` |
+| Compare nonlinear example importance and final activation separately | `searches/predictive/compare_nonlinear_influence.py` |
 | Train the current steering row from four-step teacher labels on NN journeys | `searches/predictive/train_four_step_steering.py` (25/100 updates; masks fixed) |
 | Diagnose a lost NN collection and check teacher takeover from identical states | `searches/diagnostics/diagnose_lost_sample.py` (default Map 1, Scenario 2; no training) |
 | Search small individual mask-cell changes with coverage protection | `searches/masks/search_mask_coverage.py` (`--screen-only`; then `--resume FOLDER --evaluate-top 2`) |
@@ -83,7 +99,7 @@ Local fitness is **3.087070**, with **17/30 collections**. That file remains
 the lowest-fitness saved NN. Only mask-2 cell values differ from its source;
 it was freshly reevaluated after saving.
 
-A newer **19/30-collection alternative** has fitness **3.139301**:
+The earlier **19/30-collection alternative** has fitness **3.139301**:
 
 ```text
 results/predictive/four_step_steering_20261106_144038_138607Z/best_collection_candidate.npy
@@ -94,6 +110,38 @@ Its all-30-case evaluation recovers Map 1, Scenario 2. This is 6.31% lower
 fitness than the previous 19-collection checkpoint at **3.350656**, which remains
 in `results/masks/mask2_lookahead_updates_20261105_171752_582126Z/best_network_candidate.npy`.
 Keep the fitness winner and higher-collection alternative separately.
+
+A new **21/30-collection alternative** has fitness **3.159890**:
+
+```text
+results/predictive/merged_sigmoid_scales_20261111_172834_700308Z/best_collection_candidate.npy
+```
+
+It scales terrain/state contributions before the merged Sigmoid by 0.9 using
+existing weights/biases. No training, mask changes or teacher overrides.
+All 30 saved-NN journeys were evaluated; scale 0.5 reached 3.898870 / 18.
+The lower-fitness 3.087070 / 17 and previous 3.139301 / 19 remain preserved.
+See Obsidian experiment 40 for scope, saturation checks and interpretation.
+
+Nearby scales are also complete (Obsidian experiment 41): **0.85 gives
+3.361858 / 15**, while **0.95 gives 3.099549 / 20**. The latter is a useful
+compromise, within 0.404% of the original fitness and collecting three more
+samples. Its saved candidate is:
+
+```text
+results/predictive/merged_sigmoid_scales_20261111_174948_211437Z/scale_0.95/candidate.npy
+```
+
+Only those 60 new journeys ran; earlier scales were verified and reused.
+The original fitness winner and scale-0.9 collection winner remain unchanged.
+
+The selected **working reference** for continued optimization is now
+`baselines/baseline_sigmoid_0_95.npy` (**3.099549 / 20**), with source/score metadata
+in the adjacent JSON. Import `WORKING_BASELINE` from the shared path helper for
+new searches. It already contains the 0.95 adjustment. A finer test of total
+scales 0.925 (3.223606 / 16) and 0.975 (4.424585 / 18) did not improve it.
+See Obsidian experiment 42. Original best-fitness and best-collection records
+remain separate from this user-selected starting point.
 
 Method: `docs/guides/mask_coverage_search.md`; Obsidian experiment 29.
 The lookahead teacher separately retains original masks at **1.738586 / 28**.
@@ -110,6 +158,93 @@ rejected: fitness **2.111872 vs 1.738586** for four-step lookahead, both with
 28 collections. It improved one scenario and worsened 29. Evidence and plots
 are in `results/kaggle/waypoint_comparison_20261105_174918_833383Z/`; see
 `docs/guides/waypoint_teacher.md`. No network was trained in that comparison.
+
+Latest training comparison: matched lin4-plus-steering fits use recorded memories
+or current-network memories with gradients through 16 steps. Both use the same
+11,192 examples and 100 Adam updates. Recorded-memory control scores
+**3.266739 / 17**; sequence training scores **3.629061 / 15**.
+Sequence training does not beat the matched recorded-memory control on mission fitness. Neither saved champion is replaced.
+See Obsidian experiment 49 and `searches/predictive/compare_sequence_steering.py`.
+
+Earlier exact-fit journey test: all four experiment-47 rows were exported and
+evaluated on 30 native NN journeys each, without teacher overrides.
+Ordinary exact fit: **3.149343 / 20**; Ordinary with forced target: **5.534472 / 7**; Near x3 exact fit: **3.577398 / 17**; Near x3 with forced target: **5.119584 / 13**.
+Best fitness remains 3.087070 / 17 collections (original_fitness_winner); best collection remains 21/30 at 3.159890 (existing_collection_winner).
+See Obsidian experiment 48 and `searches/predictive/test_approach_fit_journeys.py`.
+
+Earlier offline fit check: exact linear fits lower the experiment-46 losses
+about 10.7%, but the approach predictions remain +0.82 and -2.59 degrees versus
+the successful -41.76-degree target. Enforcing that target raises the fitting
+losses 15-16% and shifts other predictions about 8 degrees on average. Bounds and
+independent optimality checks pass. No journeys or exports; see Obsidian
+experiment 47 and `searches/diagnostics/diagnose_approach_fit.py`.
+
+Earlier output-only training comparison: ordinary and 3x approach-example weighting share
+11,192 observations from the 0.95 working rover, with the same 41 parameters,
+100 Adam updates and 0.0001 learning rate. Results are **3.601783 / 15** and
+**3.891836 / 17**; both lose to working **3.099549 / 20** and miss the inspected
+case. Existing winners retained. See Obsidian experiment 46 and
+`searches/predictive/compare_approach_weighting.py`; the dataset is saved for reuse.
+
+Latest behaviour test: a single steering correction on Map 6 Scenario 3
+recovers collection. Replacing movement 395's -4.53-degree turn with -41.76
+degrees yields collection on movement 396, at distance 2.32. The unchanged
+control reproduces the cached failure; prefix state, memory and NN outputs
+match before the intervention. Saved NN scores retain their existing records.
+See Obsidian experiment 45 and
+`searches/diagnostics/test_approach_steering_correction.py`.
+
+The earlier `inspect_working_failures.py` diagnostic ranks the ten failed
+working-rover cases from saved routes and identifies this near-target loop;
+see Obsidian experiment 44.
+
+Latest layer test: conv2 weights/biases scaled on independent copies of the
+0.95 working rover. Factors 0.9, 1.1 and 0.5 score **3.223476 / 17**,
+**3.229069 / 18** and **3.945864 / 15**, all worse than working **3.099549 / 20**.
+The stronger follow-up ran only 30 additional journeys; previous scores reused.
+All new routes verified; saved winners retained. See Obsidian experiment 43
+and `searches/predictive/test_conv2_scales.py` (`--scales 0.5` for that trial).
+
+Earlier layer trace: `results/predictive/feature_pair_trace_20261111_171928_491470Z/`.
+Five selected pairs and 90 reference snapshots match native/saved forwards
+exactly. Reference Conv2 Hardtanh clips 73.88%; merged Sigmoid has 60.69%
+low-slope units. These identify locations to test, not a proven fitness cause.
+No new training, journeys or changes. See Obsidian experiment 39.
+
+Latest offline representation check: `results/predictive/steering_representation_20261110_180245_949921Z/`.
+Near teacher-command error is lower on average in matched cases (23.74 vs 26.37
+degrees). There are 251 close cross-scenario feature pairs with teacher gaps at
+least 22.5 degrees, but no exact duplicate vectors or proof of missing inputs.
+No new training, journeys, or winner changes. See Obsidian experiment 38.
+
+Latest targeted aggregation: `results/predictive/near_sample_journeys_20261110_174915_074232Z/`.
+675 near-sample observations from the lin4 collector, mixed 50/50 with old examples,
+reach 3.235728 / 17 versus matched old-only continuation 3.503135 / 13. Both recover
+Map 3, Scenario 5. Existing 3.087070 / 17 and 3.139301 / 19 champions remain retained.
+See Obsidian experiment 37 and `docs/guides/near_sample_journeys.md`.
+
+Latest lin4 failure diagnostic: `results/teacher/lin4_lost_collection_20261110_174031_599302Z/`.
+Map 3, Scenario 5 misses at 8.37 units (radius 6). Teacher steering from the
+identical state at step 239 collects at 243 with the same design. Fixed source-path
+recorded-versus-carried memory shifts commands by 1.48 degrees on average; this
+probe does not establish memory mismatch as the cause. No new training or NN
+improvement. See Obsidian experiment 36.
+
+Latest hidden-layer test: `results/predictive/lin4_steering_20261110_173335_030654Z/`.
+Train lin4 plus steering (1,681 parameters), with masks, activations and recurrent
+weights fixed. After 100 one-step updates on recorded source memories, copying
+MSE is 0.471038 but actual NN fitness is 3.467306 / 15 collections. Existing
+checkpoints remain retained. See Obsidian experiment 35 and
+`docs/guides/lin4_steering_training.md` for the memory-input limitation.
+
+Latest cheap control: `results/predictive/least_squares_control_20261110_172856_336772Z/`.
+Direct fitting lowers copying MSE to 0.447629 but worsens fitness to 4.045020
+with 10/30 collections. Existing fitness and collection checkpoints remain
+retained. See Obsidian experiment 34; no hidden-layer training was run.
+
+Latest nonlinear comparison: `results/predictive/nonlinear_influence_20261110_171211_567520Z/`.
+Fitness choice: Starting NN at 3.087070 / 17 samples. Collection choice: Ordinary training at 3.139301 / 19 samples. Same starting candidate/data/budget; ordinary control reused.
+See Obsidian experiment 32 and `docs/guides/nonlinear_influence_comparison.md`.
 
 Latest imitation test: `results/predictive/four_step_steering_20261106_144038_138607Z/`.
 Neither trained checkpoint beats the starting NN's full fitness of 3.087070. Keep its 17-collection checkpoint. Separately preserve update 100: **3.139301 / 19 collections**. It recovers Map 1, Scenario 2 and improves on the earlier 3.350656 / 19-collection NN by 6.31% in fitness. This is a useful higher-collection alternative, while 3.087070 remains the fitness winner. The method uses four-step labels on the starting NN's own journeys,

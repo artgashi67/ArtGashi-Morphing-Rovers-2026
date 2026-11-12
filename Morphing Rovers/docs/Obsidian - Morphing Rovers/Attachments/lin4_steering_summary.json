@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "method": "starting_network",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "scores_reused": true
+    },
+    {
+      "method": "output_only_100",
+      "fitness": 3.139300759633382,
+      "collected": 19,
+      "candidate_fingerprint": "ffdf3d93183b21d8f67211a22b476342a706849d2d6e6e99961923f02c292d6d",
+      "scores_reused": true
+    },
+    {
+      "method": "lin4_and_steering_100",
+      "fitness": 3.4673056681950887,
+      "collected": 15,
+      "candidate_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0",
+      "scores_reused": false
+    }
+  ],
+  "fitness_winner": "starting_network",
+  "collection_winner": "output_only_100",
+  "examples": 11229,
+  "trainable_parameters": 1681,
+  "minutes_this_invocation": 0.7159318700005921,
+  "note": "One-step imitation with recorded source memories. All parameters outside lin4 and the steering output are fixed. Changed hidden features can alter morph commands despite fixed morph-output weights. Fresh journeys use newly generated memory. Known-case evaluation, not unseen-map validation."
+}

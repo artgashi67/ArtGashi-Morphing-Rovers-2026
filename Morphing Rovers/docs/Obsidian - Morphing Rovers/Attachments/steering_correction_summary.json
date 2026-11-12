@@ -1,0 +1,102 @@
+{
+  "complete": true,
+  "source_identity": {
+    "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "map": 6,
+  "scenario": 3,
+  "metrics": {
+    "control": {
+      "map": 6,
+      "scenario": 3,
+      "fitness": 2.6657280921936035,
+      "collected": false,
+      "movement_steps": 500,
+      "closest_endpoint_distance": 7.980874076031718,
+      "closest_after_step": 396,
+      "final_distance": 35.013820508287246,
+      "path_length": 4570.677917419958,
+      "mean_speed_factor": 0.8310322808027267,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0,
+      "stop_reason": "time_limit",
+      "initial_distance": 2097.6653689280374,
+      "mean_movement_distance": 9.141355834839917,
+      "steps_after_closest": 104,
+      "motion_reconstruction_maximum_error": 0.00012153594579711324,
+      "maximum_abs_turn_degrees": 42.6901741027832,
+      "endpoints_within_44": 79,
+      "first_within_44_after_step": 313,
+      "steps_from_first_near_to_stop": 187,
+      "path_length_after_first_near": 1932.3626457308849,
+      "mean_speed_after_first_near": 0.9394080616573599,
+      "net_angular_winding_after_first_near": 3.4461262384177234,
+      "route_score_check": {
+        "cases": 1,
+        "maximum_route_fitness_error": 2.7484444053982315e-07,
+        "collection_flags_match": true
+      }
+    },
+    "correction": {
+      "map": 6,
+      "scenario": 3,
+      "fitness": 2.071350574493408,
+      "collected": true,
+      "movement_steps": 396,
+      "closest_endpoint_distance": 2.3217398013700845,
+      "closest_after_step": 396,
+      "final_distance": 2.3217398013700845,
+      "path_length": 3477.306099334877,
+      "mean_speed_factor": 0.7982795410084002,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0,
+      "stop_reason": "collected",
+      "initial_distance": 2097.6653689280374,
+      "mean_movement_distance": 8.781076008421406,
+      "steps_after_closest": 0,
+      "motion_reconstruction_maximum_error": 0.00012153594579711324,
+      "maximum_abs_turn_degrees": 42.6901741027832,
+      "endpoints_within_44": 10,
+      "first_within_44_after_step": 313,
+      "steps_from_first_near_to_stop": 83,
+      "path_length_after_first_near": 838.9908276458041,
+      "mean_speed_after_first_near": 0.9189381369625229,
+      "net_angular_winding_after_first_near": -1.115062096363636,
+      "route_score_check": {
+        "cases": 1,
+        "maximum_route_fitness_error": 1.749678584239689e-07,
+        "collection_flags_match": true
+      }
+    }
+  },
+  "intervention": {
+    "movement_step": 395,
+    "original_NN_command": -0.1006544828414917,
+    "applied_command": -0.9280047416687012,
+    "original_turn_degrees": -4.5294517278671265,
+    "applied_turn_degrees": -41.76021337509155,
+    "predicted_position": [
+      1556.7335205078125,
+      2711.234130859375
+    ],
+    "predicted_distance_after_current_movement": 13.177151679992676,
+    "pre_morph_speed_factor": 0.9868656992912292,
+    "physical_state_inputs_memory_and_outputs_exactly_match_control": true
+  },
+  "verification": {
+    "unchanged_control_matches_every_cached_route_field_exactly": true,
+    "prefix_and_correction_state_inputs_memory_and_NN_outputs_match_exactly": true,
+    "predicted_current_movement_position_matches_exactly": true,
+    "exactly_one_turn_overridden_then_NN_resumes": true,
+    "candidate_and_parameters_unchanged": true
+  },
+  "note": "One known case, one externally replaced steering output. This is diagnostic recovery, not a trained/exported NN improvement or a new all-scenario fitness score. The changed command leaves mode request and recurrent output unchanged; future NN inputs evolve with the corrected trajectory.",
+  "seconds": 62.092331199964974
+}

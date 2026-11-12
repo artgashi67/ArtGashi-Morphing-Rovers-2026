@@ -1,0 +1,87 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "method": "original_fitness_winner",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "scores_reused": true
+    },
+    {
+      "method": "working_0.95",
+      "fitness": 3.099548919995626,
+      "collected": 20,
+      "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+      "scores_reused": true
+    },
+    {
+      "method": "existing_collection_winner",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "scores_reused": true
+    },
+    {
+      "method": "conv2_0.9",
+      "fitness": 3.223476000626882,
+      "collected": 17,
+      "candidate_fingerprint": "fc0d94541acfdcff50d9c0a9fec2bb353231a7a2f098e3d3a910b03fbe80dc85",
+      "scores_reused": false
+    },
+    {
+      "method": "conv2_1.1",
+      "fitness": 3.2290694316228232,
+      "collected": 18,
+      "candidate_fingerprint": "af515d43ba49197a2eb9324e06a32010e88b9b5c89c7642c14fa3cc31c62c808",
+      "scores_reused": false
+    }
+  ],
+  "fitness_winner": "original_fitness_winner",
+  "collection_winner": "existing_collection_winner",
+  "snapshot_checks": [
+    {
+      "conv2_scale": 1.0,
+      "selected_observations": 10,
+      "clipped_fraction": 0.7074074074074074,
+      "maximum_conv2_scaling_error": 0.0,
+      "native_forward_matches": true
+    },
+    {
+      "conv2_scale": 0.9,
+      "selected_observations": 10,
+      "clipped_fraction": 0.6914351851851851,
+      "maximum_conv2_scaling_error": 5.245208740234375e-06,
+      "native_forward_matches": true
+    },
+    {
+      "conv2_scale": 1.1,
+      "selected_observations": 10,
+      "clipped_fraction": 0.7648148148148148,
+      "maximum_conv2_scaling_error": 6.318092346191406e-06,
+      "native_forward_matches": true
+    }
+  ],
+  "verification": {
+    "conv2_0.9": {
+      "changed_parameters": {
+        "conv2.weight": 2048,
+        "conv2.bias": 16
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 4.2580531900426877e-07,
+      "collection_flags_match": true
+    },
+    "conv2_1.1": {
+      "changed_parameters": {
+        "conv2.weight": 2048,
+        "conv2.bias": 16
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 4.859923592448467e-07,
+      "collection_flags_match": true
+    }
+  },
+  "minutes_this_invocation": 1.3270729549995546,
+  "note": "Only conv2 weights and biases scaled on the fixed 0.95 working rover. Existing masks, activation choices and other parameters retained. Fixed snapshots are ten selected source observations, not a representative estimate. Actual NN journeys evolve their own state/memory. Thirty known scenarios, not unseen-map validation; less clipping need not improve fitness."
+}

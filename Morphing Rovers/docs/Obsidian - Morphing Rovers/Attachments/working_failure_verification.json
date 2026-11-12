@@ -1,0 +1,30 @@
+{
+  "working_file_hash_unchanged": true,
+  "selected_step": {
+    "step": "395",
+    "distance_before": "22.469566197751295",
+    "distance_after": "13.177150799336069",
+    "speed_factor": "0.9868656992912292",
+    "movement_distance": "10.855438521330408",
+    "progress_toward_target": "9.292415398415226",
+    "mode_for_movement": "1",
+    "executed_turn_degrees": "-4.529418945312516",
+    "direct_aim_after_move_suggestion_degrees": "-41.760200213115304",
+    "heading_error_after_move_and_turn_degrees": "-37.23078126780279"
+  },
+  "cached_route_checks": {
+    "working_routes": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.412846872943078e-07,
+      "collection_flags_match": true
+    },
+    "comparison_routes": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.859923592448467e-07,
+      "collection_flags_match": true
+    },
+    "all_30_working_routes_motion_and_turn_limits_match": true,
+    "no_new_journeys_or_parameter_changes": true
+  },
+  "no_promotions_training_or_new_simulations": true
+}

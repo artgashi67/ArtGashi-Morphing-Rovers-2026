@@ -1,0 +1,83 @@
+{
+  "all_60_route_scores_and_collection_flags_verified": true,
+  "best_aliases_match_selected_candidates_exactly": true,
+  "case_changes": {
+    "scale_0.9": {
+      "improved": 17,
+      "worsened": 13,
+      "gained": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "lost": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "scale_0.5": {
+      "improved": 17,
+      "worsened": 13,
+      "gained": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "lost": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    }
+  },
+  "runner_sha256": "a11bd8169a93e0b965cc8f4d7cbbd143502b36109141be85d2ecafece702b97c"
+}

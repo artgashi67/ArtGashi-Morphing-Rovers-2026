@@ -1,0 +1,91 @@
+{
+  "new_cases": 60,
+  "old_scale_cases_reused": 120,
+  "working_baseline_copy_exact": true,
+  "working_metadata_hashes_match": true,
+  "saved_winners_unchanged": true,
+  "new_route_checks": {
+    "scale_0.925": {
+      "changed_parameters": {
+        "lin2.weight": 10240,
+        "lin3.weight": 1600,
+        "lin3.bias": 40
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 5.162624416854555e-07,
+      "collection_flags_match": true
+    },
+    "scale_0.975": {
+      "changed_parameters": {
+        "lin2.weight": 10240,
+        "lin3.weight": 1600,
+        "lin3.bias": 40
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 6.887462120630516e-07,
+      "collection_flags_match": true
+    }
+  },
+  "working_failed_cases": [
+    {
+      "map": 1,
+      "scenario": 1,
+      "fitness": 3.82344126701355
+    },
+    {
+      "map": 2,
+      "scenario": 1,
+      "fitness": 2.385227918624878
+    },
+    {
+      "map": 2,
+      "scenario": 4,
+      "fitness": 2.7817940711975098
+    },
+    {
+      "map": 3,
+      "scenario": 1,
+      "fitness": 3.224834680557251
+    },
+    {
+      "map": 3,
+      "scenario": 3,
+      "fitness": 1.8714966773986816
+    },
+    {
+      "map": 5,
+      "scenario": 1,
+      "fitness": 5.863131999969482
+    },
+    {
+      "map": 5,
+      "scenario": 5,
+      "fitness": 2.838759660720825
+    },
+    {
+      "map": 6,
+      "scenario": 1,
+      "fitness": 2.782386064529419
+    },
+    {
+      "map": 6,
+      "scenario": 3,
+      "fitness": 2.6657280921936035
+    },
+    {
+      "map": 6,
+      "scenario": 5,
+      "fitness": 2.7018728256225586
+    }
+  ],
+  "largest_regression_from_working": {
+    "method": "scale_0.975",
+    "map": 4,
+    "scenario": 5,
+    "working_fitness": 2.08426570892334,
+    "trial_fitness": 38.203426361083984,
+    "difference_from_working": 36.119160652160645,
+    "working_collected": true,
+    "trial_collected": false
+  }
+}

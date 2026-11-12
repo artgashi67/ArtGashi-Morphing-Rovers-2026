@@ -1,0 +1,7 @@
+{
+  "examples": 11229,
+  "all_30_recorded_cases_reconstructed": true,
+  "maximum_source_feature_error": 3.3080577850341797e-06,
+  "stored_source_memory_inputs": true,
+  "no_new_teacher_labels_or_simulation_journeys_for_preparation": true
+}

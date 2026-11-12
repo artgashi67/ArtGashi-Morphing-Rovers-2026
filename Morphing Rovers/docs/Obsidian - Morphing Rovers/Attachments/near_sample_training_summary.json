@@ -1,0 +1,47 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "method": "fitness_incumbent",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "scores_reused": true
+    },
+    {
+      "method": "collection_incumbent",
+      "fitness": 3.139300759633382,
+      "collected": 19,
+      "candidate_fingerprint": "ffdf3d93183b21d8f67211a22b476342a706849d2d6e6e99961923f02c292d6d",
+      "scores_reused": true
+    },
+    {
+      "method": "lin4_collector",
+      "fitness": 3.4673056681950887,
+      "collected": 15,
+      "candidate_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0",
+      "scores_reused": true
+    },
+    {
+      "method": "old_only_continuation",
+      "fitness": 3.503134536743164,
+      "collected": 13,
+      "candidate_fingerprint": "5280632037832eca1f7dca35f468789f59fc849f531422892535e766d2b1c61a",
+      "scores_reused": false
+    },
+    {
+      "method": "near_sample_mixture",
+      "fitness": 3.2357279380162556,
+      "collected": 17,
+      "candidate_fingerprint": "5625e28eb94411d5dbe65a8c9589bb2193d96c8ef1d5a934a2f72dc8a60cdbf1",
+      "scores_reused": false
+    }
+  ],
+  "fitness_winner": "fitness_incumbent",
+  "collection_winner": "collection_incumbent",
+  "old_examples": 11229,
+  "near_examples": 675,
+  "near_cases": 22,
+  "minutes_this_invocation": 1.5383601916672585,
+  "note": "One additional training round from the failed lin4 candidate. Compare equal-update old-only and 50/50 mixture. Fixed recorded memory inputs, not backpropagation through time; actual evaluation generates new memory. Known-case training and selection, not unseen-map validation. Teacher advice is never executed during collection or NN evaluation."
+}

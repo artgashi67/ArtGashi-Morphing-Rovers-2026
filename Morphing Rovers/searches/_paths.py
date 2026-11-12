@@ -5,6 +5,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parent.parent
 BASELINES = ROOT / "baselines"
+# User-selected working reference for new optimization experiments.
+# Its JSON records the verified scores and original result files.
+WORKING_BASELINE = BASELINES / "baseline_sigmoid_0_95.npy"
 RESULTS = ROOT / "results"
 OUTPUT_RESULTS = RESULTS / "output"
 HIDDEN_RESULTS = RESULTS / "hidden"

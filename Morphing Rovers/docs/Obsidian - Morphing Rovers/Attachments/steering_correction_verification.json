@@ -1,0 +1,16 @@
+{
+  "working_file_hash_unchanged": true,
+  "saved_commands_have_exactly_one_override_at_395": true,
+  "all_other_commands_come_from_the_NN": true,
+  "saved_route_prefix_and_395_movement_position_match": true,
+  "intervention_turn_matches_route": true,
+  "runtime_state_and_memory_checks": {
+    "unchanged_control_matches_every_cached_route_field_exactly": true,
+    "prefix_and_correction_state_inputs_memory_and_NN_outputs_match_exactly": true,
+    "predicted_current_movement_position_matches_exactly": true,
+    "exactly_one_turn_overridden_then_NN_resumes": true,
+    "candidate_and_parameters_unchanged": true
+  },
+  "control_case_fitness": 2.6657280921936035,
+  "corrected_case_fitness": 2.071350574493408
+}

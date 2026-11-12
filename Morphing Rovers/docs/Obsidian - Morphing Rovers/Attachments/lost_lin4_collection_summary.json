@@ -1,0 +1,86 @@
+{
+  "map": 3,
+  "scenario": 5,
+  "metrics": {
+    "source_nn": {
+      "fitness": 4.475100517272949,
+      "collected": true,
+      "movement_steps": 231,
+      "closest_endpoint_distance": 3.2834960357518064,
+      "closest_after_step": 231,
+      "final_distance": 3.2834960357518064,
+      "path_length": 958.3638989034705,
+      "mean_speed_factor": 0.3771600066583394,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0
+    },
+    "lin4_nn": {
+      "fitness": 11.406168937683105,
+      "collected": false,
+      "movement_steps": 500,
+      "closest_endpoint_distance": 8.365622409689056,
+      "closest_after_step": 238,
+      "final_distance": 97.49543533651565,
+      "path_length": 1927.281044476269,
+      "mean_speed_factor": 0.3504146690666676,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0
+    },
+    "teacher_from_239": {
+      "teacher_starts_at_movement_step": 239,
+      "fitness": 4.708583831787109,
+      "collected": true,
+      "identical_prefix_state_and_memory_verified": true,
+      "teacher_controlled_steps": 5,
+      "movement_steps": 243,
+      "closest_endpoint_distance": 5.242051021885782,
+      "closest_after_step": 243,
+      "final_distance": 5.242051021885782,
+      "path_length": 1020.4518355336072,
+      "mean_speed_factor": 0.3817626584643199,
+      "segments_crossing_collection_radius_without_endpoint_collection": 0
+    }
+  },
+  "memory_probe": {
+    "source_feature_reconstruction_maximum_error": 0.0,
+    "observations": 231,
+    "source_turn_mae_degrees": 30.084208740139164,
+    "trained_recorded_memory_turn_mae_degrees": 28.65073818519905,
+    "trained_carried_memory_turn_mae_degrees": 28.610837132996554,
+    "mean_command_change_from_memory_degrees": 1.4761110017826031,
+    "maximum_command_change_from_memory_degrees": 4.063557386398315,
+    "mean_memory_input_rmse": 0.04512963558494787,
+    "fixed_request_sign_changes": 0,
+    "carried_request_sign_changes": 0,
+    "note": "Physical observations are held to the source path; proposed commands are not executed. This isolates command sensitivity to memory on that sequence, not actual journey fitness. Teacher-target comparisons assume matching morph-request signs."
+  },
+  "teacher_takeover_step": 239,
+  "source_identity": {
+    "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "trained_candidate_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0",
+  "verification": {
+    "observed_failed_NN_route_matches_all_cached_fields_exactly": true,
+    "teacher_takeover_prefix_state_and_memory_exact": true,
+    "no_parameter_or_mask_changes": true,
+    "all_three_case_scores_and_collection_flags_reconstructed": true,
+    "teacher_recorded_prefix_matches_failed_NN_exactly": true,
+    "first_takeover_movement_position_still_matches": true,
+    "maximum_score_reconstruction_error": 3.29862977821449e-07
+  },
+  "note": "One known lost case. Teacher steering recovery is an external override, not a trained-NN result. Memory probe holds source physical observations fixed and does not execute its proposed commands. It cannot prove the cause of the actual failed journey or generalize to all cases.",
+  "seconds": 14.600163600000087,
+  "near_miss_turns": {
+    "movement_step": 239,
+    "NN_turn_degrees": 24.46204125881195,
+    "teacher_turn_degrees": 45.0
+  },
+  "first_nonidentical_position_after_step": 2
+}

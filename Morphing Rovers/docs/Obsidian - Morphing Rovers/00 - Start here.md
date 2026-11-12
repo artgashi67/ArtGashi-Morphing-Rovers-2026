@@ -21,17 +21,19 @@ evidence behind each decision.
 
 > [!important] Saved network and teacher are separate
 > Best saved candidate by fitness: **3.087070 / 17 samples**.
-> New higher-collection checkpoint: **3.139301 / 19 samples** (update 100).
+> New higher-collection checkpoint: **3.159890 / 21 samples** (scale 0.9).
+> Working reference: **3.099549 / 20 samples** (scale 0.95).
+> Previous **3.139301 / 19** is also preserved.
 > Earlier **3.350656 / 19** is preserved in the history.
 > Four-step teacher: **1.738586 / 28 samples**, with its original masks.
 > The teacher's steering override is not an exported neural-network result.
 
 ## Right now
-[[31 - Learn four-step teacher steering on NN journeys|The first four-step imitation update is complete]].
-Neither trained checkpoint beats the starting NN's full fitness of 3.087070. Keep its 17-collection checkpoint. Separately preserve update 100: **3.139301 / 19 collections**. It recovers Map 1, Scenario 2 and improves on the earlier 3.350656 / 19-collection NN by 6.31% in fitness. This is a useful higher-collection alternative, while 3.087070 remains the fitness winner.
-Only 41 steering-output parameters were trainable; masks and earlier layers
-stayed fixed. The 25/100-update exports were compared on full journeys.
-Teacher diagnostics and higher-collection checkpoints remain separate.
+[[49 - Compare recorded memories and sequence training|The matched memory-training comparison is complete]].
+Recorded-memory control: **3.266739 / 17**.
+Sequence memory: **3.629061 / 15**.
+Sequence training does not beat the matched recorded-memory control on mission fitness. Neither saved champion is replaced.
+Working reference stays 3.099549 / 20.
 
 ## Experiment register
 This table reads the properties at the top of the experiment notes.
@@ -92,7 +94,44 @@ This table reads the properties at the top of the experiment notes.
 
 | Four-step imitation | Fitness winner unchanged at 3.087070 / 17; new higher-collection alternative 3.139301 / 19 | [[31 - Learn four-step teacher steering on NN journeys]] |
 
+| Nonlinear comparison | Fitness choice: Starting NN at 3.087070 / 17 samples. Collection choice: Ordinary training at 3.139301 / 19 samples. | [[32 - Compare nonlinear example weights and hidden activation]] |
+
+| Steering-fit audit | 11.47% raw-MSE fitting room; hidden/recurrent gradient training unexplored | [[33 - Diagnose output fitting and frozen layers]] |
+
+| Direct-fit control | Better copying loss; worse driving at 4.045020 / 10 | [[34 - Test directly fitted steering on full journeys]] |
+
+| lin4 training | Better copying fit; worse driving at 3.467306 / 15 | [[35 - Train lin4 and steering with recorded memories]] |
+
+| lin4 near miss | Same-state teacher steering recovers in five steps; memory probe shows small mean shift | [[36 - Inspect a near-miss collection after lin4 training]] |
+
+| Near-sample aggregation | Mixture beats matched continuation; reaches 3.235728 / 17; champions unchanged | [[37 - Train on near-sample states from lin4 journeys]] |
+
+| Representation check | Near average error lower; 251 close-feature teacher-disagreement pairs | [[38 - Check distance scale and conflicting feature neighbours]] |
+
+| Layer trace | Conv2 clipping and merged Sigmoid saturation measured; no causal driving test yet | [[39 - Trace similar features through the controller]] |
+
+| Sigmoid scale test | Scale 0.9 collects 21 samples; retain separate fitness winner | [[40 - Test scales before the merged Sigmoid]] |
+
+| Nearby Sigmoid scales | Scale 0.95 gives 20 collections with fitness close to original; separate winners retained | [[41 - Test nearby scales around 0.9]] |
+
+| Selected working rover | Keep 0.95; two finer neighbouring scales are worse | [[42 - Continue from the scale 0.95 working rover]] |
+
+| Second convolution | Three global scales including 0.5 worsen the working rover; less clipping alone does not help | [[43 - Test second-convolution strength on the working rover]] |
+
+| Working-rover behaviour | Fast loops near the sample; weak approach turn in Map 6 Scenario 3 | [[44 - Inspect a near-target failure of the working rover]] |
+
+| Controlled steering test | One corrected turn at movement 395 recovers collection on 396; matched state and memory | [[45 - Recover collection with one corrected approach turn]] |
+
+| Approach weighting | Both matched output-only fits lose to the working rover and miss the verified correction | [[46 - Compare ordinary and stronger approach weighting]] |
+
+| Fixed-feature fitting check | Optima still miss the critical target; enforcing it creates a measurable tradeoff | [[47 - Diagnose fitting room and the cost of one forced correction]] |
+
+| Exact-fit actual journeys | Four exported steering fits tested on 120 full routes; separate winners retained | [[48 - Evaluate the four exact steering fits on actual journeys]] |
+
+| Sequence learning | Sequence training does not beat the matched recorded-memory control on mission fitness. Neither saved champion is replaced. | [[49 - Compare recorded memories and sequence training]] |
+
 ## Understand the pieces
+- [[Algorithms in this project]] — where control, planning and optimization fit.
 - [[Chromosome and output layer]] — which numbers define the design?
 - [[Fitness and fair comparisons]] — what counts as an improvement?
 - [[Predictive steering]] — how do we calculate a suggested turn?

@@ -1,0 +1,87 @@
+{
+  "new_cases_verified": 60,
+  "working_baseline_unchanged": true,
+  "best_aliases_preserve_previous_winners": true,
+  "route_checks": {
+    "conv2_0.9": {
+      "changed_parameters": {
+        "conv2.weight": 2048,
+        "conv2.bias": 16
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 4.2580531900426877e-07,
+      "collection_flags_match": true
+    },
+    "conv2_1.1": {
+      "changed_parameters": {
+        "conv2.weight": 2048,
+        "conv2.bias": 16
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 4.859923592448467e-07,
+      "collection_flags_match": true
+    }
+  },
+  "case_changes_from_working": {
+    "conv2_0.9": {
+      "improved": 13,
+      "worsened": 17,
+      "gained": [
+        [
+          6,
+          1
+        ]
+      ],
+      "lost": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ]
+    },
+    "conv2_1.1": {
+      "improved": 17,
+      "worsened": 13,
+      "gained": [
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "lost": [
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ]
+    }
+  }
+}

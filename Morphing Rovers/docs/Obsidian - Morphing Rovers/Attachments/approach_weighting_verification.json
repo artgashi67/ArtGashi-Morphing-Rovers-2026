@@ -1,0 +1,37 @@
+{
+  "same_source_and_dataset_for_both_fits": true,
+  "scenario_loss_mass_is_1_over_30_for_both": true,
+  "near_vs_far_relative_loss_multiplier_min": 2.999999761581421,
+  "near_vs_far_relative_loss_multiplier_max": 3.000000238418579,
+  "same_100_updates_and_learning_rate": true,
+  "branch_checks": {
+    "ordinary": {
+      "actual_changed_parameters": {
+        "output.weight": 40,
+        "output.bias": 1
+      },
+      "native_fixed_probe_turn_degrees": -1.8096676468849182,
+      "fixed_probe_features_and_morph_output_unchanged": true,
+      "route_score_check": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.2424083579462035e-07,
+        "collection_flags_match": true
+      }
+    },
+    "near_x3": {
+      "actual_changed_parameters": {
+        "output.weight": 40,
+        "output.bias": 1
+      },
+      "native_fixed_probe_turn_degrees": -2.589474320411682,
+      "fixed_probe_features_and_morph_output_unchanged": true,
+      "route_score_check": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.403764742339945e-07,
+        "collection_flags_match": true
+      }
+    }
+  },
+  "working_file_and_global_winners_preserved": true,
+  "critical_target_degrees": -41.76021337509155
+}

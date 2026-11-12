@@ -1,0 +1,212 @@
+{
+  "complete": true,
+  "source_identity": {
+    "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "fit_run": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\predictive\\approach_fit_diagnostic_20261112_163311_917498Z",
+  "dataset_sha256": "54c272f2d04a41a0b35b89de3c208c85caac9301936aeee05c87b011088adca8",
+  "coefficient_file_sha256": "e4e41eb5d09636c4c4f278d2c95bd470b0462ea18670f92289821158f92d23a8",
+  "runner_sha256": "684255122a353b78170ebfe040cb1a1fc9fa6b426ca76de0438f2783ad42b56f",
+  "methods": [
+    "ordinary_best",
+    "ordinary_forced",
+    "near_x3_best",
+    "near_x3_forced"
+  ],
+  "parameter_scope": "output.weight[1] and output.bias[1] only",
+  "evaluation": "all 30 native NN journeys, no output overrides",
+  "results": [
+    {
+      "method": "working_0.95",
+      "fitness": 3.099548919995626,
+      "collected": 20,
+      "scores_reused": true,
+      "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.6657280921936035
+    },
+    {
+      "method": "original_fitness_winner",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "scores_reused": true,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.893214702606201
+    },
+    {
+      "method": "existing_collection_winner",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "scores_reused": true,
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.856426477432251
+    },
+    {
+      "method": "adam_ordinary",
+      "fitness": 3.601783450444539,
+      "collected": 15,
+      "scores_reused": true,
+      "candidate_fingerprint": "3fdc8e8ef89e596b0b9281606d68081b3f2c1750d8a900f1dd4143618166c98d",
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.771878719329834
+    },
+    {
+      "method": "adam_near_x3",
+      "fitness": 3.891836138566335,
+      "collected": 17,
+      "scores_reused": true,
+      "candidate_fingerprint": "a9910c037410ca073b22e1609cca1694ef7ba79e66eaba09ac24d3004ec63d22",
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 3.0163328647613525
+    },
+    {
+      "method": "ordinary_best",
+      "fitness": 3.149343252182007,
+      "collected": 20,
+      "scores_reused": false,
+      "candidate_fingerprint": "2889bc64d6ac252dba1627fd190d60e2a8397ac56c8ef199aa159c54dab03f3e",
+      "map6_scenario3_collected": true,
+      "map6_scenario3_fitness": 1.5312261581420898
+    },
+    {
+      "method": "ordinary_forced",
+      "fitness": 5.5344720164934795,
+      "collected": 7,
+      "scores_reused": false,
+      "candidate_fingerprint": "ae62e52ffe830aaacac5cd9552036fa0ed2da93acc4dcd45aefcdd2ece024582",
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 3.1761701107025146
+    },
+    {
+      "method": "near_x3_best",
+      "fitness": 3.5773980140686037,
+      "collected": 17,
+      "scores_reused": false,
+      "candidate_fingerprint": "c3eff93e5bdcf120e8d1809fc036a9a6acb50f8d3a5c51f00961f89c6c0676b9",
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.731355905532837
+    },
+    {
+      "method": "near_x3_forced",
+      "fitness": 5.11958380540212,
+      "collected": 13,
+      "scores_reused": false,
+      "candidate_fingerprint": "ac2806de4f7ece920e7d681bbe581e884877d2e39be5f7bd47136e2a7ed6131a",
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.6624910831451416
+    }
+  ],
+  "exported_fits": {
+    "ordinary_best": {
+      "common_raw_mse": 0.4317595064640045,
+      "common_command_mse": 0.43087899684906006,
+      "common_turn_mae_degrees": 24.976102709770203,
+      "near_turn_mae_degrees": 27.668895721435547,
+      "critical_command": 0.0181427001953125,
+      "critical_turn_degrees": 0.8164215087890625,
+      "critical_turn_error_degrees": 42.576634883880615,
+      "native_fixed_probe_turn_degrees": 0.8164215087890625,
+      "native_fixed_probe_target_error_degrees": 42.576634883880615,
+      "candidate_fingerprint": "2889bc64d6ac252dba1627fd190d60e2a8397ac56c8ef199aa159c54dab03f3e"
+    },
+    "ordinary_forced": {
+      "common_raw_mse": 0.5029038190841675,
+      "common_command_mse": 0.4959613084793091,
+      "common_turn_mae_degrees": 25.99827915430069,
+      "near_turn_mae_degrees": 24.87668663263321,
+      "critical_command": -0.928009033203125,
+      "critical_turn_degrees": -41.760406494140625,
+      "critical_turn_error_degrees": 0.00019311904907226562,
+      "native_fixed_probe_turn_degrees": -41.760406494140625,
+      "native_fixed_probe_target_error_degrees": 0.00019311904907226562,
+      "candidate_fingerprint": "ae62e52ffe830aaacac5cd9552036fa0ed2da93acc4dcd45aefcdd2ece024582"
+    },
+    "near_x3_best": {
+      "common_raw_mse": 0.4362921416759491,
+      "common_command_mse": 0.4346175789833069,
+      "common_turn_mae_degrees": 24.880227148532867,
+      "near_turn_mae_degrees": 24.087956249713898,
+      "critical_command": -0.05764198303222656,
+      "critical_turn_degrees": -2.5938892364501953,
+      "critical_turn_error_degrees": 39.16632413864136,
+      "native_fixed_probe_turn_degrees": -2.5938892364501953,
+      "native_fixed_probe_target_error_degrees": 39.16632413864136,
+      "candidate_fingerprint": "c3eff93e5bdcf120e8d1809fc036a9a6acb50f8d3a5c51f00961f89c6c0676b9"
+    },
+    "near_x3_forced": {
+      "common_raw_mse": 0.5063675045967102,
+      "common_command_mse": 0.4971378445625305,
+      "common_turn_mae_degrees": 25.954746901988983,
+      "near_turn_mae_degrees": 22.338348627090454,
+      "critical_command": -0.928009033203125,
+      "critical_turn_degrees": -41.760406494140625,
+      "critical_turn_error_degrees": 0.00019311904907226562,
+      "native_fixed_probe_turn_degrees": -41.760406494140625,
+      "native_fixed_probe_target_error_degrees": 0.00019311904907226562,
+      "candidate_fingerprint": "ac2806de4f7ece920e7d681bbe581e884877d2e39be5f7bd47136e2a7ed6131a"
+    }
+  },
+  "fitness_winner": "original_fitness_winner",
+  "collection_winner": "existing_collection_winner",
+  "verification": {
+    "working_0.95": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.412846872943078e-07,
+      "collection_flags_match": true
+    },
+    "original_fitness_winner": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.4489347272858026e-07,
+      "collection_flags_match": true
+    },
+    "existing_collection_winner": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.832962750001002e-07,
+      "collection_flags_match": true
+    },
+    "adam_ordinary": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.2424083579462035e-07,
+      "collection_flags_match": true
+    },
+    "adam_near_x3": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.403764742339945e-07,
+      "collection_flags_match": true
+    },
+    "ordinary_best": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.328836070184195e-07,
+      "collection_flags_match": true
+    },
+    "ordinary_forced": {
+      "cases": 30,
+      "maximum_route_fitness_error": 7.970594779749263e-07,
+      "collection_flags_match": true
+    },
+    "near_x3_best": {
+      "cases": 30,
+      "maximum_route_fitness_error": 7.257925762615969e-07,
+      "collection_flags_match": true
+    },
+    "near_x3_forced": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.168182580282064e-06,
+      "collection_flags_match": true
+    }
+  },
+  "new_journeys": 120,
+  "minutes_this_invocation": 2.818462634999499,
+  "note": "The equality fits one recorded source-rover observation. Changed steering changes earlier positions and memory; a new journey need not encounter that observation. These are exported float32 NNs with no teacher overrides. Known scenarios are evaluation cases, not held-out generalization tests."
+}

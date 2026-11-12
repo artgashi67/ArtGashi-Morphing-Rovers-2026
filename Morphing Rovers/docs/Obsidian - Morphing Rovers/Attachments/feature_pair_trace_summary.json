@@ -1,0 +1,471 @@
+{
+  "source_identity": {
+    "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "selected_pairs": [
+    {
+      "pair": 1,
+      "observation_a": {
+        "map_a": "4",
+        "scenario_a": "3",
+        "step_a": "226",
+        "teacher_a": "0.5",
+        "source_command_a": "-0.02963954210281372"
+      },
+      "observation_b": {
+        "map_b": "5",
+        "scenario_b": "3",
+        "step_b": "179",
+        "teacher_b": "-1.0",
+        "source_command_b": "-0.07382798194885254"
+      },
+      "feature_rms": 0.011153312182717713,
+      "teacher_gap_degrees": 67.5,
+      "terrain_state_sum": {
+        "left_difference_rms": 0.5774471120609347,
+        "right_difference_rms": 0.3041790494223604,
+        "sum_difference_rms": 0.679263120431318,
+        "difference_alignment_cosine": 0.10085074661610148,
+        "sum_norm_over_sum_of_norms": 0.7704661568668622
+      },
+      "hidden_memory_sum": {
+        "left_difference_rms": 0.042954178698218486,
+        "right_difference_rms": 0.014975710626156952,
+        "sum_difference_rms": 0.03998195487429201,
+        "difference_alignment_cosine": -0.36592498970849563,
+        "sum_norm_over_sum_of_norms": 0.6901783404144811
+      },
+      "activations": [
+        {
+          "activation": "conv1_hardsigmoid",
+          "pre_difference_rms": 0.25964192995397267,
+          "post_difference_rms": 0.043273655450035434,
+          "difference_retention": 0.16666666842950464,
+          "retention_fraction_of_maximum_slope": 1.000000010577028,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.0
+        },
+        {
+          "activation": "state_tanh",
+          "pre_difference_rms": 0.15002802908162347,
+          "post_difference_rms": 0.09693567307758359,
+          "difference_retention": 0.6461170867268095,
+          "retention_fraction_of_maximum_slope": 0.6461170867268095,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.0125
+        },
+        {
+          "activation": "conv2_hardtanh",
+          "pre_difference_rms": 0.265203403799046,
+          "post_difference_rms": 0.07679295544370468,
+          "difference_retention": 0.28956248050984074,
+          "retention_fraction_of_maximum_slope": 0.28956248050984074,
+          "changed_coordinates_becoming_equal_fraction": 0.683641975308642,
+          "low_slope_fraction": 0.7218364197530864
+        },
+        {
+          "activation": "merged_sigmoid",
+          "pre_difference_rms": 0.6792632050814146,
+          "post_difference_rms": 0.025786590363122003,
+          "difference_retention": 0.037962589715177186,
+          "retention_fraction_of_maximum_slope": 0.15185035886070875,
+          "changed_coordinates_becoming_equal_fraction": 0.075,
+          "low_slope_fraction": 0.5625
+        },
+        {
+          "activation": "final_tanh",
+          "pre_difference_rms": 0.039981947274477035,
+          "post_difference_rms": 0.011153312182717715,
+          "difference_retention": 0.2789587036906921,
+          "retention_fraction_of_maximum_slope": 0.2789587036906921,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.225
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "observation_a": {
+        "map_a": "6",
+        "scenario_a": "4",
+        "step_a": "78",
+        "teacher_a": "-1.0",
+        "source_command_a": "-0.04593300819396973"
+      },
+      "observation_b": {
+        "map_b": "4",
+        "scenario_b": "1",
+        "step_b": "77",
+        "teacher_b": "0.0",
+        "source_command_b": "-0.03552603721618652"
+      },
+      "feature_rms": 0.01139111989607732,
+      "teacher_gap_degrees": 45.0,
+      "terrain_state_sum": {
+        "left_difference_rms": 0.11395412633134541,
+        "right_difference_rms": 0.1511452925320589,
+        "sum_difference_rms": 0.16810668414052,
+        "difference_alignment_cosine": -0.21977321898735283,
+        "sum_norm_over_sum_of_norms": 0.6341269432474275
+      },
+      "hidden_memory_sum": {
+        "left_difference_rms": 0.025501704801462556,
+        "right_difference_rms": 0.0091208378963228,
+        "sum_difference_rms": 0.025420785035781115,
+        "difference_alignment_cosine": -0.1876858935576892,
+        "sum_norm_over_sum_of_norms": 0.734226404388467
+      },
+      "activations": [
+        {
+          "activation": "conv1_hardsigmoid",
+          "pre_difference_rms": 0.06058530046680985,
+          "post_difference_rms": 0.010097550821335288,
+          "difference_retention": 0.1666666789391757,
+          "retention_fraction_of_maximum_slope": 1.0000000736350543,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.0
+        },
+        {
+          "activation": "state_tanh",
+          "pre_difference_rms": 0.06481452575351238,
+          "post_difference_rms": 0.03971041860570412,
+          "difference_retention": 0.612677762338671,
+          "retention_fraction_of_maximum_slope": 0.612677762338671,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.037500000000000006
+        },
+        {
+          "activation": "conv2_hardtanh",
+          "pre_difference_rms": 0.055851683307229436,
+          "post_difference_rms": 0.021024706080152347,
+          "difference_retention": 0.3764381811824624,
+          "retention_fraction_of_maximum_slope": 0.3764381811824624,
+          "changed_coordinates_becoming_equal_fraction": 0.6890432098765432,
+          "low_slope_fraction": 0.6971450617283951
+        },
+        {
+          "activation": "merged_sigmoid",
+          "pre_difference_rms": 0.16810669920351742,
+          "post_difference_rms": 0.009378364008064827,
+          "difference_retention": 0.0557881634253669,
+          "retention_fraction_of_maximum_slope": 0.2231526537014676,
+          "changed_coordinates_becoming_equal_fraction": 0.2,
+          "low_slope_fraction": 0.5874999999999999
+        },
+        {
+          "activation": "final_tanh",
+          "pre_difference_rms": 0.025420806113937353,
+          "post_difference_rms": 0.011391119896077322,
+          "difference_retention": 0.448102229528904,
+          "retention_fraction_of_maximum_slope": 0.448102229528904,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.225
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "observation_a": {
+        "map_a": "1",
+        "scenario_a": "4",
+        "step_a": "119",
+        "teacher_a": "0.0",
+        "source_command_a": "0.011994123458862305"
+      },
+      "observation_b": {
+        "map_b": "4",
+        "scenario_b": "5",
+        "step_b": "10",
+        "teacher_b": "1.0",
+        "source_command_b": "-0.01163947582244873"
+      },
+      "feature_rms": 0.011540020297829355,
+      "teacher_gap_degrees": 45.0,
+      "terrain_state_sum": {
+        "left_difference_rms": 0.2301799694280495,
+        "right_difference_rms": 0.12353559298406598,
+        "sum_difference_rms": 0.2588810967039721,
+        "difference_alignment_cosine": -0.02153017032151498,
+        "sum_norm_over_sum_of_norms": 0.7318906042430463
+      },
+      "hidden_memory_sum": {
+        "left_difference_rms": 0.04001816049780972,
+        "right_difference_rms": 0.009982942780623002,
+        "sum_difference_rms": 0.03937717940429704,
+        "difference_alignment_cosine": -0.1884235704298207,
+        "sum_norm_over_sum_of_norms": 0.7875262108722676
+      },
+      "activations": [
+        {
+          "activation": "conv1_hardsigmoid",
+          "pre_difference_rms": 0.08821389204675663,
+          "post_difference_rms": 0.014702315264611689,
+          "difference_retention": 0.1666666657992929,
+          "retention_fraction_of_maximum_slope": 0.9999999947957575,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.0
+        },
+        {
+          "activation": "state_tanh",
+          "pre_difference_rms": 0.05612472944074569,
+          "post_difference_rms": 0.035438938971408165,
+          "difference_retention": 0.6314318006436579,
+          "retention_fraction_of_maximum_slope": 0.6314318006436579,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.025
+        },
+        {
+          "activation": "conv2_hardtanh",
+          "pre_difference_rms": 0.10497527524626805,
+          "post_difference_rms": 0.03928219875887815,
+          "difference_retention": 0.3742042939799261,
+          "retention_fraction_of_maximum_slope": 0.3742042939799261,
+          "changed_coordinates_becoming_equal_fraction": 0.6875,
+          "low_slope_fraction": 0.6986882716049383
+        },
+        {
+          "activation": "merged_sigmoid",
+          "pre_difference_rms": 0.2588810906663296,
+          "post_difference_rms": 0.016796730874963993,
+          "difference_retention": 0.06488203071043612,
+          "retention_fraction_of_maximum_slope": 0.2595281228417445,
+          "changed_coordinates_becoming_equal_fraction": 0.175,
+          "low_slope_fraction": 0.6
+        },
+        {
+          "activation": "final_tanh",
+          "pre_difference_rms": 0.03937718534441765,
+          "post_difference_rms": 0.011540020297829355,
+          "difference_retention": 0.2930636153115839,
+          "retention_fraction_of_maximum_slope": 0.2930636153115839,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.225
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "observation_a": {
+        "map_a": "1",
+        "scenario_a": "3",
+        "step_a": "241",
+        "teacher_a": "0.5",
+        "source_command_a": "-0.01943075656890869"
+      },
+      "observation_b": {
+        "map_b": "4",
+        "scenario_b": "3",
+        "step_b": "231",
+        "teacher_b": "-1.0",
+        "source_command_b": "-0.02192842960357666"
+      },
+      "feature_rms": 0.011981066179902649,
+      "teacher_gap_degrees": 67.5,
+      "terrain_state_sum": {
+        "left_difference_rms": 0.6417683964525049,
+        "right_difference_rms": 0.33466033193761846,
+        "sum_difference_rms": 0.6887142074205732,
+        "difference_alignment_cosine": -0.11532321190208636,
+        "sum_norm_over_sum_of_norms": 0.705339967368723
+      },
+      "hidden_memory_sum": {
+        "left_difference_rms": 0.07204997762439071,
+        "right_difference_rms": 0.015692174987835452,
+        "sum_difference_rms": 0.06952521821089819,
+        "difference_alignment_cosine": -0.26697175301785936,
+        "sum_norm_over_sum_of_norms": 0.7923810408226799
+      },
+      "activations": [
+        {
+          "activation": "conv1_hardsigmoid",
+          "pre_difference_rms": 0.2934174091629296,
+          "post_difference_rms": 0.04890290145326221,
+          "difference_retention": 0.16666666641483185,
+          "retention_fraction_of_maximum_slope": 0.9999999984889911,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.0
+        },
+        {
+          "activation": "state_tanh",
+          "pre_difference_rms": 0.16372509005988753,
+          "post_difference_rms": 0.11170513384635908,
+          "difference_retention": 0.6822725448219297,
+          "retention_fraction_of_maximum_slope": 0.6822725448219297,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.0125
+        },
+        {
+          "activation": "conv2_hardtanh",
+          "pre_difference_rms": 0.31199006319445344,
+          "post_difference_rms": 0.0878285067101215,
+          "difference_retention": 0.2815105898272818,
+          "retention_fraction_of_maximum_slope": 0.2815105898272818,
+          "changed_coordinates_becoming_equal_fraction": 0.691358024691358,
+          "low_slope_fraction": 0.7280092592592593
+        },
+        {
+          "activation": "merged_sigmoid",
+          "pre_difference_rms": 0.6887141808002233,
+          "post_difference_rms": 0.027657574516949366,
+          "difference_retention": 0.040158276521638885,
+          "retention_fraction_of_maximum_slope": 0.16063310608655554,
+          "changed_coordinates_becoming_equal_fraction": 0.075,
+          "low_slope_fraction": 0.55
+        },
+        {
+          "activation": "final_tanh",
+          "pre_difference_rms": 0.06952521651239368,
+          "post_difference_rms": 0.01198106617990265,
+          "difference_retention": 0.17232691649031953,
+          "retention_fraction_of_maximum_slope": 0.17232691649031953,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.225
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "observation_a": {
+        "map_a": "1",
+        "scenario_a": "3",
+        "step_a": "99",
+        "teacher_a": "-0.5",
+        "source_command_a": "0.0802915096282959"
+      },
+      "observation_b": {
+        "map_b": "1",
+        "scenario_b": "4",
+        "step_b": "110",
+        "teacher_b": "0.5",
+        "source_command_b": "0.1317741870880127"
+      },
+      "feature_rms": 0.012183084632385027,
+      "teacher_gap_degrees": 45.0,
+      "terrain_state_sum": {
+        "left_difference_rms": 0.11261372896558362,
+        "right_difference_rms": 0.15506325367919477,
+        "sum_difference_rms": 0.1965447177228993,
+        "difference_alignment_cosine": 0.05449931533529204,
+        "sum_norm_over_sum_of_norms": 0.7342608086094746
+      },
+      "hidden_memory_sum": {
+        "left_difference_rms": 0.027681658583496416,
+        "right_difference_rms": 0.01346470971476125,
+        "sum_difference_rms": 0.0297213049233519,
+        "difference_alignment_cosine": -0.08614471476059014,
+        "sum_norm_over_sum_of_norms": 0.7223311838340406
+      },
+      "activations": [
+        {
+          "activation": "conv1_hardsigmoid",
+          "pre_difference_rms": 0.03305377502178916,
+          "post_difference_rms": 0.005508963168052813,
+          "difference_retention": 0.16666668676788918,
+          "retention_fraction_of_maximum_slope": 1.0000001206073352,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.0
+        },
+        {
+          "activation": "state_tanh",
+          "pre_difference_rms": 0.06533132284269773,
+          "post_difference_rms": 0.040130428982167794,
+          "difference_retention": 0.6142601624460033,
+          "retention_fraction_of_maximum_slope": 0.6142601624460033,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.025
+        },
+        {
+          "activation": "conv2_hardtanh",
+          "pre_difference_rms": 0.03493297432025093,
+          "post_difference_rms": 0.013283761806629178,
+          "difference_retention": 0.38026426507085237,
+          "retention_fraction_of_maximum_slope": 0.38026426507085237,
+          "changed_coordinates_becoming_equal_fraction": 0.6875,
+          "low_slope_fraction": 0.691358024691358
+        },
+        {
+          "activation": "merged_sigmoid",
+          "pre_difference_rms": 0.19654473107742518,
+          "post_difference_rms": 0.011696574750212801,
+          "difference_retention": 0.0595110064059929,
+          "retention_fraction_of_maximum_slope": 0.2380440256239716,
+          "changed_coordinates_becoming_equal_fraction": 0.2,
+          "low_slope_fraction": 0.6
+        },
+        {
+          "activation": "final_tanh",
+          "pre_difference_rms": 0.029721317377314316,
+          "post_difference_rms": 0.012183084632385028,
+          "difference_retention": 0.4099106536133601,
+          "retention_fraction_of_maximum_slope": 0.4099106536133601,
+          "changed_coordinates_becoming_equal_fraction": 0.0,
+          "low_slope_fraction": 0.2
+        }
+      ]
+    }
+  ],
+  "reference_activation_stats": [
+    {
+      "activation": "conv1_hardsigmoid",
+      "reference_snapshots": 90,
+      "reference_mean_low_slope_fraction": 0.002776041666666667,
+      "reference_mean_fraction_of_maximum_slope": 0.9972239583333332,
+      "selected_pair_mean_low_slope_fraction": 0.0,
+      "selected_pair_median_normalized_retention": 1.000000010577028
+    },
+    {
+      "activation": "state_tanh",
+      "reference_snapshots": 90,
+      "reference_mean_low_slope_fraction": 0.04138888888888889,
+      "reference_mean_fraction_of_maximum_slope": 0.6012927117861834,
+      "selected_pair_mean_low_slope_fraction": 0.022500000000000003,
+      "selected_pair_median_normalized_retention": 0.6314318006436579
+    },
+    {
+      "activation": "conv2_hardtanh",
+      "reference_snapshots": 90,
+      "reference_mean_low_slope_fraction": 0.7387602880658437,
+      "reference_mean_fraction_of_maximum_slope": 0.26123971193415635,
+      "selected_pair_mean_low_slope_fraction": 0.7074074074074074,
+      "selected_pair_median_normalized_retention": 0.3742042939799261
+    },
+    {
+      "activation": "merged_sigmoid",
+      "reference_snapshots": 90,
+      "reference_mean_low_slope_fraction": 0.6069444444444444,
+      "reference_mean_fraction_of_maximum_slope": 0.19114474570722417,
+      "selected_pair_mean_low_slope_fraction": 0.58,
+      "selected_pair_median_normalized_retention": 0.2231526537014676
+    },
+    {
+      "activation": "final_tanh",
+      "reference_snapshots": 90,
+      "reference_mean_low_slope_fraction": 0.19972222222222227,
+      "reference_mean_fraction_of_maximum_slope": 0.5569499120699442,
+      "selected_pair_mean_low_slope_fraction": 0.22000000000000003,
+      "selected_pair_median_normalized_retention": 0.2930636153115839
+    }
+  ],
+  "selection": "First five closest-feature pairs with teacher gap >=45 degrees and no repeated observation, from prior sorted CSV",
+  "reference_selection": "First, middle and last saved observation in each of 30 scenarios",
+  "observations_traced": 100,
+  "verification": {
+    "explicit_forward_matches_native_maximum_error": 0.0,
+    "saved_features_reconstructed_maximum_error": 0.0,
+    "saved_commands_reconstructed_maximum_error": 0.0,
+    "parameters_and_architecture_unchanged": true,
+    "no_training_journeys_or_candidate_exports": true,
+    "pair_activation_distances_recomputed_from_saved_stage_arrays": true
+  },
+  "note": "Five deliberately selected illustrative pairs, not a causal ablation or representative estimate of all pairs. Raw RMS across differently sized/scaled layers is descriptive, not an information measure. Activation retention is also divided by the maximum slope to distinguish rescaling from saturation. Saturation or shrinking differences alone does not prove a harmful bottleneck; unaffected coordinates can retain information. Reference snapshots are descriptive known-case context, not independent validation.",
+  "seconds": 1.6238644000259228
+}

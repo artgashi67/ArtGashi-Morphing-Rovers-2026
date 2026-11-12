@@ -1,0 +1,128 @@
+{
+  "new_cases": 60,
+  "previous_scale_cases_reused": 60,
+  "original_and_19_collection_cases_reused": 60,
+  "all_route_verification": {
+    "scale_0.9": {
+      "scores_reused": true,
+      "changed_parameters": {
+        "lin2.weight": 10240,
+        "lin3.weight": 1600,
+        "lin3.bias": 40
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 4.832962750001002e-07,
+      "collection_flags_match": true
+    },
+    "scale_0.5": {
+      "scores_reused": true,
+      "changed_parameters": {
+        "lin2.weight": 10240,
+        "lin3.weight": 1600,
+        "lin3.bias": 40
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 4.032375677809341e-07,
+      "collection_flags_match": true
+    },
+    "scale_0.85": {
+      "changed_parameters": {
+        "lin2.weight": 10240,
+        "lin3.weight": 1600,
+        "lin3.bias": 40
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 4.280032053216587e-07,
+      "collection_flags_match": true
+    },
+    "scale_0.95": {
+      "changed_parameters": {
+        "lin2.weight": 10240,
+        "lin3.weight": 1600,
+        "lin3.bias": 40
+      },
+      "cases": 30,
+      "maximum_route_fitness_error": 5.412846872943078e-07,
+      "collection_flags_match": true
+    }
+  },
+  "best_aliases_preserve_previous_winners": true,
+  "case_changes": {
+    "scale_0.85": {
+      "improved": 15,
+      "worsened": 15,
+      "gained": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "lost": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    "scale_0.95": {
+      "improved": 15,
+      "worsened": 15,
+      "gained": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "lost": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    }
+  }
+}

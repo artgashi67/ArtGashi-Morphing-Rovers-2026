@@ -1,0 +1,144 @@
+{
+  "complete": true,
+  "dataset_sha256": "54c272f2d04a41a0b35b89de3c208c85caac9301936aeee05c87b011088adca8",
+  "source_identity": {
+    "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "examples": 11192,
+  "coefficients": 41,
+  "critical_example_index": 10357,
+  "critical_target_degrees": -41.76021337509155,
+  "results": {
+    "ordinary": {
+      "adam_100": {
+        "common_raw_mse": 0.4835143983364105,
+        "common_command_mse": 0.48281407356262207,
+        "common_turn_mae_degrees": 26.673973202705383,
+        "near_turn_mae_degrees": 28.117200136184692,
+        "critical_command": -0.04021483659744263,
+        "critical_turn_degrees": -1.8096676468849182,
+        "critical_turn_error_degrees": 39.950545728206635,
+        "training_objective_raw_mse": 0.4835143983364105,
+        "near_total_loss_weight": 0.07071757316589355
+      },
+      "best_fit": {
+        "objective_raw_mse": 0.4317594725366609,
+        "common_raw_mse": 0.4317594725366609,
+        "common_command_mse": 0.43087895058056114,
+        "common_turn_mae_degrees": 24.97610485932865,
+        "near_turn_mae_degrees": 27.66889023267544,
+        "other_examples_raw_mse": 0.43172856975521634,
+        "other_examples_turn_mae_degrees": 24.974931123178045,
+        "critical_raw_command": 0.01814297887118599,
+        "critical_turn_degrees": 0.8164340492033695,
+        "critical_turn_error_degrees": 42.57664742429492,
+        "maximum_abs_coefficient": 37.1484861534061
+      },
+      "forced_critical_target": {
+        "objective_raw_mse": 0.502903681000983,
+        "common_raw_mse": 0.502903681000983,
+        "common_command_mse": 0.49596123295734634,
+        "common_turn_mae_degrees": 25.998278169053087,
+        "near_turn_mae_degrees": 24.87669605243194,
+        "other_examples_raw_mse": 0.5029372043409237,
+        "other_examples_turn_mae_degrees": 26.00001120293186,
+        "critical_raw_command": -0.9280047416687012,
+        "critical_turn_degrees": -41.76021337509155,
+        "critical_turn_error_degrees": 0.0,
+        "maximum_abs_coefficient": 76.70802574127006
+      },
+      "raw_mse_reduction_from_adam_percent": 10.70390581497028,
+      "forcing_target_raw_mse_increase": 0.07114420846432212,
+      "forcing_target_raw_mse_increase_percent": 16.47774119380351,
+      "other_examples_effect": {
+        "weighted_fraction_of_other_commands_changing_over_5_degrees": 0.5918847837923615,
+        "other_examples_mean_abs_turn_change_degrees": 8.370835960808709,
+        "other_examples_max_abs_turn_change_degrees": 51.04391402892681,
+        "other_examples_command_MAE_change_degrees": 1.0250800797538133
+      },
+      "solver_checks": {
+        "rank": 41,
+        "condition_number": 14870.638713883292,
+        "ordinary_stationarity_residual": 4.74059946029351e-15,
+        "equality_stationarity_residual": 1.301736496372996e-14,
+        "equality_error": 2.1316282072803006e-14,
+        "independent_null_space_max_coefficient_error": 2.368452101109142e-10,
+        "independent_null_space_objective_error": 7.771561172376096e-16,
+        "all_coefficients_within_chromosome_bounds": true
+      },
+      "weights_sha256": "ec813adb850110e28ce279871b25f233334db7f1263cf552062ba683562ac6c8"
+    },
+    "near_x3": {
+      "adam_100": {
+        "common_raw_mse": 0.48357468843460083,
+        "common_command_mse": 0.48289167881011963,
+        "common_turn_mae_degrees": 26.670489013195038,
+        "near_turn_mae_degrees": 27.97064960002899,
+        "critical_command": -0.05754387378692627,
+        "critical_turn_degrees": -2.589474320411682,
+        "critical_turn_error_degrees": 39.17073905467987,
+        "training_objective_raw_mse": 0.48024284839630127,
+        "near_total_loss_weight": 0.1706794649362564
+      },
+      "best_fit": {
+        "objective_raw_mse": 0.4286154158387963,
+        "common_raw_mse": 0.43629208736796277,
+        "common_command_mse": 0.4346175262314895,
+        "common_turn_mae_degrees": 24.88022666717137,
+        "near_turn_mae_degrees": 24.087953265374846,
+        "other_examples_raw_mse": 0.42856526884839535,
+        "other_examples_turn_mae_degrees": 24.769828965001214,
+        "critical_raw_command": -0.05764296180358741,
+        "critical_turn_degrees": -2.5939332811614335,
+        "critical_turn_error_degrees": 39.16628009393012,
+        "maximum_abs_coefficient": 27.955823066735615
+      },
+      "forced_critical_target": {
+        "objective_raw_mse": 0.4938312214092116,
+        "common_raw_mse": 0.5063673587801933,
+        "common_command_mse": 0.4971377017465038,
+        "common_turn_mae_degrees": 25.95474683621071,
+        "near_turn_mae_degrees": 22.338358251838457,
+        "other_examples_raw_mse": 0.4939065120540874,
+        "other_examples_turn_mae_degrees": 25.55661615272644,
+        "critical_raw_command": -0.9280047416687083,
+        "critical_turn_degrees": -41.76021337509187,
+        "critical_turn_error_degrees": 3.197442310920451e-13,
+        "maximum_abs_coefficient": 73.088349011001
+      },
+      "raw_mse_reduction_from_adam_percent": 10.750276184207012,
+      "forcing_target_raw_mse_increase": 0.06521580557041529,
+      "forcing_target_raw_mse_increase_percent": 15.215459631284743,
+      "other_examples_effect": {
+        "weighted_fraction_of_other_commands_changing_over_5_degrees": 0.5648283395876682,
+        "other_examples_mean_abs_turn_change_degrees": 7.873932409764065,
+        "other_examples_max_abs_turn_change_degrees": 48.05068108684644,
+        "other_examples_command_MAE_change_degrees": 0.7867871877252277
+      },
+      "solver_checks": {
+        "rank": 41,
+        "condition_number": 15615.738772357243,
+        "ordinary_stationarity_residual": 7.49582145485872e-15,
+        "equality_stationarity_residual": 3.60961260881254e-14,
+        "equality_error": 7.105427357601002e-15,
+        "independent_null_space_max_coefficient_error": 9.971401482289366e-11,
+        "independent_null_space_objective_error": 1.7208456881689926e-15,
+        "all_coefficients_within_chromosome_bounds": true
+      },
+      "weights_sha256": "feac592ee79c63d4c21b3a425bd0e07dfb7a1e7d304d23dfb5c330735a91c646"
+    }
+  },
+  "numpy_version": "2.5.4",
+  "runner_sha256": "8bb3f6b44c069fb7575e586ab98014a405a993885fc9eac0c731ee8d554f3788",
+  "note": "Offline fixed-feature raw-MSE solutions for two saved weighting schemes. Equality forces one recorded raw command to its successful target. All coefficient bounds are inactive; convexity, stationarity and independent null-space checks certify these optima. Predictions on other recorded examples can change substantially. This is not a closed-loop evaluation, an exported rover, a feasibility proof for the full steering policy, or proof that a specific hidden layer is deficient.",
+  "seconds": 0.3735888000228442
+}

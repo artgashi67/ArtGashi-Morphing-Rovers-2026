@@ -1,0 +1,38 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "method": "starting_network",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "scores_reused": true
+    },
+    {
+      "method": "ordinary_control",
+      "fitness": 3.139300759633382,
+      "collected": 19,
+      "candidate_fingerprint": "ffdf3d93183b21d8f67211a22b476342a706849d2d6e6e99961923f02c292d6d",
+      "scores_reused": true
+    },
+    {
+      "method": "weighted_examples",
+      "fitness": 3.3689176638921103,
+      "collected": 17,
+      "candidate_fingerprint": "ab6edcf0ff854eee0e58ec2234965e9e367e07b2831e8c72432f39087f55a575",
+      "scores_reused": false
+    },
+    {
+      "method": "softsign_activation",
+      "fitness": 8.67241632938385,
+      "collected": 0,
+      "candidate_fingerprint": "8db7fa908334d2ae4907f930eba1afc77773197d6370ef0fcba262df8a587116",
+      "scores_reused": false
+    }
+  ],
+  "fitness_winner": "starting_network",
+  "collection_winner": "ordinary_control",
+  "examples": 11229,
+  "minutes_this_invocation": 1.3909018666667785,
+  "note": "One setting per method on the 30 known training scenarios; no unseen-map validation. Weighted importance is frozen source disagreement, not measured terrain difficulty. Activation also changes recurrent memory and can affect morph requests on fresh journeys."
+}

@@ -1,0 +1,11 @@
+{
+  "only_41_steering_parameters_can_change": true,
+  "changed_parameters": 41,
+  "masks_other_weights_and_activation_codes_fixed": true,
+  "saved_candidate_roundtrip_exact": true,
+  "all_30_scores_and_collection_flags_reconstructed_from_routes": true,
+  "maximum_score_reconstruction_error": 5.808291145825706e-07,
+  "saved_fitness_and_collection_winners_match_selection": true,
+  "candidate_evaluated_after_saving_and_reloading": true,
+  "maximum_absolute_parameter_change": 36.991061702370644
+}

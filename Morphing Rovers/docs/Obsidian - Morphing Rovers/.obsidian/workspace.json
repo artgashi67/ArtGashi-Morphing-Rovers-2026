@@ -11,17 +11,14 @@
             "id": "8c7f9754f139924f",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Project map.canvas",
-                "viewState": {
-                  "x": 949.8195047627461,
-                  "y": 8815.673066208408,
-                  "zoom": -2.324157957674626
-                }
+                "file": "Experiments/40 - Test scales before the merged Sigmoid.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Project map"
+              "icon": "lucide-file",
+              "title": "40 - Test scales before the merged Sigmoid"
             }
           }
         ]
@@ -193,6 +190,15 @@
   },
   "active": "8c7f9754f139924f",
   "lastOpenFiles": [
+    "Experiments/42 - Continue from the scale 0.95 working rover.md",
+    "Attachments/sigmoid_refinement.png",
+    "Attachments/sigmoid_refinement_verification.json",
+    "Attachments/sigmoid_refinement_summary.json",
+    "Experiments/41 - Test nearby scales around 0.9.md",
+    "Attachments/sigmoid_neighbour_scales.png",
+    "Attachments/sigmoid_neighbour_scales_verification.json",
+    "Attachments/sigmoid_neighbour_scales_summary.json",
+    "Project map.canvas",
     "Attachments/learning_rate_verification.json",
     "Attachments/learning_rate_scenarios.csv",
     "Attachments/learning_rate_scores.csv",
@@ -202,16 +208,10 @@
     "Experiments/14 - Own Journey Round 2.md",
     "Attachments/own_journey_round2_copying.json",
     "Attachments/own_journey_round2_scores.csv",
-    "Attachments/own_journey_round2_summary.json",
-    "Project map.canvas",
-    "Experiment register.base",
     "00 - Start here.md",
     "Experiments/13 - Compare longer training and own journeys.md",
     "Experiments/12 - Thousand-epoch imitation.md",
-    "Attachments/two_method_comparison_scores.csv",
-    "Attachments/two_method_comparison_summary.json",
     "Experiments/11 - Own-journey aggregation.md",
-    "Attachments/predictive_candidate_comparison.json",
     "Experiments/10 - All-scenario imitation.md",
     "02 - Learning questions.md",
     "Concepts/Why small changes can cause large score changes.md",

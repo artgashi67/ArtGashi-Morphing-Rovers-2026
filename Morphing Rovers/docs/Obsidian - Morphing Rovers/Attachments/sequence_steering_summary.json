@@ -1,0 +1,146 @@
+{
+  "complete": true,
+  "source_identity": {
+    "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "dataset_sha256": "54c272f2d04a41a0b35b89de3c208c85caac9301936aeee05c87b011088adca8",
+  "updates": 100,
+  "learning_rate": 0.0001,
+  "truncation": 16,
+  "gradient_clip": 1.0,
+  "trainable_parameters": 1681,
+  "methods": [
+    "recorded_memory",
+    "sequence_memory"
+  ],
+  "loss": "ordinary raw steering MSE, equal total weight for each of 30 cases",
+  "parameter_scope": "lin4 weight and bias plus steering output row; recurrence fixed",
+  "sequence": "reset each case; carry updated memory across full recorded case; detach every 16 steps",
+  "runner_sha256": "a8368beb64ecca7d07c8ec5f509858c37b5882ac9c1fb38d30079daf0a32f46b",
+  "fits": {
+    "recorded_memory": {
+      "update": 100,
+      "raw_mse": 0.45284026861190796,
+      "command_mse": 0.4517472982406616,
+      "turn_mae_degrees": 25.731149911880493,
+      "changed_recorded_morph_request_signs": 0,
+      "initial": {
+        "update": 0,
+        "raw_mse": 0.49062108993530273,
+        "command_mse": 0.48999327421188354,
+        "turn_mae_degrees": 26.853225231170654,
+        "changed_recorded_morph_request_signs": 0,
+        "gradient_norm_before_clip": 1.5724835395812988
+      },
+      "trainable_parameters": 1681,
+      "candidate_fingerprint": "e60a70468649af355855084ccea29b7654bac82ec04344a040352187f90b5504",
+      "exported_predictions_match_exactly": true,
+      "recorded_inputs_and_labels": true,
+      "sequence_memory": false,
+      "morph_conditioning_warning": false
+    },
+    "sequence_memory": {
+      "update": 100,
+      "raw_mse": 0.44219669699668884,
+      "command_mse": 0.44122114777565,
+      "turn_mae_degrees": 25.402450561523438,
+      "changed_recorded_morph_request_signs": 0,
+      "initial": {
+        "update": 0,
+        "raw_mse": 0.49062108993530273,
+        "command_mse": 0.48999327421188354,
+        "turn_mae_degrees": 26.853225231170654,
+        "changed_recorded_morph_request_signs": 0,
+        "gradient_norm_before_clip": 1.778326153755188
+      },
+      "trainable_parameters": 1681,
+      "candidate_fingerprint": "4a36dbe2a710010659d38f2345e9b56ff179d46147fdb46c6f555100cfef4c08",
+      "exported_predictions_match_exactly": true,
+      "recorded_inputs_and_labels": true,
+      "sequence_memory": true,
+      "morph_conditioning_warning": false
+    }
+  },
+  "results": [
+    {
+      "method": "working_0.95",
+      "fitness": 3.099548919995626,
+      "collected": 20,
+      "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+      "scores_reused": true,
+      "map6_scenario3_collected": false
+    },
+    {
+      "method": "original_fitness_winner",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "scores_reused": true,
+      "map6_scenario3_collected": false
+    },
+    {
+      "method": "existing_collection_winner",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "scores_reused": true,
+      "map6_scenario3_collected": false
+    },
+    {
+      "method": "recorded_memory",
+      "fitness": 3.2667394876480103,
+      "collected": 17,
+      "candidate_fingerprint": "e60a70468649af355855084ccea29b7654bac82ec04344a040352187f90b5504",
+      "scores_reused": false,
+      "map6_scenario3_collected": true
+    },
+    {
+      "method": "sequence_memory",
+      "fitness": 3.629061226050059,
+      "collected": 15,
+      "candidate_fingerprint": "4a36dbe2a710010659d38f2345e9b56ff179d46147fdb46c6f555100cfef4c08",
+      "scores_reused": false,
+      "map6_scenario3_collected": false
+    }
+  ],
+  "fitness_winner": "original_fitness_winner",
+  "collection_winner": "existing_collection_winner",
+  "verification": {
+    "maximum_initial_recorded_feature_error": 9.238719940185547e-07,
+    "gradient_path": {
+      "future_steering_to_previous_generated_memory_gradient_norm": 1.3855795860290527,
+      "forward_carries_current_memory_between_blocks": true,
+      "gradients_detached_only_at_block_boundaries": true
+    },
+    "routes": {
+      "working_0.95": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.412846872943078e-07,
+        "collection_flags_match": true
+      },
+      "recorded_memory": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.3596642917975714e-07,
+        "collection_flags_match": true
+      },
+      "sequence_memory": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.336852852977358e-07,
+        "collection_flags_match": true
+      }
+    }
+  },
+  "examples": 11192,
+  "new_evaluation_journeys": 60,
+  "minutes_this_invocation": 2.754207128332928,
+  "note": "Matched lin4-plus-output training; only memory treatment differs. TBPTT spans 16 steps while current-network memory values carry through each whole recorded case. Observations and labels stay fixed; gradients do not pass through simulator physics. Full actual evaluations generate their own observations and memory. Known-case comparison, no held-out generalization claim."
+}

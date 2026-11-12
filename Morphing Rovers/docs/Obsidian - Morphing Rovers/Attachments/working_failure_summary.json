@@ -1,0 +1,89 @@
+{
+  "source_identity": {
+    "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "selected_case": {
+    "map": 6,
+    "scenario": 3,
+    "fitness": 2.6657280921936035,
+    "collected": false,
+    "movement_steps": 500,
+    "closest_endpoint_distance": 7.980874076031718,
+    "closest_after_step": 396,
+    "final_distance": 35.013820508287246,
+    "path_length": 4570.677917419958,
+    "mean_speed_factor": 0.8310322808027267,
+    "segments_crossing_collection_radius_without_endpoint_collection": 0,
+    "stop_reason": "time_limit",
+    "initial_distance": 2097.6653689280374,
+    "mean_movement_distance": 9.141355834839917,
+    "steps_after_closest": 104,
+    "motion_reconstruction_maximum_error": 0.00012153594579711324,
+    "maximum_abs_turn_degrees": 42.6901741027832,
+    "endpoints_within_44": 79,
+    "first_within_44_after_step": 313,
+    "steps_from_first_near_to_stop": 187,
+    "path_length_after_first_near": 1932.3626457308849,
+    "mean_speed_after_first_near": 0.9394080616573599,
+    "net_angular_winding_after_first_near": 3.4461262384177234
+  },
+  "same_case_successful_NN": {
+    "map": 6,
+    "scenario": 3,
+    "fitness": 1.6833000183105469,
+    "collected": true,
+    "movement_steps": 322,
+    "closest_endpoint_distance": 3.9177225630783314,
+    "closest_after_step": 322,
+    "final_distance": 3.9177225630783314,
+    "path_length": 2752.9507661090774,
+    "mean_speed_factor": 0.7772306396816828,
+    "segments_crossing_collection_radius_without_endpoint_collection": 0,
+    "stop_reason": "collected",
+    "initial_distance": 2097.6653689280374,
+    "mean_movement_distance": 8.54953654071142,
+    "steps_after_closest": 0,
+    "motion_reconstruction_maximum_error": 0.00012061121314044243,
+    "maximum_abs_turn_degrees": 44.527217864990234,
+    "endpoints_within_44": 5,
+    "first_within_44_after_step": 318,
+    "steps_from_first_near_to_stop": 4,
+    "path_length_after_first_near": 43.422146471139214,
+    "mean_speed_after_first_near": 0.9868656992912292,
+    "net_angular_winding_after_first_near": 0.5205905684773864
+  },
+  "selection": "Closest endpoint among the ten cached failed working-rover scenarios",
+  "working_candidate_file": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\baselines\\baseline_sigmoid_0_95.npy",
+  "comparison_candidate_fingerprint": "af515d43ba49197a2eb9324e06a32010e88b9b5c89c7642c14fa3cc31c62c808",
+  "comparison_full_fitness": 3.2290694316228232,
+  "comparison_full_collections": 18,
+  "failure_stop_reasons": {
+    "out_of_bounds": 1,
+    "time_limit": 9
+  },
+  "verification": {
+    "working_routes": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.412846872943078e-07,
+      "collection_flags_match": true
+    },
+    "comparison_routes": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.859923592448467e-07,
+      "collection_flags_match": true
+    },
+    "all_30_working_routes_motion_and_turn_limits_match": true,
+    "no_new_journeys_or_parameter_changes": true
+  },
+  "note": "Offline inspection of saved paths only. Geometric suggestions are direct aim-after-move proposals on fixed recorded states, not terrain-aware four-step teacher labels, not executed and not guaranteed optimal. The comparison NN succeeds in this case but performs worse overall; it is not promoted. Known-case descriptive evidence does not identify a specific internal layer as the cause.",
+  "seconds": 3.8168686000281014
+}

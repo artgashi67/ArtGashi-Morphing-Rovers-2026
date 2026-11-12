@@ -1,0 +1,29 @@
+{
+  "examples": 11229,
+  "features": 40,
+  "trainable_coefficients": 41,
+  "objective": "Raw steering MSE, each of the 30 recorded scenarios equally weighted",
+  "starting_raw_mse": 0.5109650492668152,
+  "adam_100_raw_mse": 0.5056041479110718,
+  "least_squares_raw_mse": 0.4476294724240145,
+  "least_squares_command_mse": 0.4466272689584173,
+  "least_squares_turn_mae_degrees": 25.434267246690524,
+  "raw_mse_reduction_from_adam_percent": 11.466416113590535,
+  "design_rank": 41,
+  "design_columns": 41,
+  "condition_number": 13247.255889449603,
+  "unconstrained_maximum_absolute_coefficient": 37.06543417558922,
+  "bounded_maximum_absolute_coefficient": 37.06543417558922,
+  "feature_fraction_abs_above_099": 0.14276649746192893,
+  "feature_standard_deviation_minimum": 0.0007611490416794227,
+  "feature_standard_deviation_maximum": 0.5784302079061475,
+  "solver": {
+    "bounded_solver_used": false,
+    "success": true,
+    "note": "Unconstrained minimum already satisfies all coefficient bounds."
+  },
+  "dataset_sha256": "114bc386a8247e461e9df5759978dee4150b7b8e11f4c913a5963d8ea7c8c4ff",
+  "numpy_version": "2.5.4",
+  "note": "No simulator runs, no exported candidate, and no checkpoint promotion. Minimum applies to this fixed dataset, features, raw-MSE objective and coefficient bounds. It does not establish best journey fitness or unseen-state generalization.",
+  "seconds": 0.0760530999978073
+}

@@ -1,0 +1,18 @@
+{
+  "same_source_candidate_and_examples": true,
+  "same_library_versions_and_physics": true,
+  "ordinary_training_reproduces_cached_control_exactly": true,
+  "sensor_input_source_feature_checks": 90,
+  "maximum_reconstructed_source_feature_error": 0.0,
+  "alternative_features_recomputed_from_recorded_sensor_inputs": true,
+  "all_recorded_morph_request_signs_preserved": true,
+  "all_60_new_case_scores_and_collection_flags_reconstructed": true,
+  "maximum_reconstructed_score_error": 3.0049674251131364e-06,
+  "masks_and_all_other_weights_fixed": true,
+  "changed_genes_by_method": {
+    "weighted_examples": 41,
+    "softsign_activation": 42
+  },
+  "all_new_candidates_round_trip_and_satisfy_bounds": true,
+  "retained_files_match_fitness_and_collection_decisions": true
+}

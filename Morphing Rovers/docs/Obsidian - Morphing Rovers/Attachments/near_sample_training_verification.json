@@ -1,0 +1,45 @@
+{
+  "all_60_new_journey_scores_and_collection_flags_reconstructed": true,
+  "maximum_score_error": 5.455718152802547e-07,
+  "only_lin4_and_steering_row_changed": true,
+  "changed_parameters_by_method": {
+    "old_only_continuation": {
+      "lin4.weight": 1592,
+      "lin4.bias": 40,
+      "output.weight": 40,
+      "output.bias": 1
+    },
+    "near_sample_mixture": {
+      "lin4.weight": 1591,
+      "lin4.bias": 40,
+      "output.weight": 40,
+      "output.bias": 1
+    }
+  },
+  "masks_activation_recurrence_other_weights_fixed": true,
+  "both_saved_candidates_roundtrip_and_bounds_valid": true,
+  "exported_old_and_near_metrics_match_training": true,
+  "all_675_new_examples_within_44_units": true,
+  "fresh_observed_cases": 21,
+  "reused_near_miss_examples": 64,
+  "cases_without_eligible_steps": 8,
+  "retained_winner_files_match_selection": true,
+  "map3_scenario5": {
+    "old_only_continuation": {
+      "map": "3",
+      "scenario": "5",
+      "fitness": "5.973286151885986",
+      "collected": "True",
+      "movement_steps": 308,
+      "final_distance": 3.472906646454713
+    },
+    "near_sample_mixture": {
+      "map": "3",
+      "scenario": "5",
+      "fitness": "4.903153419494629",
+      "collected": "True",
+      "movement_steps": 253,
+      "final_distance": 5.561856120058545
+    }
+  }
+}

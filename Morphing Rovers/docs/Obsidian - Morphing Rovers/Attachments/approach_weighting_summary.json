@@ -1,0 +1,122 @@
+{
+  "complete": true,
+  "source_identity": {
+    "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "collection": {
+    "examples": 11192,
+    "near_examples": 752,
+    "cases_with_near_examples": 23,
+    "dataset_sha256": "54c272f2d04a41a0b35b89de3c208c85caac9301936aeee05c87b011088adca8",
+    "critical_example_index": 10357,
+    "critical_target_degrees": -41.76021337509155,
+    "all_source_routes_reproduced_exactly": true,
+    "critical_example_matches_verified_correction": true
+  },
+  "before_training": {
+    "update": 0,
+    "common_raw_mse": 0.49062108993530273,
+    "common_command_mse": 0.48999327421188354,
+    "common_turn_mae_degrees": 26.85322254896164,
+    "near_turn_mae_degrees": 27.784091234207153,
+    "critical_command": -0.1006544828414917,
+    "critical_turn_degrees": -4.5294517278671265,
+    "critical_turn_error_degrees": 37.230761647224426
+  },
+  "fits": {
+    "ordinary": {
+      "common_raw_mse": 0.4835143983364105,
+      "common_command_mse": 0.48281407356262207,
+      "common_turn_mae_degrees": 26.673973202705383,
+      "near_turn_mae_degrees": 28.117200136184692,
+      "critical_command": -0.04021483659744263,
+      "critical_turn_degrees": -1.8096676468849182,
+      "critical_turn_error_degrees": 39.950545728206635,
+      "training_objective_raw_mse": 0.4835143983364105,
+      "near_total_loss_weight": 0.07071757316589355
+    },
+    "near_x3": {
+      "common_raw_mse": 0.48357468843460083,
+      "common_command_mse": 0.48289167881011963,
+      "common_turn_mae_degrees": 26.670489013195038,
+      "near_turn_mae_degrees": 27.97064960002899,
+      "critical_command": -0.05754387378692627,
+      "critical_turn_degrees": -2.589474320411682,
+      "critical_turn_error_degrees": 39.17073905467987,
+      "training_objective_raw_mse": 0.48024284839630127,
+      "near_total_loss_weight": 0.1706794649362564
+    }
+  },
+  "results": [
+    {
+      "method": "working_0.95",
+      "fitness": 3.099548919995626,
+      "collected": 20,
+      "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+      "scores_reused": true,
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.6657280921936035
+    },
+    {
+      "method": "original_fitness_winner",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "scores_reused": true,
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.893214702606201
+    },
+    {
+      "method": "existing_collection_winner",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "scores_reused": true,
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.856426477432251
+    },
+    {
+      "method": "ordinary",
+      "fitness": 3.601783450444539,
+      "collected": 15,
+      "candidate_fingerprint": "3fdc8e8ef89e596b0b9281606d68081b3f2c1750d8a900f1dd4143618166c98d",
+      "scores_reused": false,
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 2.771878719329834
+    },
+    {
+      "method": "near_x3",
+      "fitness": 3.891836138566335,
+      "collected": 17,
+      "candidate_fingerprint": "a9910c037410ca073b22e1609cca1694ef7ba79e66eaba09ac24d3004ec63d22",
+      "scores_reused": false,
+      "map6_scenario3_collected": false,
+      "map6_scenario3_fitness": 3.0163328647613525
+    }
+  ],
+  "fitness_winner": "original_fitness_winner",
+  "collection_winner": "existing_collection_winner",
+  "verification": {
+    "ordinary": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.2424083579462035e-07,
+      "collection_flags_match": true
+    },
+    "near_x3": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.403764742339945e-07,
+      "collection_flags_match": true
+    }
+  },
+  "minutes_this_invocation": 6.538791608334092,
+  "note": "Same current-rover examples, starting weights, 41 parameters, Adam settings and update count. Only relative approach-example weights differ. Clipped-command metrics use common weights; training fits raw steering. All training and evaluation use the known 30 scenarios; fixed-observation fit need not predict actual journeys."
+}

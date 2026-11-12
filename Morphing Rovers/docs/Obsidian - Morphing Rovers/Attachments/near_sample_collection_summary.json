@@ -1,0 +1,218 @@
+{
+  "near_examples": 675,
+  "near_cases": 22,
+  "threshold": 44,
+  "cases": [
+    {
+      "map": 1,
+      "scenario": 1,
+      "examples": 4,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 1,
+      "scenario": 2,
+      "examples": 26,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 1,
+      "scenario": 3,
+      "examples": 8,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 1,
+      "scenario": 4,
+      "examples": 50,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 1,
+      "scenario": 5,
+      "examples": 13,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 2,
+      "scenario": 1,
+      "examples": 0,
+      "source": "cached_route_has_no_eligible_steps",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 2,
+      "scenario": 2,
+      "examples": 90,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 2,
+      "scenario": 3,
+      "examples": 38,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 2,
+      "scenario": 4,
+      "examples": 0,
+      "source": "cached_route_has_no_eligible_steps",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 2,
+      "scenario": 5,
+      "examples": 19,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 3,
+      "scenario": 1,
+      "examples": 0,
+      "source": "cached_route_has_no_eligible_steps",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 3,
+      "scenario": 2,
+      "examples": 12,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 3,
+      "scenario": 3,
+      "examples": 0,
+      "source": "cached_route_has_no_eligible_steps",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 3,
+      "scenario": 4,
+      "examples": 0,
+      "source": "cached_route_has_no_eligible_steps",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 3,
+      "scenario": 5,
+      "examples": 64,
+      "source": "verified_near_miss_diagnostic",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 4,
+      "scenario": 1,
+      "examples": 16,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 4,
+      "scenario": 2,
+      "examples": 35,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 4,
+      "scenario": 3,
+      "examples": 25,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 4,
+      "scenario": 4,
+      "examples": 22,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 4,
+      "scenario": 5,
+      "examples": 5,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 5,
+      "scenario": 1,
+      "examples": 0,
+      "source": "cached_route_has_no_eligible_steps",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 5,
+      "scenario": 2,
+      "examples": 8,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 5,
+      "scenario": 3,
+      "examples": 47,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 5,
+      "scenario": 4,
+      "examples": 28,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 5,
+      "scenario": 5,
+      "examples": 0,
+      "source": "cached_route_has_no_eligible_steps",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 6,
+      "scenario": 1,
+      "examples": 11,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 6,
+      "scenario": 2,
+      "examples": 38,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 6,
+      "scenario": 3,
+      "examples": 23,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 6,
+      "scenario": 4,
+      "examples": 93,
+      "source": "observed_collector_journey",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    },
+    {
+      "map": 6,
+      "scenario": 5,
+      "examples": 0,
+      "source": "cached_route_has_no_eligible_steps",
+      "collector_fingerprint": "5627981af0d2d0cc64d0c89e1b927baaf69543ae54a28727107f89ba7d79ffd0"
+    }
+  ],
+  "teacher": "four-step; labels only, no steering override"
+}

@@ -13,6 +13,130 @@ Keep new mask work in `masks/` and predictive-training work in `predictive/`.
 Use the result category constants from `_paths.py` when saving new output.
 The project README lists the current entry points and saved candidates.
 
+`predictive/compare_sequence_steering.py` compares two 1,681-parameter lin4 and
+steering fits on the same working-rover observations and labels. One uses saved
+source memory; the other carries current-network memory through full recorded
+cases and detaches gradients every 16 steps. Both get 100 Adam updates at
+0.0001 with equal-case raw-MSE weights and gradient norm limit 1. Each saved
+candidate drives all 30 native evaluation journeys. `--resume FOLDER` preserves
+completed input replays and case evaluations; deterministic training replays.
+`--check-only` prepares and trains without evaluation journeys. Sensor inputs
+remain recorded in training; simulator physics is not differentiable here.
+Experiment 49: control **3.266739 / 17**, sequence **3.629061 / 15**.
+Sequence training does not beat the matched recorded-memory control on mission fitness. Neither saved champion is replaced.
+
+`predictive/test_approach_fit_journeys.py` exports the four experiment-47
+coefficient vectors into saved float32 steering rows, checks native forwards and
+unchanged parameter scope, then evaluates all 30 actual NN journeys for each.
+No teacher overrides or additional training. Completed case checkpoints support
+`--resume FOLDER`; existing verified control results are reused. Experiment 48
+records the outcomes. Best fitness remains 3.087070 / 17 collections (original_fitness_winner); best collection remains 21/30 at 3.159890 (existing_collection_winner).
+
+`diagnostics/diagnose_approach_fit.py` uses the saved experiment-46 dataset and
+both loss-weight arrays to solve exact linear fits, then forces the verified
+approach target with one equality. It checks bounds, stationarity and an
+independent null-space solution, and reports changes to other recorded examples.
+No simulator journeys or rover exports; experiment 47 explains the fitting room
+and the tradeoff that supports testing lin4 with the steering output next.
+
+`predictive/compare_approach_weighting.py` compares ordinary training with 3x
+relative weight on examples within 44 units of the sample. Both start from the
+same 0.95 working rover and share its newly observed examples: direct geometric
+aiming near the sample and four-step advice farther away. Each case retains
+equal total loss weight. Only 41 steering-output parameters train, for 100 Adam
+updates at 0.0001 by default; both saved NNs receive all 30 actual journey tests.
+Collection checkpoints and `--resume FOLDER` preserve completed work.
+Experiment 46 records the matched comparison: both trained candidates worsen
+the working rover; the shared dataset and fixed-state probe are retained.
+
+`diagnostics/test_approach_steering_correction.py` replays Map 6 Scenario 3,
+verifies the original path and recurrent memory, then replaces only the turn
+at movement 395 with direct geometric aim. The NN resumes on movement 396.
+It records both routes, correction-point tensors, commands, geometry and a plot.
+Experiment 45 reports collection at movement 396 after the intervention;
+the saved NN's parameters and overall score remain as previously measured.
+
+`diagnostics/inspect_working_failures.py` ranks the selected working rover's ten
+cached failures by closest approach, verifies recorded motion/turns and scores,
+and plots the nearest miss against a saved NN that collects in that same case.
+It writes per-step geometric diagnostics without executing suggestions, running
+new journeys or changing candidates. Experiment 44 explains the near-target
+looping and the limits of this descriptive comparison.
+
+`predictive/test_conv2_scales.py` tests second-convolution factors 0.9 and 1.1
+on independent copies of `WORKING_BASELINE`. Only conv2.weight and conv2.bias
+change. It checks exports and native forwards, measures clipping on ten fixed
+observations, then evaluates saved candidates on all 30 scenarios. Existing
+working, best-fitness and best-collection references are verified and reused.
+Use `--resume FOLDER` to continue this default test after interruption.
+Experiment 43 groups those trials with the stronger `--scales 0.5` follow-up.
+All three scales worsened the working rover; saved references remain retained.
+
+`predictive/test_merged_sigmoid_scales.py` scales lin2.weight, lin3.weight
+and lin3.bias together, checking exports and ten fixed observations before
+evaluating each saved NN on all 30 scenarios. Default scales are 0.9 and 0.5;
+`--scales 0.85 0.95 --reuse PREVIOUS_RUN` tests neighbours while including
+verified previous results without rerunning their journeys. No fitting or
+teacher override. Source, library, candidate, score and route checks guard reuse.
+To resume, retain the original scale/reuse arguments and add `--resume FOLDER`.
+Obsidian experiments 40-41 record the separate fitness, compromise and collection
+choices, including scale 0.95 at 3.099549 / 20 and scale 0.9 at 3.159890 / 21.
+
+`WORKING_BASELINE` in `_paths.py` points to the selected scale-0.95 rover,
+`baselines/baseline_sigmoid_0_95.npy` (3.099549 / 20). Use independent copies for
+new optimization experiments; historical fixed-reference scripts retain their
+defaults. The scale runner follows validated previous-run links to reuse
+inherited result folders. Experiment 42 records the 0.925/0.975 refinement.
+
+`diagnostics/trace_feature_pairs.py` reconstructs five close-feature pairs and
+90 reference snapshots, retaining intermediate tensors while matching native
+Controller.forward and recorded features/commands. It measures activation
+contraction and saturation without training or new journeys. See Obsidian
+experiment 39 for results and why saturation alone is not proof of poor driving.
+
+`diagnostics/inspect_steering_representation.py` analyzes existing source-NN
+examples by physical distance and finds exact nearest feature vectors from
+different scenarios. It reports teacher-label disagreements and state-only
+distance-scale examples without training or simulator evaluations. See Obsidian
+experiment 38 for the matched-case result and interpretation limits.
+
+`predictive/train_near_sample_journeys.py` collects four-step teacher advice
+within 44 units on the lin4 NN's own journeys, reusing verified diagnostic
+examples. It compares an old-only continuation with 50/50 old/near-example loss,
+using identical starts and 100 extra updates, then evaluates both saved networks
+on all 30 cases. See `docs/guides/near_sample_journeys.md` and Obsidian experiment
+37. `--collect-only` stops after labels; `--resume FOLDER` reuses completed work.
+
+`diagnostics/inspect_lin4_lost_collection.py` inspects one collection lost after
+lin4 training (default Map 3, Scenario 5). It verifies the failed NN path, observes
+teacher advice, compares recorded versus carried memory on fixed source inputs,
+and tests one identical-state teacher recovery. It performs no training; see
+Obsidian experiment 36 for the near-miss finding and limits of the memory probe.
+
+`predictive/train_lin4_steering.py` trains lin4 plus the steering row (1,681
+parameters) on the existing four-step examples. Masks, earlier layers and
+recurrent weights stay fixed. It caches inputs before lin4 and fixed source-memory
+contributions, then evaluates the saved NN on complete journeys. See
+`docs/guides/lin4_steering_training.md` and Obsidian experiment 35 for the
+one-step memory limitation. Use `--resume FOLDER` to reuse prepared inputs and
+completed evaluations, or `--check-only` to stop before new journeys.
+
+`predictive/test_least_squares_control.py` inserts the offline diagnostic's 41
+direct-fit steering coefficients into a copy of the source NN, then evaluates
+the saved chromosome on all 30 journeys. `--resume FOLDER` reuses finished cases.
+It performs no hidden-layer training; see Obsidian experiment 34 for the result.
+
+`diagnostics/diagnose_steering_fit.py` solves the fixed-feature steering raw-MSE
+fit offline using the same scenario weighting and coefficient bounds. It checks
+remaining output-fitting room without running journeys or promoting a candidate.
+See Obsidian experiment 33 for the bottleneck audit and proposed next tests.
+
+`predictive/compare_nonlinear_influence.py` compares fixed nonlinear example
+importance with a final Tanh-to-Softsign activation change, separately. It reuses
+the four-step dataset and verified ordinary-training control. `--check-only`
+prepares and checks both candidates; `--resume FOLDER` evaluates the new NN
+journeys. See `docs/guides/nonlinear_influence_comparison.md`.
+
 `predictive/train_four_step_steering.py` collects four-step teacher labels while
 the fixed current NN drives, trains only its 40 steering-output weights and bias,
 then tests saved 25/100-update checkpoints on full journeys. Use `--collect-only`

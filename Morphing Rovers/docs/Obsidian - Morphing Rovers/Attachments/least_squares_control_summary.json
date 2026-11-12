@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "results": [
+    {
+      "method": "starting_network",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "scores_reused": true
+    },
+    {
+      "method": "adam_100",
+      "fitness": 3.139300759633382,
+      "collected": 19,
+      "candidate_fingerprint": "ffdf3d93183b21d8f67211a22b476342a706849d2d6e6e99961923f02c292d6d",
+      "scores_reused": true
+    },
+    {
+      "method": "least_squares",
+      "fitness": 4.045020115375519,
+      "collected": 10,
+      "candidate_fingerprint": "cf7bb7ced489f6eb59d8fc779b9c993c60b4a27fe6b34f6fb2b5f844926c4a64",
+      "scores_reused": false
+    }
+  ],
+  "fitness_winner": "starting_network",
+  "collection_winner": "adam_100",
+  "exported_fit": {
+    "raw_mse": 0.447629451751709,
+    "command_mse": 0.4466272294521332,
+    "turn_mae_degrees": 25.434266924858093
+  },
+  "minutes_this_invocation": 0.5520320483328154,
+  "note": "Actual NN steering with only 41 output parameters changed; masks, activations, hidden and recurrent weights fixed. Same 30 known cases supply labels and evaluation; not unseen-map validation. Lower copying MSE does not establish better journey fitness."
+}
