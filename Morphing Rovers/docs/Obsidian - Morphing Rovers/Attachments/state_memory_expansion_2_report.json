@@ -1,0 +1,241 @@
+{
+  "fitness_winner": {
+    "method": "own_journey_mix_300",
+    "fitness": 2.33106183608373,
+    "collected": 27,
+    "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+    "candidate": "own_journey_mix\\update_300\\candidate.npy"
+  },
+  "collection_winner": {
+    "method": "own_journey_mix_300",
+    "fitness": 2.33106183608373,
+    "collected": 27,
+    "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+    "candidate": "own_journey_mix\\update_300\\candidate.npy"
+  },
+  "improvement_percent": 5.780788705448519,
+  "scenario_comparison": [
+    {
+      "map": 1,
+      "scenario": 1,
+      "fitness_difference": -0.0072002410888671875,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 2,
+      "fitness_difference": 0.23171758651733398,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 3,
+      "fitness_difference": 0.02181565761566162,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 4,
+      "fitness_difference": -0.06971931457519531,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 5,
+      "fitness_difference": -0.1214824914932251,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 1,
+      "fitness_difference": 0.08673429489135742,
+      "baseline_collected": false,
+      "winner_collected": false
+    },
+    {
+      "map": 2,
+      "scenario": 2,
+      "fitness_difference": 0.18111181259155273,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 3,
+      "fitness_difference": -0.28884243965148926,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 4,
+      "fitness_difference": -0.026599884033203125,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 5,
+      "fitness_difference": -0.45452308654785156,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 1,
+      "fitness_difference": -0.3335254192352295,
+      "baseline_collected": false,
+      "winner_collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 2,
+      "fitness_difference": -0.014328718185424805,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 3,
+      "fitness_difference": -0.016163110733032227,
+      "baseline_collected": false,
+      "winner_collected": false
+    },
+    {
+      "map": 3,
+      "scenario": 4,
+      "fitness_difference": -0.13335132598876953,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 5,
+      "fitness_difference": -1.2257883548736572,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 1,
+      "fitness_difference": 0.2941877841949463,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 2,
+      "fitness_difference": -0.8982083797454834,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 3,
+      "fitness_difference": -0.18230772018432617,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 4,
+      "fitness_difference": -0.18560171127319336,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 5,
+      "fitness_difference": 0.04434609413146973,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 1,
+      "fitness_difference": -0.049226999282836914,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 2,
+      "fitness_difference": 0.07730627059936523,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 3,
+      "fitness_difference": 0.24347317218780518,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 4,
+      "fitness_difference": 0.007187366485595703,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 5,
+      "fitness_difference": -0.24085760116577148,
+      "baseline_collected": false,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 1,
+      "fitness_difference": -0.048413753509521484,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 2,
+      "fitness_difference": 0.08190035820007324,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 3,
+      "fitness_difference": -1.2920169830322266,
+      "baseline_collected": false,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 4,
+      "fitness_difference": 0.0,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 5,
+      "fitness_difference": 0.02773118019104004,
+      "baseline_collected": false,
+      "winner_collected": false
+    }
+  ],
+  "collections_gained": [
+    "M3S1",
+    "M5S5",
+    "M6S3"
+  ],
+  "collections_lost": [],
+  "minutes": 9.959156230000856,
+  "confirmed_new_records": [
+    "own_journey_mix_300"
+  ],
+  "protected_fitness_candidate": "baselines/best_state_memory_2_331062.npy",
+  "protected_collection_candidate": "baselines/best_state_memory_2_331062.npy"
+}

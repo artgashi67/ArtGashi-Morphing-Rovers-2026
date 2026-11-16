@@ -1,0 +1,90 @@
+{
+  "complete": true,
+  "settings": {
+    "seed": 44,
+    "population": 8,
+    "generations": 3,
+    "dimensions": 8,
+    "maximum_objective_calls": 32,
+    "maximum_distinct_search_and_reference_candidates": 34,
+    "maximum_full_evaluations_with_confirmations": 36,
+    "inputs_sha256": "dd50415b75089cbcb1b985976b0628607564429f7cf9bb7da2161b3a470b93a2",
+    "directions_sha256": "76e0c7806c7daedf8d18519070a43b73d1e326e6d7df9d33b63a48fb6d8cf28e",
+    "runner_sha256": "d0e9312da9026880e0f350ed144b50b6c5a63f980fc3d768ab65be2c980bd26c",
+    "simulator_sha256": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "scipy_version": "1.18.1",
+    "objective": "mean official fitness across all 30 scenarios; no imitation loss or teacher override",
+    "parameter_scope": "8 search coordinates changing only 40 steering weights and one bias"
+  },
+  "references": {
+    "working_candidate": {
+      "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+      "fitness": 3.099548919995626,
+      "collected": 20,
+      "folder": "candidates\\127ddc7ac20f033c",
+      "label": "working_candidate",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.412846872943078e-07,
+        "collection_flags_match": true
+      }
+    },
+    "fitness_reference": {
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "folder": "candidates\\556a1a6f8d8834a8",
+      "label": "fitness_reference",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.4489347272858026e-07,
+        "collection_flags_match": true
+      }
+    },
+    "collection_reference": {
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "folder": "candidates\\b5394b020dad6934",
+      "label": "collection_reference",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.832962750001002e-07,
+        "collection_flags_match": true
+      }
+    }
+  },
+  "fitness_winner": {
+    "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+    "fitness": 3.0870697697003684,
+    "collected": 17,
+    "folder": "candidates\\556a1a6f8d8834a8",
+    "label": "fitness_reference",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.4489347272858026e-07,
+      "collection_flags_match": true
+    }
+  },
+  "collection_winner": {
+    "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+    "fitness": 3.159890345732371,
+    "collected": 21,
+    "folder": "candidates\\b5394b020dad6934",
+    "label": "collection_reference",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.832962750001002e-07,
+      "collection_flags_match": true
+    }
+  },
+  "objective_calls": 32,
+  "distinct_search_and_reference_candidates": 34,
+  "confirmed_new_winners": {},
+  "generations_completed": 3,
+  "termination": "Maximum number of iterations has been exceeded.",
+  "minutes_this_invocation": 19.392120029998477,
+  "note": "Direct mission-fitness search in eight directions, not all 41 degrees of freedom. PCA directions use source observations but no teacher labels. Every reference and trial is evaluated in the current environment. All scenarios are known optimization cases; no held-out claim. Resume deterministically replays DE and reuses completed candidate/case checkpoints, rather than restoring SciPy internal state."
+}

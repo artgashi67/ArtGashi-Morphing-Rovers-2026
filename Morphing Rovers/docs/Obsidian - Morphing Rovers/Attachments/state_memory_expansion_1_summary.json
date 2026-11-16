@@ -1,0 +1,143 @@
+{
+  "complete": true,
+  "source_identity": {
+    "candidate_fingerprint": "e94793feab11f17ebdf3f6314f895ee206f8a5d2a2906ecfdf66a134b7704f41",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "source_file_sha256": "2265e109e566f4cc071e1922bb0c15299219b92f367cac8498e3fc1d8bb5a429",
+  "source": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\baselines\\best_state_memory_3_038392.npy",
+  "source_metadata_sha256": "45d7b5396e627804cf7dbb49212ebae6c1acde4c8dc3a04fc152ba0459ddbeca",
+  "old_dataset_sha256": "54c272f2d04a41a0b35b89de3c208c85caac9301936aeee05c87b011088adca8",
+  "old_terrain_sha256": "8c08da2a5c2522a309c0643173f04082a9993f65b5a8be9ec37e5d97795e1054",
+  "label_rule": "Same hybrid teacher: direct predictive aim within 44 units; four-step terrain teacher farther away",
+  "collector_sha256": "1848cb8cfc54f4ee66d03872185e7f230da59b8fe3193f749920cf0ce40f4620",
+  "core_sha256": "611626c0d3ccbccd27ce72a24d2674783f61e37251932d1aa420bc9b38888610",
+  "runner_sha256": "0447a09da551b5bfaa691b23f763325a0cd6286e45e5a9cd72405edc675b8a65",
+  "arms": [
+    "old_only",
+    "own_journey_mix"
+  ],
+  "mixture": "half old scenarios, half newly labelled source journeys",
+  "checkpoints": [
+    25,
+    100,
+    300
+  ],
+  "learning_rate": 0.0001,
+  "truncation": 16,
+  "trainable_parameters": 5321,
+  "optimizer_state": "Fresh Adam per arm",
+  "results": [
+    {
+      "method": "starting_winner",
+      "fitness": 3.038391621907552,
+      "collected": 20,
+      "candidate_fingerprint": "e94793feab11f17ebdf3f6314f895ee206f8a5d2a2906ecfdf66a134b7704f41",
+      "candidate": null
+    },
+    {
+      "method": "existing_collection_winner",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "candidate": null
+    },
+    {
+      "method": "old_only_25",
+      "fitness": 2.8972718715667725,
+      "collected": 19,
+      "candidate_fingerprint": "11c972627a5a7c6bd39a06f4f9a69d5ddb4a278c57e71872fb31282493482768",
+      "candidate": "old_only\\update_25\\candidate.npy"
+    },
+    {
+      "method": "old_only_100",
+      "fitness": 2.6439398090044657,
+      "collected": 22,
+      "candidate_fingerprint": "09617af247c6237fddc177c36aefd222d462c70653960a3c5024dde31bcb8d3f",
+      "candidate": "old_only\\update_100\\candidate.npy"
+    },
+    {
+      "method": "old_only_300",
+      "fitness": 2.4740833679835004,
+      "collected": 24,
+      "candidate_fingerprint": "e71843866136315995ac7c06c5a07cd2aa87f1bc3deb28ff4141ec3d670a6151",
+      "candidate": "old_only\\update_300\\candidate.npy"
+    },
+    {
+      "method": "own_journey_mix_25",
+      "fitness": 2.890819517771403,
+      "collected": 21,
+      "candidate_fingerprint": "eb43feaa6acec45930506b8619ad1c20992bf1e7cd3841ca487787208b67c79f",
+      "candidate": "own_journey_mix\\update_25\\candidate.npy"
+    },
+    {
+      "method": "own_journey_mix_100",
+      "fitness": 2.6529980023701984,
+      "collected": 20,
+      "candidate_fingerprint": "f1080b84e9bf9490aec0a8c3dcdec0d67d9d8b95ae3be05dd9e54ea4c912f9c0",
+      "candidate": "own_journey_mix\\update_100\\candidate.npy"
+    },
+    {
+      "method": "own_journey_mix_300",
+      "fitness": 2.4778486013412477,
+      "collected": 23,
+      "candidate_fingerprint": "27c42053273765ad1923b612e7ba310558116aa60f3321587ac458a0eec64b73",
+      "candidate": "own_journey_mix\\update_300\\candidate.npy"
+    }
+  ],
+  "fitness_winner": "old_only_300",
+  "collection_winner": "old_only_300",
+  "own_journey_examples": 10918,
+  "route_checks": {
+    "old_only_25": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.416417936388029e-07,
+      "collection_flags_match": true
+    },
+    "old_only_100": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.140371452938552e-07,
+      "collection_flags_match": true
+    },
+    "old_only_300": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.709751466018929e-07,
+      "collection_flags_match": true
+    },
+    "own_journey_mix_25": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.172666254158685e-07,
+      "collection_flags_match": true
+    },
+    "own_journey_mix_100": {
+      "cases": 30,
+      "maximum_route_fitness_error": 6.840806330288274e-07,
+      "collection_flags_match": true
+    },
+    "own_journey_mix_300": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.165666786486554e-07,
+      "collection_flags_match": true
+    }
+  },
+  "confirmations": {
+    "old_only_300": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.709751466018929e-07,
+      "collection_flags_match": true
+    }
+  },
+  "evaluation_journeys": 180,
+  "confirmation_journeys": 30,
+  "minutes": 10.754325210000388,
+  "verdict": "improved",
+  "note": "Known scenarios only. Recorded sensor inputs; model-generated memory during fitting. Fixed CNN, lin2, masks and mode-output row. No evaluation teacher override."
+}

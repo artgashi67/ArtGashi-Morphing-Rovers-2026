@@ -1,0 +1,42 @@
+{
+  "controller_calls": 9667,
+  "eligible_calls": 2053,
+  "raw_range": [
+    9.225611686706543,
+    10.781639099121094
+  ],
+  "eligible_range": [
+    9.312173843383789,
+    10.505194664001465
+  ],
+  "global_mode_command_lower_bound": 5.78344202041626,
+  "all_requests_positive": true,
+  "definitions": [
+    {
+      "method": "never_request",
+      "subtracted_threshold": null,
+      "changed_parameters": {
+        "output.weight": 40,
+        "output.bias": 1
+      },
+      "request_fraction_on_recorded_eligible_calls": 0.0
+    },
+    {
+      "method": "request_above_median",
+      "subtracted_threshold": 9.945778846740723,
+      "changed_parameters": {
+        "output.bias": 1
+      },
+      "request_fraction_on_recorded_eligible_calls": 0.4997564539698003
+    },
+    {
+      "method": "request_top_quarter",
+      "subtracted_threshold": 10.048101425170898,
+      "changed_parameters": {
+        "output.bias": 1
+      },
+      "request_fraction_on_recorded_eligible_calls": 0.24987822698490014
+    }
+  ],
+  "note": "Quantiles are fixed using source journeys, not recomputed during evaluation. Native simulator chooses the mask and enforces cooldown. Selective thresholds probe existing mode confidence; they are not an optimal timing policy."
+}

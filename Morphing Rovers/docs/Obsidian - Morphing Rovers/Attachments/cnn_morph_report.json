@@ -1,0 +1,259 @@
+{
+  "complete": true,
+  "verdict": "learn_conv2_100 establishes a verified fitness record of 2.314890 / 26. Keep 2.331062 / 27 as the collection choice; the three tested morph gates worsen missions.",
+  "fitness_choice": {
+    "method": "learn_conv2_100",
+    "fitness": 2.314889959494273,
+    "collected": 26,
+    "candidate_fingerprint": "81b1733109f6602c0d264ca248598f1b8fb7e2c540531a8ffc80c49b3c6336e3",
+    "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_100/candidate.npy",
+    "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_100/network.csv",
+    "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_100/network_routes.json",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.9518290700636385e-07,
+      "collection_flags_match": true
+    },
+    "recorded_mode_changes": 959
+  },
+  "collection_choice": {
+    "method": "starting_27_collection",
+    "fitness": 2.33106183608373,
+    "collected": 27,
+    "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+    "candidate": "baselines/best_state_memory_2_331062.npy",
+    "scores": "results/predictive/state_memory_expansion_20261116_155200_550230Z/own_journey_mix/update_300/network.csv",
+    "routes": "results/predictive/state_memory_expansion_20261116_155200_550230Z/own_journey_mix/update_300/network_routes.json",
+    "recorded_mode_changes": 962
+  },
+  "results": [
+    {
+      "method": "starting_27_collection",
+      "fitness": 2.33106183608373,
+      "collected": 27,
+      "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+      "candidate": "baselines/best_state_memory_2_331062.npy",
+      "scores": "results/predictive/state_memory_expansion_20261116_155200_550230Z/own_journey_mix/update_300/network.csv",
+      "routes": "results/predictive/state_memory_expansion_20261116_155200_550230Z/own_journey_mix/update_300/network_routes.json",
+      "recorded_mode_changes": 962
+    },
+    {
+      "method": "previous_strict_fitness",
+      "fitness": 2.3308915297190347,
+      "collected": 25,
+      "candidate_fingerprint": "9dddc81ad5f073d7b89842e86770198b663eb7cfe77bbb12ccb01cff0a093e14",
+      "candidate": "baselines/best_state_memory_2_330892.npy",
+      "scores": "results/predictive/state_memory_expansion_20261116_160255_291520Z/own_journey_mix/update_300/network.csv",
+      "routes": "results/predictive/state_memory_expansion_20261116_160255_291520Z/own_journey_mix/update_300/network_routes.json",
+      "recorded_mode_changes": 956
+    },
+    {
+      "method": "fixed_cnn_100",
+      "fitness": 2.383388566970825,
+      "collected": 25,
+      "candidate_fingerprint": "4d5ee4b59c845f6d73e86287053d6d0aea5bf500dcaa7693f29327927969d96a",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/fixed_cnn/update_100/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/fixed_cnn/update_100/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/fixed_cnn/update_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.680336725902066e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 973
+    },
+    {
+      "method": "fixed_cnn_25",
+      "fitness": 2.5868924260139465,
+      "collected": 22,
+      "candidate_fingerprint": "770f70ddb547d7b172022f1719bc6da98e5e56af164fea092001d8c927c58de7",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/fixed_cnn/update_25/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/fixed_cnn/update_25/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/fixed_cnn/update_25/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.9583280564414736e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 992
+    },
+    {
+      "method": "learn_conv1_100",
+      "fitness": 2.3670446077982583,
+      "collected": 25,
+      "candidate_fingerprint": "285b3bf907eb7858c838c8a7b1a9b680b95fff46b9b90fd2810ea50d5d77b734",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv1/update_100/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv1/update_100/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv1/update_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.488345067774844e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 983
+    },
+    {
+      "method": "learn_conv1_25",
+      "fitness": 2.6434385577837625,
+      "collected": 20,
+      "candidate_fingerprint": "7f3371856192fcc08cd57eaa8b72e711402a41ce887759ab27a39132d691d75c",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv1/update_25/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv1/update_25/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv1/update_25/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.602738992749323e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 994
+    },
+    {
+      "method": "learn_conv2_100",
+      "fitness": 2.314889959494273,
+      "collected": 26,
+      "candidate_fingerprint": "81b1733109f6602c0d264ca248598f1b8fb7e2c540531a8ffc80c49b3c6336e3",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_100/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_100/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.9518290700636385e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 959
+    },
+    {
+      "method": "learn_conv2_25",
+      "fitness": 2.576996552944183,
+      "collected": 22,
+      "candidate_fingerprint": "ed7a8dc8a8d3388d6a5efc423fab2f510b60b5f5e8f08960a684b521de529aba",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_25/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_25/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/cnn/learn_conv2/update_25/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.1766227543149625e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 978
+    },
+    {
+      "method": "never_request",
+      "fitness": 2.7614810188611347,
+      "collected": 21,
+      "candidate_fingerprint": "e6a0a0a12f911c20279a7fe9a066a89a7dac0e29cd816d832007880e87f34043",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/never_request/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/never_request/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/never_request/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 6.198181026206839e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 0
+    },
+    {
+      "method": "request_above_median",
+      "fitness": 2.8024303317070007,
+      "collected": 18,
+      "candidate_fingerprint": "ff4e129ff9ecfcdec17127b614a59b77f21f8b2ad8d36973a6017cac28cbf6b9",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/request_above_median/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/request_above_median/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/request_above_median/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 6.593558552481227e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 252
+    },
+    {
+      "method": "request_top_quarter",
+      "fitness": 2.9132022341092427,
+      "collected": 18,
+      "candidate_fingerprint": "4b2031352e833e2401717cbabec09eb2edec11d168e987710c0cd6510a8f8d55",
+      "candidate": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/request_top_quarter/candidate.npy",
+      "scores": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/request_top_quarter/network.csv",
+      "routes": "results/predictive/cnn_morph_20261116_172446_297699Z/morph/request_top_quarter/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.356146758865975e-07,
+        "collection_flags_match": true
+      },
+      "recorded_mode_changes": 109
+    }
+  ],
+  "route_checks": {
+    "starting_27_collection": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.860371600161727e-07,
+      "collection_flags_match": true
+    },
+    "previous_strict_fitness": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.59933287175096e-07,
+      "collection_flags_match": true
+    },
+    "fixed_cnn_100": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.680336725902066e-07,
+      "collection_flags_match": true
+    },
+    "fixed_cnn_25": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.9583280564414736e-07,
+      "collection_flags_match": true
+    },
+    "learn_conv1_100": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.488345067774844e-07,
+      "collection_flags_match": true
+    },
+    "learn_conv1_25": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.602738992749323e-07,
+      "collection_flags_match": true
+    },
+    "learn_conv2_100": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.9518290700636385e-07,
+      "collection_flags_match": true
+    },
+    "learn_conv2_25": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.1766227543149625e-07,
+      "collection_flags_match": true
+    },
+    "never_request": {
+      "cases": 30,
+      "maximum_route_fitness_error": 6.198181026206839e-07,
+      "collection_flags_match": true
+    },
+    "request_above_median": {
+      "cases": 30,
+      "maximum_route_fitness_error": 6.593558552481227e-07,
+      "collection_flags_match": true
+    },
+    "request_top_quarter": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.356146758865975e-07,
+      "collection_flags_match": true
+    }
+  },
+  "minutes": 6.438761328333445,
+  "new_evaluation_journeys": 270,
+  "new_confirmation_journeys": 30,
+  "limits": [
+    "Morph thresholds test the existing raw output, not an optimally trained switching policy.",
+    "CNN fitting uses recorded sensors and source memory at the start of each 16-step window, with generated memory inside each window.",
+    "This is a short matched 25/100-update pilot on known scenarios; not exhaustive optimization or unseen-map validation."
+  ],
+  "gained_collections_vs_27_source": [],
+  "lost_collections_vs_27_source": [
+    {
+      "map": 5,
+      "scenario": 5
+    }
+  ],
+  "source_cache_replay_journeys": 60
+}

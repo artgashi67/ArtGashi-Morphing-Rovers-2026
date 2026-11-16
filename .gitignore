@@ -53,3 +53,12 @@ Morphing Rovers/results/predictive/approach_weighting_*/
 Morphing Rovers/results/predictive/approach_fit_diagnostic_*/
 Morphing Rovers/results/predictive/approach_fit_journeys_*/
 Morphing Rovers/results/predictive/sequence_steering_*/
+Morphing Rovers/results/predictive/steering_mission_*/
+kaggle/packages/rover_steering_mission_de.zip
+Morphing Rovers/results/predictive/state_memory_steering_*/
+Morphing Rovers/results/predictive/state_memory_expansion_*/
+Morphing Rovers/results/predictive/terrain_projection_*/
+Morphing Rovers/results/predictive/cnn_morph_*/
+Morphing Rovers/results/predictive/conv2_continuation_*/
+Morphing Rovers/results/predictive/conv2_kaggle_setup_*/
+kaggle/packages/rover_conv2_300_to_1000.zip

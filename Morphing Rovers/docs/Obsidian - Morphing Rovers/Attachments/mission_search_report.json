@@ -1,0 +1,233 @@
+{
+  "complete": true,
+  "verdict": "no_improvement_within_budget",
+  "best_search_proposal": {
+    "call": 18,
+    "coordinates": [
+      -0.11331628025608098,
+      -0.07592712849921424,
+      0.09299166724118835,
+      -0.08534743632139008,
+      -0.0835840736048632,
+      0.1021629556865089,
+      -0.0809125566870913,
+      0.04297865182285898
+    ],
+    "candidate_fingerprint": "d291a598666b5f5e79f5aa8e99932bf09d6184b0d2582f2a06414c8515e34a7d",
+    "fitness": 3.097947665055593,
+    "collected": 19,
+    "folder": "candidates\\d291a598666b5f5e",
+    "label": "DE objective call 18",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.160554192862321e-07,
+      "collection_flags_match": true
+    }
+  },
+  "best_changed_proposal": {
+    "call": 18,
+    "coordinates": [
+      -0.11331628025608098,
+      -0.07592712849921424,
+      0.09299166724118835,
+      -0.08534743632139008,
+      -0.0835840736048632,
+      0.1021629556865089,
+      -0.0809125566870913,
+      0.04297865182285898
+    ],
+    "candidate_fingerprint": "d291a598666b5f5e79f5aa8e99932bf09d6184b0d2582f2a06414c8515e34a7d",
+    "fitness": 3.097947665055593,
+    "collected": 19,
+    "folder": "candidates\\d291a598666b5f5e",
+    "label": "DE objective call 18",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 5.160554192862321e-07,
+      "collection_flags_match": true
+    }
+  },
+  "search_fitness_improvement_percent_vs_working": 0.051660902323661585,
+  "fitness_improvement_percent_vs_working": 0.4026118192473984,
+  "fitness_improvement_percent_vs_previous_best": 0.0,
+  "objective_calls_beating_working": 1,
+  "objective_calls_beating_previous_best": 0,
+  "best_search_gained_collections_vs_working": [
+    [
+      1,
+      1
+    ],
+    [
+      6,
+      1
+    ]
+  ],
+  "best_search_lost_collections_vs_working": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "selected_gained_collections_vs_working": [
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "selected_lost_collections_vs_working": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "generation_progress": [
+    {
+      "generation": 0,
+      "objective_calls_so_far": 8,
+      "best_search_fitness": 3.099548919995626,
+      "its_collections": 20
+    },
+    {
+      "generation": 1,
+      "objective_calls_so_far": 16,
+      "best_search_fitness": 3.099548919995626,
+      "its_collections": 20
+    },
+    {
+      "generation": 2,
+      "objective_calls_so_far": 24,
+      "best_search_fitness": 3.097947665055593,
+      "its_collections": 19
+    },
+    {
+      "generation": 3,
+      "objective_calls_so_far": 32,
+      "best_search_fitness": 3.097947665055593,
+      "its_collections": 19
+    }
+  ],
+  "selected_candidates": [
+    {
+      "method": "working_candidate",
+      "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+      "fitness": 3.099548919995626,
+      "collected": 20,
+      "folder": "candidates\\127ddc7ac20f033c",
+      "label": "working_candidate",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.412846872943078e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "fitness_reference",
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "folder": "candidates\\556a1a6f8d8834a8",
+      "label": "fitness_reference",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.4489347272858026e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "collection_reference",
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "folder": "candidates\\b5394b020dad6934",
+      "label": "collection_reference",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.832962750001002e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "best_search_proposal",
+      "call": 18,
+      "coordinates": [
+        -0.11331628025608098,
+        -0.07592712849921424,
+        0.09299166724118835,
+        -0.08534743632139008,
+        -0.0835840736048632,
+        0.1021629556865089,
+        -0.0809125566870913,
+        0.04297865182285898
+      ],
+      "candidate_fingerprint": "d291a598666b5f5e79f5aa8e99932bf09d6184b0d2582f2a06414c8515e34a7d",
+      "fitness": 3.097947665055593,
+      "collected": 19,
+      "folder": "candidates\\d291a598666b5f5e",
+      "label": "DE objective call 18",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.160554192862321e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "selected_fitness_winner",
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "folder": "candidates\\556a1a6f8d8834a8",
+      "label": "fitness_reference",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.4489347272858026e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "selected_collection_winner",
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "folder": "candidates\\b5394b020dad6934",
+      "label": "collection_reference",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.832962750001002e-07,
+        "collection_flags_match": true
+      }
+    }
+  ],
+  "completed_scenario_journeys": 1020,
+  "maximum_reconstructed_route_fitness_error": 1.242160514891566e-06,
+  "all_search_candidate_scopes_verified": true,
+  "saved_winner_confirmations_match_every_case": true,
+  "note": "One seed and a three-generation pilot; deterministic winner confirmation establishes saved-candidate reproducibility, not independent evidence of optimizer reliability or unseen-map generalization."
+}

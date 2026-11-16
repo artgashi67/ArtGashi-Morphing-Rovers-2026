@@ -1,0 +1,78 @@
+{
+  "complete": true,
+  "verdict": "Learning lin2 does not beat the best matched control in this budget. Keep the separately selected fitness and collection choices.",
+  "best_matched_control": {
+    "method": "fixed_lin2_300",
+    "fitness": 2.3308915376663206,
+    "collected": 25,
+    "candidate_fingerprint": "0e14c13fbf28e8f7a0c88143b6ad006dda769b0bfc5e433f97a57f72e801f31d",
+    "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/candidate.npy",
+    "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/network.csv",
+    "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/network_routes.json"
+  },
+  "best_expanded_model": {
+    "method": "learn_lin2_300",
+    "fitness": 2.331763231754303,
+    "collected": 26,
+    "candidate_fingerprint": "0c094fa172dac32a92685490304ff29c8fe2c183a485749d678fb9275f8caa5c",
+    "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/candidate.npy",
+    "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/network.csv",
+    "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/network_routes.json"
+  },
+  "expanded_fitness_difference_from_control": 0.0008716940879822666,
+  "fitness_winner": {
+    "method": "previous_strict_fitness",
+    "fitness": 2.3308915297190347,
+    "collected": 25,
+    "candidate_fingerprint": "9dddc81ad5f073d7b89842e86770198b663eb7cfe77bbb12ccb01cff0a093e14",
+    "candidate": "baselines/best_state_memory_2_330892.npy",
+    "scores": "results/predictive/state_memory_expansion_20261116_160255_291520Z/own_journey_mix/update_300/network.csv",
+    "routes": "results/predictive/state_memory_expansion_20261116_160255_291520Z/own_journey_mix/update_300/network_routes.json"
+  },
+  "collection_winner": {
+    "method": "starting_27_collection",
+    "fitness": 2.33106183608373,
+    "collected": 27,
+    "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+    "candidate": "baselines/best_state_memory_2_331062.npy",
+    "scores": "results/predictive/state_memory_expansion_20261116_155200_550230Z/own_journey_mix/update_300/network.csv",
+    "routes": "results/predictive/state_memory_expansion_20261116_155200_550230Z/own_journey_mix/update_300/network_routes.json"
+  },
+  "fitness_candidate": "baselines/best_state_memory_2_330892.npy",
+  "collection_candidate": "baselines/best_state_memory_2_331062.npy",
+  "verification": [
+    {
+      "method": "starting_27_collection",
+      "fingerprint_and_route_identity_verified": true
+    },
+    {
+      "method": "previous_strict_fitness",
+      "fingerprint_and_route_identity_verified": true
+    },
+    {
+      "method": "fixed_lin2_25",
+      "fingerprint_and_route_identity_verified": true
+    },
+    {
+      "method": "fixed_lin2_100",
+      "fingerprint_and_route_identity_verified": true
+    },
+    {
+      "method": "fixed_lin2_300",
+      "fingerprint_and_route_identity_verified": true
+    },
+    {
+      "method": "learn_lin2_25",
+      "fingerprint_and_route_identity_verified": true
+    },
+    {
+      "method": "learn_lin2_100",
+      "fingerprint_and_route_identity_verified": true
+    },
+    {
+      "method": "learn_lin2_300",
+      "fingerprint_and_route_identity_verified": true
+    }
+  ],
+  "minutes": 6.870582513332677
+}

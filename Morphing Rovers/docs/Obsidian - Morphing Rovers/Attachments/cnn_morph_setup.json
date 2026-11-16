@@ -1,0 +1,50 @@
+{
+  "initial_predictions_identical": true,
+  "unchanged_export_identical": true,
+  "shared_gradient_error": 0.0,
+  "native_feature_error": 0.0,
+  "parameter_counts": {
+    "fixed_cnn": 5321,
+    "learn_conv1": 6297,
+    "learn_conv2": 7385
+  },
+  "first_gradient_norms": {
+    "fixed_cnn": {
+      "steering_weight": 1.2623271942138672,
+      "steering_bias": 0.30034005641937256,
+      "inp.weight": 0.3285530209541321,
+      "inp.bias": 0.3112046420574188,
+      "lin3.weight": 0.3290887176990509,
+      "lin3.bias": 0.10625945776700974,
+      "lin4.weight": 3.9619204998016357,
+      "lin4.bias": 1.0440151691436768,
+      "recurr.weight": 4.420698165893555
+    },
+    "learn_conv1": {
+      "steering_weight": 1.2623271942138672,
+      "steering_bias": 0.30034005641937256,
+      "inp.weight": 0.3285530209541321,
+      "inp.bias": 0.3112046420574188,
+      "lin3.weight": 0.3290887176990509,
+      "lin3.bias": 0.10625945776700974,
+      "lin4.weight": 3.9619204998016357,
+      "lin4.bias": 1.0440151691436768,
+      "recurr.weight": 4.420698165893555,
+      "conv.weight": 0.31727686524391174,
+      "conv.bias": 0.2712787687778473
+    },
+    "learn_conv2": {
+      "steering_weight": 1.2623271942138672,
+      "steering_bias": 0.30034005641937256,
+      "inp.weight": 0.3285530209541321,
+      "inp.bias": 0.3112046420574188,
+      "lin3.weight": 0.3290887176990509,
+      "lin3.bias": 0.10625945776700974,
+      "lin4.weight": 3.9619204998016357,
+      "lin4.bias": 1.0440151691436768,
+      "recurr.weight": 4.420698165893555,
+      "conv2.weight": 2.9474833011627197,
+      "conv2.bias": 0.5199779868125916
+    }
+  }
+}

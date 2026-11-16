@@ -1,0 +1,210 @@
+{
+  "complete": true,
+  "source_identity": {
+    "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "source_file_sha256": "02fde33b26aeb5fdc4ff7633a3017a2620694a30af638ca1fc3f86886bf74219",
+  "source_metadata_sha256": "0b78247938b4d77c481018f5ca736e0693e7d70f6edc2bb0f60d8eb300582846",
+  "datasets": {
+    "old": "54c272f2d04a41a0b35b89de3c208c85caac9301936aeee05c87b011088adca8",
+    "own": "635609c5c43a23d9ce33243fab42eaa3ec2c4d34640bbf8a8504a0a8ccdf536f"
+  },
+  "old_collector_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+  "own_collector_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+  "core_sha256": "611626c0d3ccbccd27ce72a24d2674783f61e37251932d1aa420bc9b38888610",
+  "expansion_sha256": "0447a09da551b5bfaa691b23f763325a0cd6286e45e5a9cd72405edc675b8a65",
+  "runner_sha256": "5c701d9d78f51ec66ba31d864bc32a1297330b2f5a259e7e583b687d6526712b",
+  "methods": [
+    "fixed_lin2",
+    "learn_lin2"
+  ],
+  "parameter_counts": {
+    "fixed_lin2": 5321,
+    "learn_lin2": 15561
+  },
+  "checkpoints": [
+    25,
+    100,
+    300
+  ],
+  "learning_rate": 0.0001,
+  "gradient_clip": 1.0,
+  "truncation": 16,
+  "mixture": "50 percent original examples, 50 percent verified 27-collection source journeys; equal total weight per scenario within each set",
+  "teacher_rule": "Same hybrid teacher: direct predictive aim within 44 units; four-step terrain teacher farther away",
+  "old_examples": 11192,
+  "own_examples": 9667,
+  "fixed_scope": [
+    "conv",
+    "conv2",
+    "morph output row",
+    "masks",
+    "pooling and activations"
+  ],
+  "results": [
+    {
+      "method": "starting_27_collection",
+      "fitness": 2.33106183608373,
+      "collected": 27,
+      "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+      "candidate": "baselines/best_state_memory_2_331062.npy",
+      "scores": "results/predictive/state_memory_expansion_20261116_155200_550230Z/own_journey_mix/update_300/network.csv",
+      "routes": "results/predictive/state_memory_expansion_20261116_155200_550230Z/own_journey_mix/update_300/network_routes.json"
+    },
+    {
+      "method": "previous_strict_fitness",
+      "fitness": 2.3308915297190347,
+      "collected": 25,
+      "candidate_fingerprint": "9dddc81ad5f073d7b89842e86770198b663eb7cfe77bbb12ccb01cff0a093e14",
+      "candidate": "baselines/best_state_memory_2_330892.npy",
+      "scores": "results/predictive/state_memory_expansion_20261116_160255_291520Z/own_journey_mix/update_300/network.csv",
+      "routes": "results/predictive/state_memory_expansion_20261116_160255_291520Z/own_journey_mix/update_300/network_routes.json"
+    },
+    {
+      "method": "fixed_lin2_25",
+      "fitness": 2.3913951953252157,
+      "collected": 24,
+      "candidate_fingerprint": "42d03b513d97e60392c0e005baba1d65d5b79f56cc6ebe917dc7f05f47f8c762",
+      "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_25/candidate.npy",
+      "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_25/network.csv",
+      "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_25/network_routes.json"
+    },
+    {
+      "method": "fixed_lin2_100",
+      "fitness": 2.3528719902038575,
+      "collected": 25,
+      "candidate_fingerprint": "31b82be32250551bb2012256103af9724f1f94cc728cdd285b53918a66996960",
+      "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_100/candidate.npy",
+      "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_100/network.csv",
+      "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_100/network_routes.json"
+    },
+    {
+      "method": "fixed_lin2_300",
+      "fitness": 2.3308915376663206,
+      "collected": 25,
+      "candidate_fingerprint": "0e14c13fbf28e8f7a0c88143b6ad006dda769b0bfc5e433f97a57f72e801f31d",
+      "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/candidate.npy",
+      "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/network.csv",
+      "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/network_routes.json"
+    },
+    {
+      "method": "learn_lin2_25",
+      "fitness": 2.362299859523773,
+      "collected": 25,
+      "candidate_fingerprint": "625e497fcf9060d123615fa20b91110c4e036d9c52ffcc9ebe40b7dae663e0b9",
+      "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_25/candidate.npy",
+      "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_25/network.csv",
+      "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_25/network_routes.json"
+    },
+    {
+      "method": "learn_lin2_100",
+      "fitness": 2.3611078023910523,
+      "collected": 24,
+      "candidate_fingerprint": "4eedcdfe638767297d82c4930611e34268cac21fb7cc17ec4820e334eaa2edc9",
+      "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_100/candidate.npy",
+      "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_100/network.csv",
+      "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_100/network_routes.json"
+    },
+    {
+      "method": "learn_lin2_300",
+      "fitness": 2.331763231754303,
+      "collected": 26,
+      "candidate_fingerprint": "0c094fa172dac32a92685490304ff29c8fe2c183a485749d678fb9275f8caa5c",
+      "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/candidate.npy",
+      "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/network.csv",
+      "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/network_routes.json"
+    }
+  ],
+  "fitness_winner": "previous_strict_fitness",
+  "collection_winner": "starting_27_collection",
+  "best_matched_control": {
+    "method": "fixed_lin2_300",
+    "fitness": 2.3308915376663206,
+    "collected": 25,
+    "candidate_fingerprint": "0e14c13fbf28e8f7a0c88143b6ad006dda769b0bfc5e433f97a57f72e801f31d",
+    "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/candidate.npy",
+    "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/network.csv",
+    "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/fixed_lin2/update_300/network_routes.json"
+  },
+  "best_expanded_model": {
+    "method": "learn_lin2_300",
+    "fitness": 2.331763231754303,
+    "collected": 26,
+    "candidate_fingerprint": "0c094fa172dac32a92685490304ff29c8fe2c183a485749d678fb9275f8caa5c",
+    "candidate": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/candidate.npy",
+    "scores": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/network.csv",
+    "routes": "results/predictive/terrain_projection_20261116_170018_878362Z/learn_lin2/update_300/network_routes.json"
+  },
+  "initial_verification": {
+    "initial_predictions_identical": true,
+    "unchanged_export_identical": true,
+    "parameter_counts": {
+      "fixed_lin2": 5321,
+      "learn_lin2": 15561
+    },
+    "maximum_native_feature_errors": [
+      3.4477561712265015e-06,
+      3.0994415283203125e-06
+    ],
+    "maximum_shared_initial_gradient_error": 0.0,
+    "expanded_first_gradient_norms": {
+      "steering_weight": 0.026361193507909775,
+      "steering_bias": 0.003373196814209223,
+      "inp.weight": 0.023849938064813614,
+      "inp.bias": 0.008800184354186058,
+      "lin3.weight": 0.020780766382813454,
+      "lin3.bias": 0.0031131086871027946,
+      "lin4.weight": 0.08434279263019562,
+      "lin4.bias": 0.013288630172610283,
+      "recurr.weight": 0.08820736408233643,
+      "lin2.weight": 0.0504152849316597
+    }
+  },
+  "route_checks": {
+    "fixed_lin2_25": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.3601701094075906e-07,
+      "collection_flags_match": true
+    },
+    "fixed_lin2_100": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.9518290700636385e-07,
+      "collection_flags_match": true
+    },
+    "fixed_lin2_300": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.59933287175096e-07,
+      "collection_flags_match": true
+    },
+    "learn_lin2_25": {
+      "cases": 30,
+      "maximum_route_fitness_error": 4.1728915700645075e-07,
+      "collection_flags_match": true
+    },
+    "learn_lin2_100": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.7281488979014057e-07,
+      "collection_flags_match": true
+    },
+    "learn_lin2_300": {
+      "cases": 30,
+      "maximum_route_fitness_error": 3.2680770933879444e-07,
+      "collection_flags_match": true
+    }
+  },
+  "confirmations": {},
+  "protected_candidates": {},
+  "new_evaluation_journeys": 180,
+  "new_confirmation_journeys": 0,
+  "minutes": 6.870582513332677,
+  "note": "Only lin2 trainability differs. Same recorded observations, labels, sequence memory handling, loss weights and optimizer budget. Fixed CNN/masks. Actual exported NNs drive native evaluations without teacher overrides. Known scenarios only."
+}

@@ -1,0 +1,25 @@
+{
+  "initial_predictions_identical": true,
+  "unchanged_export_identical": true,
+  "parameter_counts": {
+    "fixed_lin2": 5321,
+    "learn_lin2": 15561
+  },
+  "maximum_native_feature_errors": [
+    3.4477561712265015e-06,
+    3.0994415283203125e-06
+  ],
+  "maximum_shared_initial_gradient_error": 0.0,
+  "expanded_first_gradient_norms": {
+    "steering_weight": 0.026361193507909775,
+    "steering_bias": 0.003373196814209223,
+    "inp.weight": 0.023849938064813614,
+    "inp.bias": 0.008800184354186058,
+    "lin3.weight": 0.020780766382813454,
+    "lin3.bias": 0.0031131086871027946,
+    "lin4.weight": 0.08434279263019562,
+    "lin4.bias": 0.013288630172610283,
+    "recurr.weight": 0.08820736408233643,
+    "lin2.weight": 0.0504152849316597
+  }
+}

@@ -54,11 +54,15 @@ error `0.49`. Backpropagation computes gradients of that error through the
 network, and Adam updates its parameters. The teacher is removed when evaluating
 the student driving by itself.
 
-So far we train only 40 steering weights and one bias. The preceding network
-produces fixed features; those features may not be rich enough to reproduce a
-more complicated planner. Improving the teacher and learning its behavior are
-two distinct experiments. For a stateful waypoint teacher, reset its route plan
-for each journey when collecting labels.
+Early experiments trained only 40 steering weights and one bias, leaving
+the preceding features fixed. Later lin4 training changed the last hidden layer
+as well. [[51 - Learn the state representation and recurrent weights]] also
+trains the state-processing and recurrent weights: 5,321 trainable values total.
+That lets the representation change while the terrain branch stays fixed.
+
+Improving the teacher and learning its behavior remain distinct experiments.
+For a stateful waypoint teacher, reset its route plan for each journey when
+collecting labels. Training loss is still checked against actual driving.
 
 ## Explain it yourself
 > [!question]- Does backward change the weights?

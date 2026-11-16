@@ -13,6 +13,69 @@ Keep new mask work in `masks/` and predictive-training work in `predictive/`.
 Use the result category constants from `_paths.py` when saving new output.
 The project README lists the current entry points and saved candidates.
 
+`predictive/continue_conv2_training.py` restores the saved fixed-CNN and conv2
+models and Adam states at update 100, verifies counters and original batch
+schedule, and trains only new batches 101–300. Four new checkpoints receive
+full native evaluations; existing 100-update results are reused. Selected new
+records receive complete independent repeats. See experiment 55.
+
+`predictive/compare_convolutions_and_morph_requests.py` tests three fixed morph
+request gates separately from first- or second-convolution learning. CNN arms
+share state/memory/steering training and exact 16-step window batches; only the
+selected convolution's trainability differs. Replays verify old/own examples
+and cache disk-backed terrain images. Checkpoints at 25/100 updates drive all
+30 native cases, with scope/export checks and independent new-record repeats.
+Use `--phase morph|cnn|all` or `--resume FOLDER`. See completed experiment 54.
+
+`predictive/compare_terrain_projection_training.py` compares 5,321-parameter
+state/memory/steering training with 15,561-parameter training that also learns
+lin2. Both reuse the same verified 50/50 old/own-journey dataset. CNN features
+are cached before lin2; shared initial predictions and gradients must match.
+Checkpoints at 25/100/300 updates drive all 30 native cases. Exports enforce
+scope and bounds; new selected records receive independent full repeats.
+`--check-only` verifies cache/matching/gradients; `--resume FOLDER` checks
+provenance and reuses finished work. See experiment 53 for the completed result.
+
+`predictive/expand_state_memory_training.py` tests further state/memory training
+against a matched 50/50 old/own-journey mixture. It uses the same hybrid labels
+as experiment 51. Both 5,321-parameter models get checkpoints at 25/100/300
+additional updates. Every checkpoint drives 30 native journeys; new selected
+records receive independent complete repeats. `--source VERIFIED.npy` requires
+adjacent provenance JSON. `--collect-only` verifies examples and terrain cache;
+`--resume FOLDER` checks provenance and reuses completed work. Experiment 52
+records the completed comparison and current decision.
+
+`predictive/compare_state_memory_steering.py` compares a fresh 1,681-parameter
+lin4/steering sequence control with a 5,321-parameter state/memory/steering fit.
+It verifies source inputs, caches fixed lin2 terrain outputs, requires a separate
+small-sequence gradient/learning gate, then trains both for 100 Adam updates at
+0.0001 with identical loss and 16-step gradient truncation. Each exported saved
+NN drives all 30 cases. `--check-only` prepares inputs and runs the small probe
+only; `--resume FOLDER` checks provenance and reuses completed cases.
+Experiment 51: control **3.607776 / 15**, broader **3.038392 / 20**. A separate
+public-fitness repeat confirms all 30 winning routes exactly. Protected winner:
+`baselines/best_state_memory_3_038392.npy`. Working reference and previous
+fitness/collection records remain preserved. This is known-scenario validation.
+
+`diagnostics/summarize_steering_mission.py RUN_FOLDER` checks every completed
+candidate's saved score and routes, verifies scope and winner confirmations, and
+writes comparison CSVs, a generation-progress table and plots. It runs no new
+simulations. Use the search folder containing summary.json, locally or from
+downloaded Kaggle results in the matching evaluation environment.
+
+`predictive/search_steering_mission_de.py` prepares and runs a direct-fitness
+DE search in eight coordinated steering-output directions. Basis construction
+uses observed features, without teacher targets. Every saved proposal drives all
+30 cases; fresh reference tests avoid assuming local scores transfer to Kaggle.
+Fixed budget: 32 objective calls, up to 34 distinct reference/search candidates,
+and at most two independent full winner confirmations. Original references are
+preserved. `--make-package NEW_ZIP` creates an immutable upload snapshot;
+`--bundle INPUT_FOLDER --check-only` validates exports without simulating;
+`--bundle INPUT_FOLDER --output NEW_FOLDER` runs the search. `--resume FOLDER`
+deterministically replays DE with candidate/case caching in the same environment.
+Kaggle cell/notebook: `docs/kaggle/kaggle_steering_mission_de*`. Experiment 50
+is complete: fitness choice 3.087070 / 17, collection choice 3.159890 / 21. No automatic extra sweep.
+
 `predictive/compare_sequence_steering.py` compares two 1,681-parameter lin4 and
 steering fits on the same working-rover observations and labels. One uses saved
 source memory; the other carries current-network memory through full recorded

@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "runs": [
+    "results/predictive/state_memory_expansion_20261116_154032_006236Z",
+    "results/predictive/state_memory_expansion_20261116_155200_550230Z",
+    "results/predictive/state_memory_expansion_20261116_160255_291520Z"
+  ],
+  "fitness_winner": {
+    "method": "own_journey_mix_300",
+    "fitness": 2.3308915297190347,
+    "collected": 25,
+    "candidate_fingerprint": "9dddc81ad5f073d7b89842e86770198b663eb7cfe77bbb12ccb01cff0a093e14",
+    "candidate": "own_journey_mix\\update_300\\candidate.npy"
+  },
+  "collection_winner": {
+    "method": "own_journey_mix_300",
+    "fitness": 2.33106183608373,
+    "collected": 27,
+    "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+    "candidate": "own_journey_mix\\update_300\\candidate.npy"
+  },
+  "protected_fitness_candidate": "baselines/best_state_memory_2_330892.npy",
+  "recommended_candidate": "baselines/best_state_memory_2_331062.npy",
+  "practical_wall_for_tested_recipe": true,
+  "final_round_fitness_improvement_percent": 0.007305956541302778,
+  "decision": "The final round lowers fitness by only 0.0073% and loses 2 collections. Preserve both records and prefer 2.331062 / 27 as the practical choice. Stop this continuation/mixture recipe here. This stopping decision follows the observed tradeoff; it does not establish a limit for other training methods.",
+  "trained_checkpoints": 18,
+  "new_candidate_evaluation_journeys": 540,
+  "independent_confirmation_journeys": 90,
+  "main_run_minutes": 30.91766997333616,
+  "known_scenarios_only": true
+}

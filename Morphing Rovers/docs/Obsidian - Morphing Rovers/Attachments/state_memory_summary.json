@@ -1,0 +1,225 @@
+{
+  "complete": true,
+  "source_identity": {
+    "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "dataset_sha256": "54c272f2d04a41a0b35b89de3c208c85caac9301936aeee05c87b011088adca8",
+  "methods": [
+    "lin4_control",
+    "state_memory"
+  ],
+  "updates": 100,
+  "learning_rate": 0.0001,
+  "gradient_clip": 1.0,
+  "truncation": 16,
+  "loss": "raw steering MSE; equal total weight per case; same hybrid labels as experiment 49",
+  "parameter_counts": {
+    "lin4_control": 1681,
+    "state_memory": 5321
+  },
+  "broader_scope": [
+    "inp",
+    "lin3",
+    "lin4",
+    "recurr",
+    "steering output row"
+  ],
+  "terrain_scope_fixed": [
+    "conv",
+    "conv2",
+    "lin2"
+  ],
+  "runner_sha256": "611626c0d3ccbccd27ce72a24d2674783f61e37251932d1aa420bc9b38888610",
+  "fits": {
+    "lin4_control": {
+      "update": 100,
+      "raw_mse": 0.44219669699668884,
+      "command_mse": 0.44122114777565,
+      "turn_mae_degrees": 25.402450561523438,
+      "changed_recorded_morph_request_signs": 0,
+      "initial": {
+        "update": 0,
+        "raw_mse": 0.49062108993530273,
+        "command_mse": 0.4899933338165283,
+        "turn_mae_degrees": 26.853225231170654,
+        "changed_recorded_morph_request_signs": 0
+      },
+      "trainable_parameters": 1681,
+      "first_backward_gradient_norms": {
+        "steering_weight": 0.5310290455818176,
+        "steering_bias": 0.12432317435741425,
+        "lin4.weight": 1.647330403327942,
+        "lin4.bias": 0.38897067308425903
+      },
+      "changed_parameters": {
+        "lin4.weight": 1596,
+        "lin4.bias": 40,
+        "output.weight": 40,
+        "output.bias": 1
+      },
+      "exported_recorded_stream_predictions_match_exactly": true,
+      "candidate_fingerprint": "d9d8baea99d06a1fa6653f50fdb5abcd547f7802a1f3c2e1f1664e79a9af7098",
+      "training_seconds": 17.043069000006653
+    },
+    "state_memory": {
+      "update": 100,
+      "raw_mse": 0.38209012150764465,
+      "command_mse": 0.38103586435317993,
+      "turn_mae_degrees": 23.143405616283417,
+      "changed_recorded_morph_request_signs": 0,
+      "initial": {
+        "update": 0,
+        "raw_mse": 0.49062108993530273,
+        "command_mse": 0.4899933338165283,
+        "turn_mae_degrees": 26.853225231170654,
+        "changed_recorded_morph_request_signs": 0
+      },
+      "trainable_parameters": 5321,
+      "first_backward_gradient_norms": {
+        "steering_weight": 0.5310290455818176,
+        "steering_bias": 0.12432317435741425,
+        "inp.weight": 0.19635435938835144,
+        "inp.bias": 0.06949204951524734,
+        "lin3.weight": 0.21190042793750763,
+        "lin3.bias": 0.023835835978388786,
+        "lin4.weight": 1.647330403327942,
+        "lin4.bias": 0.38897067308425903,
+        "recurr.weight": 1.6842267513275146
+      },
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1597,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      },
+      "exported_recorded_stream_predictions_match_exactly": true,
+      "candidate_fingerprint": "e94793feab11f17ebdf3f6314f895ee206f8a5d2a2906ecfdf66a134b7704f41",
+      "training_seconds": 24.107574500027113
+    }
+  },
+  "results": [
+    {
+      "method": "working_0.95",
+      "fitness": 3.099548919995626,
+      "collected": 20,
+      "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+      "scores_reused": true,
+      "map6_scenario3_collected": false
+    },
+    {
+      "method": "existing_fitness_winner",
+      "fitness": 3.0870697697003684,
+      "collected": 17,
+      "candidate_fingerprint": "556a1a6f8d8834a89f0fa3bc0dbcacd9ff09a311090e87de950de3ab90177567",
+      "scores_reused": true,
+      "map6_scenario3_collected": false
+    },
+    {
+      "method": "existing_collection_winner",
+      "fitness": 3.159890345732371,
+      "collected": 21,
+      "candidate_fingerprint": "b5394b020dad69340212ae4326f5edc0ec28bf65b28de8ff767f5828c5715e86",
+      "scores_reused": true,
+      "map6_scenario3_collected": false
+    },
+    {
+      "method": "lin4_control",
+      "fitness": 3.607776399453481,
+      "collected": 15,
+      "candidate_fingerprint": "d9d8baea99d06a1fa6653f50fdb5abcd547f7802a1f3c2e1f1664e79a9af7098",
+      "scores_reused": false,
+      "map6_scenario3_collected": false
+    },
+    {
+      "method": "state_memory",
+      "fitness": 3.038391621907552,
+      "collected": 20,
+      "candidate_fingerprint": "e94793feab11f17ebdf3f6314f895ee206f8a5d2a2906ecfdf66a134b7704f41",
+      "scores_reused": false,
+      "map6_scenario3_collected": false
+    }
+  ],
+  "fitness_winner": "state_memory",
+  "collection_winner": "existing_collection_winner",
+  "verification": {
+    "maximum_initial_recorded_feature_error": 1.0728836059570312e-06,
+    "small_sequence_gate": {
+      "passed": true,
+      "examples": 32,
+      "updates": 40,
+      "learning_rate": 0.001,
+      "initial": {
+        "raw_mse": 0.524937629699707,
+        "command_mse": 0.524937629699707,
+        "turn_mae_degrees": 27.49469965696335,
+        "changed_recorded_morph_request_signs": 0
+      },
+      "final": {
+        "raw_mse": 0.13013815879821777,
+        "command_mse": 0.1291111707687378,
+        "turn_mae_degrees": 11.33572742342949,
+        "changed_recorded_morph_request_signs": 0
+      },
+      "first_backward_gradient_norms": {
+        "steering_weight": 3.4111313819885254,
+        "steering_bias": 0.8233328461647034,
+        "inp.weight": 0.7320088744163513,
+        "inp.bias": 0.5396125912666321,
+        "lin3.weight": 0.9019246101379395,
+        "lin3.bias": 0.24377946555614471,
+        "lin4.weight": 10.341721534729004,
+        "lin4.bias": 2.6830804347991943,
+        "recurr.weight": 11.026652336120605
+      },
+      "changed_parameter_counts": {
+        "steering_weight": 40,
+        "steering_bias": 1,
+        "inp.weight": 320,
+        "inp.bias": 40,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1595,
+        "lin4.bias": 40,
+        "recurr.weight": 1600
+      },
+      "independent_model_discarded_after_probe": true,
+      "gate": "All intended gradient tensors finite/nonzero, every trainable tensor changed, and small-sequence raw MSE reduced by at least 50 percent"
+    },
+    "morph_command_global_lower_bound_for_tanh_features": 5.78344202041626,
+    "routes": {
+      "working_0.95": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.412846872943078e-07,
+        "collection_flags_match": true
+      },
+      "lin4_control": {
+        "cases": 30,
+        "maximum_route_fitness_error": 1.034004560196422e-06,
+        "collection_flags_match": true
+      },
+      "state_memory": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.7349452508550485e-07,
+        "collection_flags_match": true
+      }
+    }
+  },
+  "examples": 11192,
+  "new_evaluation_journeys": 60,
+  "minutes_this_invocation": 2.2781830266680725,
+  "note": "Matched sequence training; only trainable scope differs. Terrain observations and rover state inputs follow recorded source routes during fitting; memory is generated by each current model. Gradients are truncated every 16 steps, not passed through simulator physics. Exported NNs drive their own full journeys. Known-scenario evaluation; no unseen-map claim."
+}

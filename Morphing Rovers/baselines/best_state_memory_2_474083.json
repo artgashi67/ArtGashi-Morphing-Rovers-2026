@@ -1,0 +1,26 @@
+{
+  "role": "Verified native-NN collection record after state/memory expansion",
+  "date": "2026-11-16",
+  "source": "results/predictive/state_memory_expansion_20261116_154032_006236Z/old_only/update_300/candidate.npy",
+  "scores": "results/predictive/state_memory_expansion_20261116_154032_006236Z/old_only/update_300/network.csv",
+  "routes": "results/predictive/state_memory_expansion_20261116_154032_006236Z/old_only/update_300/network_routes.json",
+  "confirmation": "results/predictive/state_memory_expansion_20261116_154032_006236Z/confirmations/old_only_300/network_routes.json",
+  "candidate_fingerprint": "e71843866136315995ac7c06c5a07cd2aa87f1bc3deb28ff4141ec3d670a6151",
+  "file_sha256": "d56e8ff48a925cf74691c856de67e70641607b7d5659d9934c73075adb2e8b46",
+  "mean_scenario_fitness": 2.4740833679835004,
+  "collected": 24,
+  "source_identity": {
+    "candidate_fingerprint": "e94793feab11f17ebdf3f6314f895ee206f8a5d2a2906ecfdf66a134b7704f41",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "confirmation_passed": true,
+  "known_scenarios_only": true
+}

@@ -1,0 +1,200 @@
+{
+  "passed": true,
+  "candidate_fingerprint": "e94793feab11f17ebdf3f6314f895ee206f8a5d2a2906ecfdf66a134b7704f41",
+  "candidate_file_sha256": "2265e109e566f4cc071e1922bb0c15299219b92f367cac8498e3fc1d8bb5a429",
+  "official_fitness": 3.038391351699829,
+  "scenario_mean_fitness": 3.038391621907552,
+  "collected": 20,
+  "independent_new_journeys": 30,
+  "all_routes_and_per_case_scores_match_exactly": true,
+  "scope_and_bounds_already_verified": true,
+  "working_baseline_hash_unchanged": true,
+  "route_reconstruction": {
+    "cases": 30,
+    "maximum_route_fitness_error": 3.7349452508550485e-07,
+    "collection_flags_match": true
+  },
+  "cases": [
+    {
+      "map": 1,
+      "scenario": 1,
+      "fitness": 2.42647123336792,
+      "collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 2,
+      "fitness": 2.7271387577056885,
+      "collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 3,
+      "fitness": 2.8582582473754883,
+      "collected": false
+    },
+    {
+      "map": 1,
+      "scenario": 4,
+      "fitness": 2.2186527252197266,
+      "collected": false
+    },
+    {
+      "map": 1,
+      "scenario": 5,
+      "fitness": 1.5843335390090942,
+      "collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 1,
+      "fitness": 2.3423755168914795,
+      "collected": false
+    },
+    {
+      "map": 2,
+      "scenario": 2,
+      "fitness": 2.54343843460083,
+      "collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 3,
+      "fitness": 2.2163097858428955,
+      "collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 4,
+      "fitness": 2.881503105163574,
+      "collected": false
+    },
+    {
+      "map": 2,
+      "scenario": 5,
+      "fitness": 2.667332172393799,
+      "collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 1,
+      "fitness": 3.0903851985931396,
+      "collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 2,
+      "fitness": 4.026362895965576,
+      "collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 3,
+      "fitness": 2.2320549488067627,
+      "collected": false
+    },
+    {
+      "map": 3,
+      "scenario": 4,
+      "fitness": 1.90200936794281,
+      "collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 5,
+      "fitness": 4.591842174530029,
+      "collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 1,
+      "fitness": 4.101818084716797,
+      "collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 2,
+      "fitness": 7.76950216293335,
+      "collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 3,
+      "fitness": 2.5887691974639893,
+      "collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 4,
+      "fitness": 2.2736222743988037,
+      "collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 5,
+      "fitness": 1.2860362529754639,
+      "collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 1,
+      "fitness": 5.440189361572266,
+      "collected": false
+    },
+    {
+      "map": 5,
+      "scenario": 2,
+      "fitness": 3.3338310718536377,
+      "collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 3,
+      "fitness": 2.645742654800415,
+      "collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 4,
+      "fitness": 3.2270898818969727,
+      "collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 5,
+      "fitness": 2.757338523864746,
+      "collected": false
+    },
+    {
+      "map": 6,
+      "scenario": 1,
+      "fitness": 2.479868173599243,
+      "collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 2,
+      "fitness": 6.478601455688477,
+      "collected": false
+    },
+    {
+      "map": 6,
+      "scenario": 3,
+      "fitness": 2.863410234451294,
+      "collected": false
+    },
+    {
+      "map": 6,
+      "scenario": 4,
+      "fitness": 1.2340948581695557,
+      "collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 5,
+      "fitness": 2.3633663654327393,
+      "collected": false
+    }
+  ],
+  "seconds": 23.80037369998172
+}

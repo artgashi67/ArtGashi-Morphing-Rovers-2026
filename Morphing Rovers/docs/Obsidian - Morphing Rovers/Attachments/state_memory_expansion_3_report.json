@@ -1,0 +1,239 @@
+{
+  "fitness_winner": {
+    "method": "own_journey_mix_300",
+    "fitness": 2.3308915297190347,
+    "collected": 25,
+    "candidate_fingerprint": "9dddc81ad5f073d7b89842e86770198b663eb7cfe77bbb12ccb01cff0a093e14",
+    "candidate": "own_journey_mix\\update_300\\candidate.npy"
+  },
+  "collection_winner": {
+    "method": "starting_winner",
+    "fitness": 2.33106183608373,
+    "collected": 27,
+    "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+    "candidate": null
+  },
+  "improvement_percent": 0.007305956541302778,
+  "scenario_comparison": [
+    {
+      "map": 1,
+      "scenario": 1,
+      "fitness_difference": -0.13680410385131836,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 2,
+      "fitness_difference": 0.053473472595214844,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 3,
+      "fitness_difference": -0.08726251125335693,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 4,
+      "fitness_difference": -0.03050220012664795,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 1,
+      "scenario": 5,
+      "fitness_difference": 0.010123610496520996,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 1,
+      "fitness_difference": -0.031911373138427734,
+      "baseline_collected": false,
+      "winner_collected": false
+    },
+    {
+      "map": 2,
+      "scenario": 2,
+      "fitness_difference": 0.03937196731567383,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 3,
+      "fitness_difference": 0.08887457847595215,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 4,
+      "fitness_difference": -0.02127981185913086,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 2,
+      "scenario": 5,
+      "fitness_difference": -0.1076500415802002,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 1,
+      "fitness_difference": 0.46357178688049316,
+      "baseline_collected": true,
+      "winner_collected": false
+    },
+    {
+      "map": 3,
+      "scenario": 2,
+      "fitness_difference": 0.10030078887939453,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 3,
+      "fitness_difference": -0.019089698791503906,
+      "baseline_collected": false,
+      "winner_collected": false
+    },
+    {
+      "map": 3,
+      "scenario": 4,
+      "fitness_difference": -0.04912924766540527,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 3,
+      "scenario": 5,
+      "fitness_difference": 0.25294065475463867,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 1,
+      "fitness_difference": -0.24375557899475098,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 2,
+      "fitness_difference": -0.08982086181640625,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 3,
+      "fitness_difference": -0.28439998626708984,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 4,
+      "fitness_difference": 0.09280085563659668,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 4,
+      "scenario": 5,
+      "fitness_difference": -0.04434609413146973,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 1,
+      "fitness_difference": 0.07384061813354492,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 2,
+      "fitness_difference": -0.10629606246948242,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 3,
+      "fitness_difference": 0.024347424507141113,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 4,
+      "fitness_difference": -0.11499643325805664,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 5,
+      "scenario": 5,
+      "fitness_difference": 0.23692798614501953,
+      "baseline_collected": true,
+      "winner_collected": false
+    },
+    {
+      "map": 6,
+      "scenario": 1,
+      "fitness_difference": 0.03765511512756348,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 2,
+      "fitness_difference": -0.09213781356811523,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 3,
+      "fitness_difference": 0.0943906307220459,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 4,
+      "fitness_difference": -0.05876648426055908,
+      "baseline_collected": true,
+      "winner_collected": true
+    },
+    {
+      "map": 6,
+      "scenario": 5,
+      "fitness_difference": -0.05558037757873535,
+      "baseline_collected": false,
+      "winner_collected": false
+    }
+  ],
+  "collections_gained": [],
+  "collections_lost": [
+    "M3S1",
+    "M5S5"
+  ],
+  "minutes": 10.204188533334916,
+  "confirmed_new_records": [
+    "own_journey_mix_300"
+  ],
+  "protected_fitness_candidate": "baselines/best_state_memory_2_330892.npy"
+}

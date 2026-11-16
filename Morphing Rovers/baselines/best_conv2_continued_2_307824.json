@@ -1,0 +1,14 @@
+{
+  "role": "Verified collection record after CNN Adam continuation",
+  "source": "results/predictive/conv2_continuation_20261116_180713_830703Z/cnn/learn_conv2/update_300/candidate.npy",
+  "scores": "results/predictive/conv2_continuation_20261116_180713_830703Z/cnn/learn_conv2/update_300/network.csv",
+  "routes": "results/predictive/conv2_continuation_20261116_180713_830703Z/cnn/learn_conv2/update_300/network_routes.json",
+  "file_sha256": "c1e0d5fabf2350a5fd4df3ec2ea53bd3d042aed4fb571c17f9c054e028f965cd",
+  "candidate_fingerprint": "ebf6460b1c552ee31b1882b4a0b8d8227a2e495b603983bff3484fd6af804cb0",
+  "mean_scenario_fitness": 2.307823661963145,
+  "collected": 27,
+  "confirmation": "results/predictive/conv2_continuation_20261116_180713_830703Z/confirmations/learn_conv2_300/network_routes.json",
+  "confirmation_passed": true,
+  "method": "learn_conv2_300",
+  "known_scenarios_only": true
+}

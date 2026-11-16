@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "teacher": "Exact current hybrid rule: direct predictive aim <=44 units, four-step farther away",
+  "diagnostic_only": true,
+  "exported_challenge_candidate": false,
+  "source_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+  "source_identity": {
+    "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "script_sha256": "76ea4a9cdab122f651fd4e51b579538a807837937c9e4603904c5fa9b6ae0764",
+  "fitness": 1.7842445929845174,
+  "collected": 28,
+  "failed_cases": [
+    {
+      "map": 2,
+      "scenario": 1
+    },
+    {
+      "map": 3,
+      "scenario": 3
+    }
+  ],
+  "morph_request_global_positive_lower_bound": 5.78344202041626,
+  "route_checks": {
+    "cases": 30,
+    "maximum_route_fitness_error": 1.5348385495883576e-07,
+    "collection_flags_match": true
+  },
+  "minutes": 2.820257321665607,
+  "note": "Observed teacher behaviour is not a mathematical upper bound on learned-policy performance."
+}

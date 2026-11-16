@@ -9,6 +9,13 @@ training live together in **`searches/predictive/`**.
 
 | Task | Open this file |
 |---|---|
+| Continue saved conv2 and control models with Adam state | `searches/predictive/continue_conv2_training.py` |
+| Compare learned convolutions and morph-request gates | `searches/predictive/compare_convolutions_and_morph_requests.py` |
+| Compare frozen and learned lin2 terrain projection | `searches/predictive/compare_terrain_projection_training.py` |
+| Expand state/memory training and test own-journey labels | `searches/predictive/expand_state_memory_training.py` |
+| Compare broader state/memory training with a matched lin4 control | `searches/predictive/compare_state_memory_steering.py` |
+| Verify and plot a completed mission-fitness search | `searches/diagnostics/summarize_steering_mission.py RUN_FOLDER` |
+| Search steering directions using actual mission fitness | `searches/predictive/search_steering_mission_de.py` (completed pilot; Kaggle package also available) |
 | Compare recorded-memory and sequence training | `searches/predictive/compare_sequence_steering.py` |
 | Evaluate the four exact steering fits on actual journeys | `searches/predictive/test_approach_fit_journeys.py` |
 | Diagnose the best fixed-feature fit and cost of forcing the approach turn | `searches/diagnostics/diagnose_approach_fit.py` |
@@ -89,15 +96,22 @@ contains the external repository we examined.
 
 ## Current saved network
 
-The best tested saved candidate by challenge fitness is:
+Best verified saved NN fitness: **2.307824 / 27 samples**.
+Candidate: `baselines/best_conv2_continued_2_307824.npy`.
 
-```text
-results/masks/mask_coverage_20261106_133215_245804Z/best_network_candidate.npy
-```
+Best retained collection choice: **2.307824 / 27 samples**.
+Candidate: `baselines/best_conv2_continued_2_307824.npy`.
 
-Local fitness is **3.087070**, with **17/30 collections**. That file remains
-the lowest-fitness saved NN. Only mask-2 cell values differ from its source;
-it was freshly reevaluated after saving.
+The matched lin2 test compares 5,321 with 15,561 trainable values on the same
+old/own-journey examples and 25/100/300-update budget. CNN, masks, morph-output
+row and configuration stay fixed. Learning lin2 does not beat the best matched control in this budget. Keep the separately selected fitness and collection choices.
+See Obsidian experiment 53 for all six actual journey results and checks.
+
+New selected records are independently repeated after saving and loading.
+The immutable `WORKING_BASELINE` remains at **3.099549 / 20**. All previous
+records are preserved. These results concern the 30 known scenarios.
+
+### Earlier saved checkpoints
 
 The earlier **19/30-collection alternative** has fitness **3.139301**:
 
@@ -158,6 +172,16 @@ rejected: fitness **2.111872 vs 1.738586** for four-step lookahead, both with
 28 collections. It improved one scenario and worsened 29. Evidence and plots
 are in `results/kaggle/waypoint_comparison_20261105_174918_833383Z/`; see
 `docs/guides/waypoint_teacher.md`. No network was trained in that comparison.
+
+Latest completed search: the bounded direct-fitness DE pilot selected **3.087070 / 17**
+for fitness and **3.159890 / 21** for collections.
+32 objective calls; 1020 scenario journeys including fresh references
+and new-winner confirmations; 19.39 minutes locally.
+This budget finds no better fitness or collection record. Do not extend this particular eight-direction search automatically. This is evidence against spending more on the same pilot setup, not proof that all direct optimization is ineffective.
+Run: `results/predictive/steering_mission_de_20261116_140632_523635Z/search/`.
+Use `searches/diagnostics/summarize_steering_mission.py RUN_FOLDER` to verify and
+plot saved results without new journeys. The Kaggle package remains available
+for reproduction; another run is not required to obtain this result.
 
 Latest training comparison: matched lin4-plus-steering fits use recorded memories
 or current-network memories with gradients through 16 steps. Both use the same
@@ -303,3 +327,15 @@ See Obsidian experiment 27 for the local progress and continuation rules.
 - `docs/guides/file_moves.tsv` records every relocated file/folder.
 
 Original challenge source: https://github.com/esa/SpOC2/tree/main/Morphing%20Rovers
+
+## Convolution and morph-request pilot, 16 November 2026
+
+learn_conv2_100 establishes a verified fitness record of 2.314890 / 26. Keep 2.331062 / 27 as the collection choice; the three tested morph gates worsen missions.
+See Obsidian experiment 54. All nine new candidates drive all 30 native scenarios.
+Fitness choice: **2.314890 / 26**; collection choice: **2.331062 / 27**.
+
+## Conv2 Adam continuation, 16 November 2026
+
+learn_conv2_300 improves the verified fitness record to 2.307824 / 27. Collection choice: 2.307824 / 27.
+Same model/optimizer trajectories, batches 101–300, checkpoints 200/300.
+See Obsidian experiment 55 for verified full-journey results.

@@ -1,0 +1,35 @@
+{
+  "role": "Verified best tested native-NN challenge fitness; working reference unchanged",
+  "date": "2026-11-16",
+  "source": "results/predictive/state_memory_steering_20261116_152242_505226Z/state_memory/candidate.npy",
+  "scores": "results/predictive/state_memory_steering_20261116_152242_505226Z/state_memory/network.csv",
+  "routes": "results/predictive/state_memory_steering_20261116_152242_505226Z/state_memory/network_routes.json",
+  "confirmation": "results/predictive/state_memory_steering_20261116_152242_505226Z/winner_confirmation.json",
+  "candidate_fingerprint": "e94793feab11f17ebdf3f6314f895ee206f8a5d2a2906ecfdf66a134b7704f41",
+  "file_sha256": "2265e109e566f4cc071e1922bb0c15299219b92f367cac8498e3fc1d8bb5a429",
+  "official_fitness": 3.038391351699829,
+  "mean_scenario_fitness": 3.038391621907552,
+  "collected": 20,
+  "trainable_scope": [
+    "inp",
+    "lin3",
+    "lin4",
+    "recurr",
+    "steering output row"
+  ],
+  "trainable_parameters": 5321,
+  "source_identity": {
+    "candidate_fingerprint": "127ddc7ac20f033c0000b21f3598657066e5166041e9fe283bea8856c50aa935",
+    "teacher": "four-step",
+    "horizon": 4,
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "source_hashes": {
+      "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+      "searches/predictive/terrain_lookahead_teacher.py": "82d883a07452ff77d91676014d0594d3ca048bf3a88dd79a4e2c9c0439fb62b5",
+      "searches/predictive/train_predictive_all_scenarios.py": "51117f89920cf5942d2d1db971cdefc64266dcae77431625ac989e7fe298aec8"
+    }
+  },
+  "confirmation_passed": true,
+  "known_scenarios_only": true
+}

@@ -14,26 +14,19 @@ evidence behind each decision.
 [[01 - How to use these notes|How this works]] · [[Project map.canvas|Visual map]] · [[02 - Learning questions|My questions]]
 
 > [!success] Current milestone
-> Individual mask-2 cell changes improve saved-controller fitness from
-> **3.350656 to 3.087070 locally** (7.87% lower). Collections change
-> **19/30 → 17/30**, so both checkpoints are preserved.
-> [[29 - Protect coverage while changing individual mask cells|Results, method, and tradeoff]].
+> Conv2 continuation complete.
+> [[55 - Continue conv2 training with saved Adam state|True continuation, actual journeys and decision]].
 
 > [!important] Saved network and teacher are separate
-> Best saved candidate by fitness: **3.087070 / 17 samples**.
-> New higher-collection checkpoint: **3.159890 / 21 samples** (scale 0.9).
-> Working reference: **3.099549 / 20 samples** (scale 0.95).
-> Previous **3.139301 / 19** is also preserved.
-> Earlier **3.350656 / 19** is preserved in the history.
-> Four-step teacher: **1.738586 / 28 samples**, with its original masks.
-> The teacher's steering override is not an exported neural-network result.
+> Best saved NN fitness: **2.307824 / 27 samples**.
+> Best collection choice: **2.307824 / 27 samples**.
+> Working reference: **3.099549 / 20**. Earlier checkpoints are preserved.
+> Four-step teacher: **1.738586 / 28**, requiring an external steering override.
 
 ## Right now
-[[49 - Compare recorded memories and sequence training|The matched memory-training comparison is complete]].
-Recorded-memory control: **3.266739 / 17**.
-Sequence memory: **3.629061 / 15**.
-Sequence training does not beat the matched recorded-memory control on mission fitness. Neither saved champion is replaced.
-Working reference stays 3.099549 / 20.
+
+[[55 - Continue conv2 training with saved Adam state|The matched continuation to 200 and 300 updates is complete]].
+learn_conv2_300 improves the verified fitness record to 2.307824 / 27. Collection choice: 2.307824 / 27.
 
 ## Experiment register
 This table reads the properties at the top of the experiment notes.
@@ -129,6 +122,18 @@ This table reads the properties at the top of the experiment notes.
 | Exact-fit actual journeys | Four exported steering fits tested on 120 full routes; separate winners retained | [[48 - Evaluate the four exact steering fits on actual journeys]] |
 
 | Sequence learning | Sequence training does not beat the matched recorded-memory control on mission fitness. Neither saved champion is replaced. | [[49 - Compare recorded memories and sequence training]] |
+
+| Direct mission-score search | Complete: selected 3.087070 / 17; no_improvement_within_budget | [[50 - Optimize steering by actual mission fitness]] |
+
+| State and memory training | New fitness record 3.038392 / 20; saved winner independently repeated | [[51 - Learn the state representation and recurrent weights]] |
+
+| State/memory expansion | Best retained 2.330892 / 25; checkpoint and own-journey comparison complete | [[52 - Expand state and memory training on own journeys]] |
+
+| Terrain projection training | Learning lin2 does not beat the best matched control in this budget. Keep the separately selected fitness and collection choices. | [[53 - Learn the terrain projection lin2]] |
+
+| CNN and morph requests | learn_conv2_100 establishes a verified fitness record of 2.314890 / 26. Keep 2.331062 / 27 as the collection choice; the three tested morph gates worsen missions. | [[54 - Learn convolution filters and test morph requests]] |
+
+| Conv2 continuation | learn_conv2_300 improves the verified fitness record to 2.307824 / 27. Collection choice: 2.307824 / 27. | [[55 - Continue conv2 training with saved Adam state]] |
 
 ## Understand the pieces
 - [[Algorithms in this project]] — where control, planning and optimization fit.
