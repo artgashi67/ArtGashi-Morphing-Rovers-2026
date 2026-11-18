@@ -1,0 +1,372 @@
+{
+  "complete": true,
+  "kaggle_torch_version": "2.11.0+cpu",
+  "kaggle_numpy_version": "2.1.3",
+  "results": [
+    {
+      "method": "fixed_cnn_300",
+      "fitness": 2.381049605210622,
+      "collected": 26,
+      "candidate_fingerprint": "7ac58465f179adbbe9c7849a97162acdc6f13c95a257f4b2ca8846c053d321c8",
+      "candidate": "references/fixed_cnn_300/candidate.npy",
+      "scores": "references/fixed_cnn_300/network.csv",
+      "routes": "references/fixed_cnn_300/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.323286388301483e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "learn_conv2_300",
+      "fitness": 2.307541565100352,
+      "collected": 27,
+      "candidate_fingerprint": "ebf6460b1c552ee31b1882b4a0b8d8227a2e495b603983bff3484fd6af804cb0",
+      "candidate": "references/learn_conv2_300/candidate.npy",
+      "scores": "references/learn_conv2_300/network.csv",
+      "routes": "references/learn_conv2_300/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.057836202025044e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "original_27_reference",
+      "fitness": 2.330289661884308,
+      "collected": 27,
+      "candidate_fingerprint": "ab732d3dc62a6c8db2d45c75600e608dae6d10461129cc2ba488e59aea27f97e",
+      "candidate": "references/original_27_reference/candidate.npy",
+      "scores": "references/original_27_reference/network.csv",
+      "routes": "references/original_27_reference/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.860371600161727e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "fixed_cnn_1000",
+      "fitness": 2.354393657048543,
+      "collected": 24,
+      "candidate_fingerprint": "be44573053e9f02f1ad0fb75646c1d84a3da0de3c1008c6096b91db6322d6d95",
+      "candidate": "cnn/fixed_cnn/update_1000/candidate.npy",
+      "scores": "cnn/fixed_cnn/update_1000/network.csv",
+      "routes": "cnn/fixed_cnn/update_1000/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.40515429794641e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "fixed_cnn_500",
+      "fitness": 2.3258917768796286,
+      "collected": 24,
+      "candidate_fingerprint": "4a61103d7a7e67c55661067f7f1e14634043426b40027805cc61355111d78fb3",
+      "candidate": "cnn/fixed_cnn/update_500/candidate.npy",
+      "scores": "cnn/fixed_cnn/update_500/network.csv",
+      "routes": "cnn/fixed_cnn/update_500/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.630966705081562e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "fixed_cnn_750",
+      "fitness": 2.3688695669174193,
+      "collected": 24,
+      "candidate_fingerprint": "263228a364a1f8de2319d1c9c387952f0b4e2821d0804b50b1c3c24dcc7ccc58",
+      "candidate": "cnn/fixed_cnn/update_750/candidate.npy",
+      "scores": "cnn/fixed_cnn/update_750/network.csv",
+      "routes": "cnn/fixed_cnn/update_750/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.0355060226815453e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "learn_conv2_1000",
+      "fitness": 2.3407684683799745,
+      "collected": 25,
+      "candidate_fingerprint": "fc6bc6e784970d76592ad73b989d60a011458db8a799df60babce1b60ffa111f",
+      "candidate": "cnn/learn_conv2/update_1000/candidate.npy",
+      "scores": "cnn/learn_conv2/update_1000/network.csv",
+      "routes": "cnn/learn_conv2/update_1000/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.5532740572108423e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "learn_conv2_500",
+      "fitness": 2.301502251625061,
+      "collected": 28,
+      "candidate_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+      "candidate": "cnn/learn_conv2/update_500/candidate.npy",
+      "scores": "cnn/learn_conv2/update_500/network.csv",
+      "routes": "cnn/learn_conv2/update_500/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.8525371265075705e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "learn_conv2_750",
+      "fitness": 2.3101469119389852,
+      "collected": 27,
+      "candidate_fingerprint": "a9949107eaed997b2db1c9c619d17b3e3a54febc833055010f814d618afe0ee5",
+      "candidate": "cnn/learn_conv2/update_750/candidate.npy",
+      "scores": "cnn/learn_conv2/update_750/network.csv",
+      "routes": "cnn/learn_conv2/update_750/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.459599590665107e-07,
+        "collection_flags_match": true
+      }
+    }
+  ],
+  "kaggle_fitness_winner": {
+    "method": "learn_conv2_500",
+    "fitness": 2.301502251625061,
+    "collected": 28,
+    "candidate_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+    "candidate": "cnn/learn_conv2/update_500/candidate.npy",
+    "scores": "cnn/learn_conv2/update_500/network.csv",
+    "routes": "cnn/learn_conv2/update_500/network_routes.json",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.8525371265075705e-07,
+      "collection_flags_match": true
+    }
+  },
+  "kaggle_collection_winner": {
+    "method": "learn_conv2_500",
+    "fitness": 2.301502251625061,
+    "collected": 28,
+    "candidate_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+    "candidate": "cnn/learn_conv2/update_500/candidate.npy",
+    "scores": "cnn/learn_conv2/update_500/network.csv",
+    "routes": "cnn/learn_conv2/update_500/network_routes.json",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.8525371265075705e-07,
+      "collection_flags_match": true
+    }
+  },
+  "fitness_difference_from_same_runtime_300": -0.006039313475290964,
+  "fitness_improvement_percent": 0.26172067999253235,
+  "gained_collections": [
+    {
+      "map": 6,
+      "scenario": 5
+    }
+  ],
+  "lost_collections": [],
+  "checks": {
+    "fixed_cnn_300": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.323286388301483e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1597,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      }
+    },
+    "learn_conv2_300": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.057836202025044e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "conv2.weight": 1272,
+        "conv2.bias": 10,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1594,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      }
+    },
+    "original_27_reference": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.860371600161727e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {}
+    },
+    "fixed_cnn_1000": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.40515429794641e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1598,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      }
+    },
+    "fixed_cnn_500": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.630966705081562e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1598,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      }
+    },
+    "fixed_cnn_750": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 4.0355060226815453e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1598,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      }
+    },
+    "learn_conv2_1000": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.5532740572108423e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "conv2.weight": 1276,
+        "conv2.bias": 10,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1594,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      }
+    },
+    "learn_conv2_500": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.8525371265075705e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "conv2.weight": 1272,
+        "conv2.bias": 10,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1595,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      }
+    },
+    "learn_conv2_750": {
+      "routes": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.459599590665107e-07,
+        "collection_flags_match": true
+      },
+      "scope_and_roundtrip_passed": true,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "conv2.weight": 1274,
+        "conv2.bias": 10,
+        "lin3.weight": 1600,
+        "lin3.bias": 40,
+        "lin4.weight": 1595,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      }
+    }
+  },
+  "kaggle_evaluation_journeys": 270,
+  "kaggle_confirmation_journeys": 30,
+  "kaggle_minutes": 5.383989853933333,
+  "local_verification": {
+    "method": "kaggle_conv2_500_locally",
+    "fitness": 2.3009270747502644,
+    "collected": 28,
+    "candidate_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+    "candidate": "results/kaggle/conv2_300_to_1000_20261117_151220_861789Z/local_verification/first/candidate.npy",
+    "scores": "results/kaggle/conv2_300_to_1000_20261117_151220_861789Z/local_verification/first/network.csv",
+    "routes": "results/kaggle/conv2_300_to_1000_20261117_151220_861789Z/local_verification/first/network_routes.json",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.8525371265075705e-07,
+      "collection_flags_match": true
+    },
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.5.4",
+    "independent_repeat_exact": true,
+    "local_reference_fitness": 2.307823661963145,
+    "local_reference_collected": 27,
+    "protected_candidate": "baselines/best_conv2_kaggle_2_300927.npy"
+  },
+  "local_gained_collections": [
+    {
+      "map": 6,
+      "scenario": 5
+    }
+  ],
+  "local_lost_collections": [],
+  "new_local_evaluation_journeys": 60
+}

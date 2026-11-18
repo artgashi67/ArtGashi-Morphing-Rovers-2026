@@ -25,8 +25,8 @@ additional updates. Learning rate remains **0.0001**. The original seeded batch
 schedule continues at batch 301. The same saved old/own-journey examples and
 teacher labels are used; there is no new teacher collection.
 
-The small upload contains maps, recorded positions and an exact float32 lookup
-table instead of hundreds of megabytes of repeated terrain views. The runner
+The small upload contains preprocessed maps and recorded positions
+instead of hundreds of megabytes of repeated terrain views. The runner
 reconstructs the images and checks their complete hashes against the original
 training arrays. This preserves every training pixel exactly.
 

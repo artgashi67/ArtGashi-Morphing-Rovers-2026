@@ -9,6 +9,8 @@ training live together in **`searches/predictive/`**.
 
 | Task | Open this file |
 |---|---|
+| Refine masks using the current 28-sample NN routes | `searches/masks/refine_native_journey_masks.py` |
+| Continue conv2 on Kaggle from update 300 | `docs/guides/conv2_kaggle_continuation.md` |
 | Continue saved conv2 and control models with Adam state | `searches/predictive/continue_conv2_training.py` |
 | Compare learned convolutions and morph-request gates | `searches/predictive/compare_convolutions_and_morph_requests.py` |
 | Compare frozen and learned lin2 terrain projection | `searches/predictive/compare_terrain_projection_training.py` |
@@ -96,11 +98,11 @@ contains the external repository we examined.
 
 ## Current saved network
 
-Best verified saved NN fitness: **2.307824 / 27 samples**.
-Candidate: `baselines/best_conv2_continued_2_307824.npy`.
+Best verified saved NN fitness: **2.300927 / 28 samples**.
+Candidate: `baselines/best_conv2_kaggle_2_300927.npy`.
 
-Best retained collection choice: **2.307824 / 27 samples**.
-Candidate: `baselines/best_conv2_continued_2_307824.npy`.
+Best retained collection choice: **2.300927 / 28 samples**.
+Candidate: `baselines/best_conv2_kaggle_2_300927.npy`.
 
 The matched lin2 test compares 5,321 with 15,561 trainable values on the same
 old/own-journey examples and 25/100/300-update budget. CNN, masks, morph-output
@@ -339,3 +341,15 @@ Fitness choice: **2.314890 / 26**; collection choice: **2.331062 / 27**.
 learn_conv2_300 improves the verified fitness record to 2.307824 / 27. Collection choice: 2.307824 / 27.
 Same model/optimizer trajectories, batches 101–300, checkpoints 200/300.
 See Obsidian experiment 55 for verified full-journey results.
+
+## Kaggle conv2 results, 17 November 2026
+
+500 updates wins: Kaggle **2.301502 / 28**, locally **2.300927 / 28**
+with an exact independent 30-case repeat. Later checkpoints regress.
+See completed Obsidian experiment 56. Previous candidates are preserved.
+
+## Native mask checks, 17 November 2026
+
+Four small mask candidates fail to beat **2.300927 / 28**. All four forms are
+used regularly. The two failed cases still finish over 1,000 units away after
+500 steps. Keep the current rover; see Obsidian experiment 57 and its plots.

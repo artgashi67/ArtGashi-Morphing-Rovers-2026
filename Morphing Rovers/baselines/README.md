@@ -66,3 +66,11 @@ learn_conv2_300 improves the verified fitness record to 2.307824 / 27. Collectio
 Fitness candidate: `baselines/best_conv2_continued_2_307824.npy`.
 Collection candidate: `baselines/best_conv2_continued_2_307824.npy`.
 See experiment 55. Earlier protected files and WORKING_BASELINE remain unchanged.
+
+## Kaggle-trained conv2 winner, 17 November 2026
+
+`best_conv2_kaggle_2_300927.npy` is the verified fitness and collection choice:
+local **2.300927075 / 28**, Kaggle **2.301502252 / 28**.
+All 30 local routes and per-case scores repeat exactly. It recovers Map 6
+Scenario 5 without losing earlier collections. Adjacent JSON records provenance
+and both environments. Earlier baselines and WORKING_BASELINE are preserved.

@@ -64,28 +64,19 @@ def make_package(destination):
                       ("own_examples.npz",pilot.OWN/"own_journey_examples.npz"),
                       ("schedule_300.json",LATEST/"window_schedule.json")):
         files[prefix+name] = path
-    # Match the native 89x89 scalar/tensor kernels, including scalar tail pixels.
-    # A 1-D division can round a few values differently from the native 2-D view.
-    palette = np.stack([(torch.full((89,89),float(value))/255.).numpy() for value in range(-255,256)])
     info["landscapes_sha256"] = {}
     for name in ("old","own"):
         folder = continuation.PARENT/"inputs"/name
         expected = json.loads((folder/"verification.json").read_text())["sha256"]
         assert sha(folder/"landscapes.npy")==expected
-        images = np.load(folder/"landscapes.npy",mmap_mode="r",allow_pickle=False)
-        for first in range(0,len(images),64):
-            original = images[first:first+64]
-            codes = np.rint(original*255).astype(np.int16)+255
-            reconstructed = palette[codes,np.arange(89).reshape(1,1,89,1),np.arange(89).reshape(1,1,1,89)]
-            assert np.array_equal(reconstructed,original),"Lossless terrain palette check failed"
         info["landscapes_sha256"][name] = expected
-    palette_stream = io.BytesIO()
-    np.save(palette_stream,palette,allow_pickle=False)
-    raw_palette = palette_stream.getvalue()
+    maps_stream = io.BytesIO()
+    np.savez_compressed(maps_stream,**{f"map_{index}":image.numpy() for index,image in enumerate(pilot.udp.env.heightmaps)})
+    raw_maps = maps_stream.getvalue()
     raw_info = json.dumps(info,indent=2).encode("utf-8")
     manifest = {name:sha(path) for name,path in files.items()}
     manifest[prefix+"inputs.json"] = hashlib.sha256(raw_info).hexdigest()
-    manifest[prefix+"terrain_palette.npy"] = hashlib.sha256(raw_palette).hexdigest()
+    manifest[prefix+"training_heightmaps.npz"] = hashlib.sha256(raw_maps).hexdigest()
     destination.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(destination,"w",compression=zipfile.ZIP_DEFLATED) as archive:
         for index,(name,path) in enumerate(files.items(),1):
@@ -93,7 +84,7 @@ def make_package(destination):
             if path.stat().st_size>100_000_000:
                 print("Packaged terrain images:",name,flush=True)
         archive.writestr(prefix+"inputs.json",raw_info)
-        archive.writestr(prefix+"terrain_palette.npy",raw_palette)
+        archive.writestr(prefix+"training_heightmaps.npz",raw_maps)
         archive.writestr("package_manifest.json",json.dumps(manifest,indent=2))
     with zipfile.ZipFile(destination) as archive:
         assert archive.testzip() is None
@@ -101,10 +92,10 @@ def make_package(destination):
 
 
 def rebuild_views(bundle,data,info,cache):
-    """Rebuild exact original CNN views from integer maps and a float32 palette."""
+    """Rebuild exact original CNN views from saved preprocessed heightmaps."""
     from morphing_udp import VIEW_LEFT, VIEW_RIGHT
-    palette = np.load(bundle/"terrain_palette.npy",allow_pickle=False)
-    assert palette.shape==(511,89,89) and palette.dtype==np.float32
+    with np.load(bundle/"training_heightmaps.npz",allow_pickle=False) as saved:
+        maps = [torch.from_numpy(saved[f"map_{index}"].copy()) for index in range(6)]
     cache.mkdir(parents=True,exist_ok=True)
     result = []
     for name,arrays in zip(("old","own"),data):
@@ -112,16 +103,13 @@ def rebuild_views(bundle,data,info,cache):
         expected = info["landscapes_sha256"][name]
         if not path.exists() or sha(path)!=expected:
             images = np.lib.format.open_memmap(path,mode="w+",dtype=np.float32,shape=(len(arrays["targets"]),1,89,89))
-            maps = [image.numpy() for image in pilot.udp.env.heightmaps]
             for index,(position,case) in enumerate(zip(arrays["positions"],arrays["case_ids"])):
                 col,row = np.rint(position).astype(int)
-                patch = maps[int(case)//5][row-VIEW_LEFT:row+VIEW_RIGHT,col-VIEW_LEFT:col+VIEW_RIGHT]
+                heightmap = maps[int(case)//5]
+                row = heightmap.shape[0]-row
+                patch = heightmap[row-VIEW_LEFT:row+VIEW_RIGHT,col-VIEW_LEFT:col+VIEW_RIGHT]
                 assert patch.shape==(89,89)
-                differences = patch-patch[VIEW_LEFT,VIEW_LEFT]
-                codes = differences.astype(np.int16)+255
-                assert np.all(codes>=0) and np.all(codes<=510)
-                assert np.array_equal(differences,codes.astype(np.float32)-255)
-                images[index,0] = palette[codes,np.arange(89)[:,None],np.arange(89)[None,:]]
+                images[index,0] = ((patch-patch[VIEW_LEFT,VIEW_LEFT])/255.).numpy()
             images.flush();del images
             assert sha(path)==expected,"Rebuilt training arrays differ: map decoding or reconstruction changed"
             print("Lossless terrain cache rebuilt and verified:",name,flush=True)

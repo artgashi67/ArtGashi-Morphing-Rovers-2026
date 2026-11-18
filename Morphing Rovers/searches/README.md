@@ -222,3 +222,23 @@ explained in `docs/guides/mask_coverage_search.md`.
 actual step counts, speed, distance, steering divergence, and both masks on the
 same baseline patches. It reconstructs a few four-step decisions without driving
 new rover journeys. Default: mask 3 at 25%, focused plot for Map 4, Scenario 2.
+
+`predictive/continue_conv2_kaggle.py` builds a self-contained upload package and
+continues both 300-update model/Adam states to 500/750/1000 on CPU. Terrain arrays
+are rebuilt losslessly from maps/positions, with complete original hash checks.
+Fresh runtime controls, saved checkpoints, rolling-state recovery, independent
+winner repeats and best-candidate tracking are included. See
+`docs/guides/conv2_kaggle_continuation.md` and prepared experiment 56.
+
+`diagnostics/inspect_conv2_kaggle_results.py ARCHIVE --output IMPORTED_FOLDER`
+imports and independently verifies completed conv2 Kaggle results. Uploaded
+source snapshots are hashed, never executed. `--local-check` checks the selected
+rover with native local journeys and an exact independent repeat before saving
+a local record. Completed experiment 56 selects the 500-update candidate.
+
+`masks/refine_native_journey_masks.py` observes exact native movement patches
+from the protected 28-sample NN, verifies unchanged reference routes, and screens
+four independent small mask-cell proposals. Eligible edits get all 30 native
+journeys. `--reuse-screen FIRST_RUN_FOLDER` checks quarter/half mask-3 edits
+without repeating the baseline. `--resume RUN_FOLDER` checks provenance and
+reuses finished work. Experiment 57 rejects the four new candidates; keep 2.300927 / 28.

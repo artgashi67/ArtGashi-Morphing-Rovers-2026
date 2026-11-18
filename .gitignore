@@ -35,6 +35,7 @@ kaggle/archive/
 rover_all_mask_blends.zip
 Morphing Rovers/results/teacher/mask_route_changes_*/
 Morphing Rovers/results/masks/mask_coverage_*/
+Morphing Rovers/results/masks/native_journey_masks_*/
 Morphing Rovers/results/teacher/lost_sample_*/
 Morphing Rovers/results/predictive/four_step_steering_*/
 Morphing Rovers/results/predictive/nonlinear_influence_*/
@@ -61,4 +62,5 @@ Morphing Rovers/results/predictive/terrain_projection_*/
 Morphing Rovers/results/predictive/cnn_morph_*/
 Morphing Rovers/results/predictive/conv2_continuation_*/
 Morphing Rovers/results/predictive/conv2_kaggle_setup_*/
+Morphing Rovers/results/kaggle/conv2_300_to_1000_*/
 kaggle/packages/rover_conv2_300_to_1000.zip

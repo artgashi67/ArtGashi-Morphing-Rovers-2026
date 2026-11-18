@@ -14,19 +14,21 @@ evidence behind each decision.
 [[01 - How to use these notes|How this works]] · [[Project map.canvas|Visual map]] · [[02 - Learning questions|My questions]]
 
 > [!success] Current milestone
-> Conv2 continuation complete.
-> [[55 - Continue conv2 training with saved Adam state|True continuation, actual journeys and decision]].
+> Current native mask checks complete; keep the 28-sample rover.
+> [[57 - Refine masks on the 28-sample network|Mask results and remaining slow journeys]].
 
 > [!important] Saved network and teacher are separate
-> Best saved NN fitness: **2.307824 / 27 samples**.
-> Best collection choice: **2.307824 / 27 samples**.
+> Best saved NN fitness: **2.300927 / 28 samples**.
+> Best collection choice: **2.300927 / 28 samples**.
 > Working reference: **3.099549 / 20**. Earlier checkpoints are preserved.
 > Four-step teacher: **1.738586 / 28**, requiring an external steering override.
 
 ## Right now
 
-[[55 - Continue conv2 training with saved Adam state|The matched continuation to 200 and 300 updates is complete]].
-learn_conv2_300 improves the verified fitness record to 2.307824 / 27. Collection choice: 2.307824 / 27.
+[[57 - Refine masks on the 28-sample network|Four small mask candidates do not improve full missions]].
+Keep the 500-update saved NN at **2.300927 / 28 samples**.
+The two failures exhaust 500 steps over 1,000 units from their targets;
+all four forms are used regularly. See the new mask diagnostics before another search.
 
 ## Experiment register
 This table reads the properties at the top of the experiment notes.
@@ -134,6 +136,10 @@ This table reads the properties at the top of the experiment notes.
 | CNN and morph requests | learn_conv2_100 establishes a verified fitness record of 2.314890 / 26. Keep 2.331062 / 27 as the collection choice; the three tested morph gates worsen missions. | [[54 - Learn convolution filters and test morph requests]] |
 
 | Conv2 continuation | learn_conv2_300 improves the verified fitness record to 2.307824 / 27. Collection choice: 2.307824 / 27. | [[55 - Continue conv2 training with saved Adam state]] |
+
+| Kaggle conv2 continuation | 500 wins; locally verified 2.300927 / 28 | [[56 - Continue conv2 on Kaggle]] |
+
+| Native mask refinement | Four new candidates do not beat 2.300927 / 28; slow progress remains in two failures | [[57 - Refine masks on the 28-sample network]] |
 
 ## Understand the pieces
 - [[Algorithms in this project]] — where control, planning and optimization fit.

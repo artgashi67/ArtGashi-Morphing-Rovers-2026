@@ -1,0 +1,25 @@
+{
+  "package_sha256": "5c6a0dafd597d2739f9c9ec079f64467f79af16c5a6fdff4fda0bd83a55d5f4e",
+  "package_megabytes": 141.426816,
+  "all_package_manifest_hashes_passed": true,
+  "terrain_reconstruction_bit_exact_for_all_20859_views": true,
+  "saved_300_update_models_and_adam_verified": {
+    "fixed_cnn": {
+      "all_adam_counters": 300,
+      "export_matches_saved_candidate": true,
+      "native_feature_error": 0.0,
+      "candidate_fingerprint": "7ac58465f179adbbe9c7849a97162acdc6f13c95a257f4b2ca8846c053d321c8"
+    },
+    "learn_conv2": {
+      "all_adam_counters": 300,
+      "export_matches_saved_candidate": true,
+      "native_feature_error": 0.0,
+      "candidate_fingerprint": "ebf6460b1c552ee31b1882b4a0b8d8227a2e495b603983bff3484fd6af804cb0"
+    }
+  },
+  "batch_schedule_prefix_matches": true,
+  "two_actual_optimizer_updates_per_arm_passed": true,
+  "interrupted_checkpoint_recovery_passed": true,
+  "new_simulator_journeys": 0,
+  "scope": "Local portable-package and resume verification; Kaggle job has not run"
+}

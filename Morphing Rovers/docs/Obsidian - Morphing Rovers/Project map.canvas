@@ -42,7 +42,7 @@
 		{"id":"lookahead_mask_bottlenecks","type":"file","file":"Experiments/19 - Mask bottlenecks on lookahead routes.md","subpath":"#Results","x":110,"y":7770,"width":1800,"height":750,"color":"5"},
 		{"id":"experiment_register","type":"file","file":"Experiment register.base","x":-740,"y":5840,"width":3700,"height":310},
 		{"id":"own_journey_first","type":"file","file":"Experiments/11 - Own-journey aggregation.md","subpath":"#Results","x":-1240,"y":3940,"width":1000,"height":650,"color":"4"},
-		{"id":"current_decision","type":"text","text":"Conv2 continuation complete.\nFitness: 2.307824 / 27.\nCollection: 2.307824 / 27.\nlearn_conv2_300 improves the verified fitness record to 2.307824 / 27. Collection choice: 2.307824 / 27.\nSee experiment 55.","x":-1240,"y":4930,"width":1000,"height":650,"color":"5"},
+		{"id":"current_decision","type":"text","text":"Native mask checks complete. Keep 2.300927 / 28.\nAll four masks used regularly; four small mask candidates rejected.\nM2 S1 and M3 S3 run out of time while still over 1,000 units away.\nSee experiment 57; older mask tests used different routes.","x":-1240,"y":4930,"width":1000,"height":650,"color":"5"},
 		{"id":"learning_rate_pending","type":"file","file":"Experiments/15 - Learning rate comparison.md","subpath":"#Results","x":460,"y":4930,"width":1000,"height":650,"color":"4"},
 		{"id":"round2_rejected","type":"file","file":"Experiments/14 - Own Journey Round 2.md","subpath":"#Results","x":1960,"y":4930,"width":1000,"height":650,"color":"1"},
 		{"id":"two_method_winner","type":"file","file":"Experiments/13 - Compare longer training and own journeys.md","subpath":"#Full Kaggle results","x":1960,"y":3940,"width":1000,"height":650,"color":"4"},
@@ -55,7 +55,9 @@
 		{"id":"state_memory_expansion","type":"file","file":"Experiments/52 - Expand state and memory training on own journeys.md","x":110,"y":39780,"width":1800,"height":750,"color":"4"},
 		{"id":"terrain_projection_training","type":"file","file":"Experiments/53 - Learn the terrain projection lin2.md","x":110,"y":40750,"width":1800,"height":750,"color":"5"},
 		{"id":"cnn_morph_comparison","type":"file","file":"Experiments/54 - Learn convolution filters and test morph requests.md","x":110,"y":41650,"width":1800,"height":750,"color":"5"},
-		{"id":"conv2_continuation","type":"file","file":"Experiments/55 - Continue conv2 training with saved Adam state.md","x":110,"y":42550,"width":1800,"height":750,"color":"5"}
+		{"id":"conv2_continuation","type":"file","file":"Experiments/55 - Continue conv2 training with saved Adam state.md","x":110,"y":42550,"width":1800,"height":750,"color":"5"},
+		{"id":"conv2_kaggle_pending","type":"file","file":"Experiments/56 - Continue conv2 on Kaggle.md","x":110,"y":43450,"width":1800,"height":750,"color":"4"},
+		{"id":"native_mask_refinement","type":"file","file":"Experiments/57 - Refine masks on the 28-sample network.md","x":110,"y":44350,"width":1800,"height":750,"color":"2"}
 	],
 	"edges":[
 		{"id":"edge0","fromNode":"design","fromSide":"right","toNode":"fitness","toSide":"left","label":"evaluate a design"},
@@ -109,6 +111,8 @@
 		{"id":"state_memory_to_expansion","fromNode":"state_memory_training","fromSide":"bottom","toNode":"state_memory_expansion","toSide":"top","label":"Expand training duration and label the winner's own journeys; select by actual missions"},
 		{"id":"state_expansion_to_terrain_projection","fromNode":"state_memory_expansion","fromSide":"bottom","toNode":"terrain_projection_training","toSide":"top","label":"Same data and budget; learn lin2 versus fixed projection"},
 		{"id":"projection_to_cnn_morph","fromNode":"terrain_projection_training","fromSide":"bottom","toNode":"cnn_morph_comparison","toSide":"top","label":"Learn filters and test request timing separately; evaluate full native journeys"},
-		{"id":"cnn_morph_to_conv2_continuation","fromNode":"cnn_morph_comparison","fromSide":"bottom","toNode":"conv2_continuation","toSide":"top","label":"Restore Adam and continue identical batches through 200/300 updates"}
+		{"id":"cnn_morph_to_conv2_continuation","fromNode":"cnn_morph_comparison","fromSide":"bottom","toNode":"conv2_continuation","toSide":"top","label":"Restore Adam and continue identical batches through 200/300 updates"},
+		{"id":"conv2_continuation_to_kaggle","fromNode":"conv2_continuation","fromSide":"bottom","toNode":"conv2_kaggle_pending","toSide":"top","label":"500 updates wins; 28 samples, exact local save/load repeat"},
+		{"id":"conv2_to_native_masks","fromNode":"conv2_kaggle_pending","fromSide":"bottom","toNode":"native_mask_refinement","toSide":"top","label":"New NN routes; small mask edits fail full-journey check"}
 	]
 }
