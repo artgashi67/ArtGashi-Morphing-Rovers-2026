@@ -74,3 +74,15 @@ local **2.300927075 / 28**, Kaggle **2.301502252 / 28**.
 All 30 local routes and per-case scores repeat exactly. It recovers Map 6
 Scenario 5 without losing earlier collections. Adjacent JSON records provenance
 and both environments. Earlier baselines and WORKING_BASELINE are preserved.
+
+## Joint forms and steering, 18 November 2026
+
+Preferred collection record: **2.184913 / 28**, `best_deadline_28_2_184913.npy`.
+Separate fitness record: **2.138032 / 27**, `best_deadline_27_2_138032.npy`.
+Both change forms while retaining the original 28-sample NN weights, and both
+have exact independent full-route/score confirmations. The matched joint
+mask/steering records `best_joint_28_2_185920.npy` and
+`best_joint_27_2_159913.npy` are independently confirmed and retained too.
+Adjacent JSON supplies hashes and provenance. Earlier files and WORKING_BASELINE
+are preserved. Completion requires native 30/30 and <=2.10; not yet achieved.
+See Obsidian experiment 60. Larger joint conv2 training is prepared for Kaggle.

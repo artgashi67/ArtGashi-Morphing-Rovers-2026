@@ -1,0 +1,18 @@
+{
+  "role": "Verified joint mask/steering checkpoint",
+  "roles": [
+    "fitness"
+  ],
+  "source": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/candidate.npy",
+  "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/network.csv",
+  "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/network_routes.json",
+  "candidate_fingerprint": "94405a54dbad5cc7fe6937997eb64e0088b079873a9ded9d4473ce974514d779",
+  "file_sha256": "bb15d158632322c23e663dba9a8411cd9b7acc73741d6b0bc0c05e4a7a3c4227",
+  "mean_scenario_fitness": 2.159912614027659,
+  "collected": 27,
+  "confirmation": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_1_100/network_routes.json",
+  "confirmation_passed": true,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "known_scenarios_only": true
+}

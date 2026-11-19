@@ -242,3 +242,36 @@ four independent small mask-cell proposals. Eligible edits get all 30 native
 journeys. `--reuse-screen FIRST_RUN_FOLDER` checks quarter/half mask-3 edits
 without repeating the baseline. `--resume RUN_FOLDER` checks provenance and
 reuses finished work. Experiment 57 rejects the four new candidates; keep 2.300927 / 28.
+
+`masks/search_mask_shape_missions.py` constructs two terrain-derived shape
+directions per mask and selects eight initial plus two adaptive designs using
+complete native mission fitness. NN and mask centres stay fixed. `--prepare-only`
+builds and validates the basis; `--resume FOLDER` continues checkpointed work.
+See completed experiment 58 and `docs/guides/mask_shape_missions.md`.
+
+Mask-shape runner: `--terrain-set hard|all` selects which recorded patches
+construct the basis. Both always score full native journeys on all 30 cases.
+Experiment 59 is the matched all-terrain comparison; use the same flag on resume.
+
+## Joint forms and steering
+
+`predictive/fit_joint_rover_masks.py` differentiates the official mask speed on
+all recorded native patches, with case weighting, coverage protection and an
+optional `--deadline-penalty`. These proposals require actual mission evaluation.
+`predictive/adapt_steering_to_masks.py` records current-form native journeys,
+labels them without driving overrides, and trains state/recurrent/steering
+weights against a matched original-mask control. Optional `--learn-conv2` also
+learns the second convolution from reconstructed raw views. Scope, bounds,
+native export, full journeys and independent leader repeats are checked.
+`predictive/joint_cnn_kaggle.py` packages/runs the portable follow-up with fresh
+runtime references and 100/300/500-update checkpoints. See experiment 60 and
+`docs/guides/joint_target30_kaggle.md`. Target: native 30/30 and <=2.10.
+
+## Audit imported joint results
+
+`diagnostics/inspect_joint_kaggle_results.py RESULT_ZIP` preserves raw files and
+audits the package manifest, source hashes, candidate scope/decoding, all case
+scores, saved-route collection/fitness, and selected independent confirmations.
+It compares identical fingerprints across runtimes and classifies failure
+geometry offline. No attached script, training or new missions are executed.
+The completed joint CNN campaign is recorded in Obsidian experiment 61.

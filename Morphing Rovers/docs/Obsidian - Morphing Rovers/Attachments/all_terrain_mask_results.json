@@ -1,0 +1,858 @@
+{
+  "summary": {
+    "complete": true,
+    "baseline_fitness": 2.3009270747502644,
+    "baseline_collected": 28,
+    "trials": [
+      {
+        "method": "mean_mask_0",
+        "fitness": 2.323123908042908,
+        "collected": 27,
+        "candidate_fingerprint": "77bfac9425d459953e840fc63cb0a78db43f8af079bf4db6fc096d92ceef375d",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_0/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_0/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_0/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 3.353301907260686e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost_collections": [
+          "M2 S4"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mean_mask_1",
+        "fitness": 2.3498061259587604,
+        "collected": 27,
+        "candidate_fingerprint": "be7250d44c551cc3ba84786a53065f4a3eeacd131c6105bffaa09acc9e495f7b",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_1/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_1/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_1/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.680336725902066e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost_collections": [
+          "M1 S4"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mean_mask_2",
+        "fitness": 2.337677494684855,
+        "collected": 27,
+        "candidate_fingerprint": "6c9035cbce82fd40a4c35af77380ae03dcce65fb18ceb818fe371c6bfe19b813",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_2/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_2/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_2/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 3.353301907260686e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost_collections": [
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mean_mask_3",
+        "fitness": 2.331440842151642,
+        "collected": 28,
+        "candidate_fingerprint": "bd62b6b33ef6b1831673b142589e67e7219f010339117c20115a652af7aaccb1",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_3/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_3/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mean_mask_3/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.620037720113544e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0
+        ],
+        "lost_collections": [],
+        "gained_collections": []
+      },
+      {
+        "method": "mixed_a",
+        "fitness": 2.3529019276301066,
+        "collected": 25,
+        "candidate_fingerprint": "a57afed67b1534a6463b1717a00fc8a1774b33eb9289b0aaaef7d4b7457c9c0f",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_a/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_a/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_a/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 3.9957221975583934e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.35,
+          0.35,
+          -0.35,
+          -0.35,
+          0.35,
+          -0.35,
+          -0.35,
+          0.35
+        ],
+        "lost_collections": [
+          "M2 S4",
+          "M6 S3",
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mixed_a_opposite",
+        "fitness": 2.362826704978943,
+        "collected": 25,
+        "candidate_fingerprint": "2c426a5ad48b87be94cf06445d33b8111655eeb144cfc0cb4cee0ea79e274dbf",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_a_opposite/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_a_opposite/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_a_opposite/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.7629343701818243e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          -0.35,
+          -0.35,
+          0.35,
+          0.35,
+          -0.35,
+          0.35,
+          0.35,
+          -0.35
+        ],
+        "lost_collections": [
+          "M1 S4",
+          "M2 S4",
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mixed_b",
+        "fitness": 2.3535869280497232,
+        "collected": 26,
+        "candidate_fingerprint": "d572da31919f84e9fe8a24beaf68b4a697fa55488a61787be15702369dbd6c6f",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_b/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_b/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_b/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 4.042423711325682e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.35,
+          -0.35,
+          0.35,
+          -0.35,
+          -0.35,
+          0.35,
+          -0.35,
+          0.35
+        ],
+        "lost_collections": [
+          "M3 S1",
+          "M5 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mixed_b_opposite",
+        "fitness": 2.346171240011851,
+        "collected": 27,
+        "candidate_fingerprint": "6fb674f799eafebc40e37617f1ec860ac2430d4ec6b38da66a71b52575d9c15c",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_b_opposite/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_b_opposite/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/mixed_b_opposite/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.908223235564833e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          -0.35,
+          0.35,
+          -0.35,
+          0.35,
+          0.35,
+          -0.35,
+          0.35,
+          -0.35
+        ],
+        "lost_collections": [
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "adaptive_half",
+        "fitness": 2.335070709387461,
+        "collected": 28,
+        "candidate_fingerprint": "a6c7fd34db0416cb719016282844bae2a79ba0c1531fa3d9fcc7580b601c4f09",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/adaptive_half/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/adaptive_half/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/adaptive_half/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.9665921674748574e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.25,
+          0.0
+        ],
+        "lost_collections": [],
+        "gained_collections": []
+      },
+      {
+        "method": "adaptive_farther",
+        "fitness": 2.3248525261878967,
+        "collected": 26,
+        "candidate_fingerprint": "02b75239d181af066330765e49afa1f4bacd85731ee39960da5e9b689e7018d2",
+        "candidate": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/adaptive_farther/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/adaptive_farther/network.csv",
+        "routes": "results/masks/mask_shape_missions_all_20261118_163318_181994Z/adaptive_farther/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 4.4641421759195055e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.75,
+          0.0
+        ],
+        "lost_collections": [
+          "M2 S4",
+          "M6 S5"
+        ],
+        "gained_collections": []
+      }
+    ],
+    "winner": "baseline",
+    "best_fitness": 2.3009270747502644,
+    "best_collected": 28,
+    "best_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+    "confirmation": null,
+    "fresh_journeys": 300,
+    "baseline_reused": true,
+    "minutes_this_invocation": 4.821819018333432,
+    "note": "Eight terrain-derived shape variables; complete native mission scores guide selection and two adaptive probes. Known-case optimization, not unseen validation. No NN learning or steering override. Original protected files unchanged."
+  },
+  "previous_hard_summary": {
+    "complete": true,
+    "baseline_fitness": 2.3009270747502644,
+    "baseline_collected": 28,
+    "trials": [
+      {
+        "method": "mean_mask_0",
+        "fitness": 2.3268383065859477,
+        "collected": 27,
+        "candidate_fingerprint": "cd1d63478d56ee3c1c2ecba5b21ba6d94ce6b6a55c59c963a1f800bcb482854f",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_0/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_0/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_0/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.361808792983311e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost_collections": [
+          "M2 S4"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mean_mask_1",
+        "fitness": 2.3502970814704893,
+        "collected": 26,
+        "candidate_fingerprint": "b7b41b7f25edb9163ea2224b22898350235b87a9b21d0be98cce7e632a65c608",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_1/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_1/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_1/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.4308541135553696e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost_collections": [
+          "M5 S5",
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mean_mask_2",
+        "fitness": 2.3352474848429363,
+        "collected": 25,
+        "candidate_fingerprint": "e5ffc7c7f1b6f3cda409ee132c23559ad9d76fa315396538f550237716d1a1d0",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_2/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_2/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_2/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 3.077255419370317e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost_collections": [
+          "M2 S4",
+          "M5 S5",
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mean_mask_3",
+        "fitness": 2.3404104312260947,
+        "collected": 27,
+        "candidate_fingerprint": "29f8907b1813e2dfa24115cedf69a13ca893d6bc15c27aabdb562a4367e406b6",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_3/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_3/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/mean_mask_3/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.3745423183285652e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0
+        ],
+        "lost_collections": [
+          "M2 S4"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mixed_a",
+        "fitness": 2.3704920291900633,
+        "collected": 27,
+        "candidate_fingerprint": "22090a97be24076b975ea5343a58332250a2e9fc85cea3d8a91ed91695a6fef3",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_a/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_a/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_a/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 3.517322935131517e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.35,
+          0.35,
+          -0.35,
+          -0.35,
+          0.35,
+          -0.35,
+          -0.35,
+          0.35
+        ],
+        "lost_collections": [
+          "M6 S3"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mixed_a_opposite",
+        "fitness": 2.3688931345939634,
+        "collected": 25,
+        "candidate_fingerprint": "4331f57380299adbca60a8c01d8d023bbd4c49c3bc49d7b412dba77f42159ee2",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_a_opposite/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_a_opposite/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_a_opposite/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 3.2278755535131154e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          -0.35,
+          -0.35,
+          0.35,
+          0.35,
+          -0.35,
+          0.35,
+          0.35,
+          -0.35
+        ],
+        "lost_collections": [
+          "M1 S4",
+          "M2 S4",
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mixed_b",
+        "fitness": 2.3775103251139322,
+        "collected": 24,
+        "candidate_fingerprint": "1b80abafc46a75df06998d5923f47ded6bca0ca6f4ee0df405687e1d098f862e",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_b/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_b/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_b/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 4.1556466845449336e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.35,
+          -0.35,
+          0.35,
+          -0.35,
+          -0.35,
+          0.35,
+          -0.35,
+          0.35
+        ],
+        "lost_collections": [
+          "M1 S4",
+          "M3 S1",
+          "M6 S3",
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "mixed_b_opposite",
+        "fitness": 2.3429467121760053,
+        "collected": 26,
+        "candidate_fingerprint": "6114f2ef19e975bdce8b1e53361bddbaa75cdf6e1e90797fdfec92a9790d6c65",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_b_opposite/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_b_opposite/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/mixed_b_opposite/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 3.132464718724748e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          -0.35,
+          0.35,
+          -0.35,
+          0.35,
+          0.35,
+          -0.35,
+          0.35,
+          -0.35
+        ],
+        "lost_collections": [
+          "M2 S4",
+          "M6 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "adaptive_half",
+        "fitness": 2.317213749885559,
+        "collected": 27,
+        "candidate_fingerprint": "0603e0b9c282733db2c9e592eda96473fcbf01d1690479574d52758399250a14",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/adaptive_half/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/adaptive_half/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/adaptive_half/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.540170207510073e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.25,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost_collections": [
+          "M5 S5"
+        ],
+        "gained_collections": []
+      },
+      {
+        "method": "adaptive_farther",
+        "fitness": 2.329938594500224,
+        "collected": 28,
+        "candidate_fingerprint": "eb6b475b97a51e6edf8c9f3adecf1f9d8e9b33476be4af139a2ca757ef9aab53",
+        "candidate": "results/masks/mask_shape_missions_20261118_162139_132988Z/adaptive_farther/candidate.npy",
+        "scores": "results/masks/mask_shape_missions_20261118_162139_132988Z/adaptive_farther/network.csv",
+        "routes": "results/masks/mask_shape_missions_20261118_162139_132988Z/adaptive_farther/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.4849609125965344e-07,
+          "collection_flags_match": true
+        },
+        "coordinates": [
+          0.75,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost_collections": [],
+        "gained_collections": []
+      }
+    ],
+    "winner": "baseline",
+    "best_fitness": 2.3009270747502644,
+    "best_collected": 28,
+    "best_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+    "confirmation": null,
+    "fresh_journeys": 300,
+    "baseline_reused": true,
+    "minutes_this_invocation": 4.652691870000126,
+    "note": "Eight terrain-derived shape variables; complete native mission scores guide selection and two adaptive probes. Known-case optimization, not unseen validation. No NN learning or steering override. Original protected files unchanged."
+  },
+  "matched_setup": {
+    "same_source_runtime_and_physics": true,
+    "same_step_sizes_and_initial_coordinates": true,
+    "old_hard_basis_reproduced_exactly": true,
+    "all_initial_candidates_new": true,
+    "hard_patch_count": 4479,
+    "all_patch_count": 9506,
+    "direction_cosines": [
+      0.9893496563113343,
+      0.9820670280117558,
+      0.9742207049504792,
+      0.9409762742409278,
+      0.9856215642147527,
+      0.9983991895374452,
+      0.9913791106165645,
+      0.9701794641115139
+    ],
+    "initial_fingerprints": [
+      "77bfac9425d459953e840fc63cb0a78db43f8af079bf4db6fc096d92ceef375d",
+      "be7250d44c551cc3ba84786a53065f4a3eeacd131c6105bffaa09acc9e495f7b",
+      "6c9035cbce82fd40a4c35af77380ae03dcce65fb18ceb818fe371c6bfe19b813",
+      "bd62b6b33ef6b1831673b142589e67e7219f010339117c20115a652af7aaccb1",
+      "a57afed67b1534a6463b1717a00fc8a1774b33eb9289b0aaaef7d4b7457c9c0f",
+      "2c426a5ad48b87be94cf06445d33b8111655eeb144cfc0cb4cee0ea79e274dbf",
+      "d572da31919f84e9fe8a24beaf68b4a697fa55488a61787be15702369dbd6c6f",
+      "6fb674f799eafebc40e37617f1ec860ac2430d4ec6b38da66a71b52575d9c15c"
+    ],
+    "hard_run": "results/masks/mask_shape_missions_20261118_162139_132988Z"
+  },
+  "comparison": [
+    {
+      "method": "mean_mask_0",
+      "hard_fitness": 2.3268383065859477,
+      "hard_collected": 27,
+      "all_fitness": 2.323123908042908,
+      "all_collected": 27,
+      "difference_all_minus_hard": -0.0037143985430398985,
+      "same_coordinates": true
+    },
+    {
+      "method": "mean_mask_1",
+      "hard_fitness": 2.3502970814704893,
+      "hard_collected": 26,
+      "all_fitness": 2.3498061259587604,
+      "all_collected": 27,
+      "difference_all_minus_hard": -0.0004909555117289521,
+      "same_coordinates": true
+    },
+    {
+      "method": "mean_mask_2",
+      "hard_fitness": 2.3352474848429363,
+      "hard_collected": 25,
+      "all_fitness": 2.337677494684855,
+      "all_collected": 27,
+      "difference_all_minus_hard": 0.0024300098419187677,
+      "same_coordinates": true
+    },
+    {
+      "method": "mean_mask_3",
+      "hard_fitness": 2.3404104312260947,
+      "hard_collected": 27,
+      "all_fitness": 2.331440842151642,
+      "all_collected": 28,
+      "difference_all_minus_hard": -0.008969589074452777,
+      "same_coordinates": true
+    },
+    {
+      "method": "mixed_a",
+      "hard_fitness": 2.3704920291900633,
+      "hard_collected": 27,
+      "all_fitness": 2.3529019276301066,
+      "all_collected": 25,
+      "difference_all_minus_hard": -0.01759010155995666,
+      "same_coordinates": true
+    },
+    {
+      "method": "mixed_a_opposite",
+      "hard_fitness": 2.3688931345939634,
+      "hard_collected": 25,
+      "all_fitness": 2.362826704978943,
+      "all_collected": 25,
+      "difference_all_minus_hard": -0.006066429615020574,
+      "same_coordinates": true
+    },
+    {
+      "method": "mixed_b",
+      "hard_fitness": 2.3775103251139322,
+      "hard_collected": 24,
+      "all_fitness": 2.3535869280497232,
+      "all_collected": 26,
+      "difference_all_minus_hard": -0.023923397064208984,
+      "same_coordinates": true
+    },
+    {
+      "method": "mixed_b_opposite",
+      "hard_fitness": 2.3429467121760053,
+      "hard_collected": 26,
+      "all_fitness": 2.346171240011851,
+      "all_collected": 27,
+      "difference_all_minus_hard": 0.003224527835845592,
+      "same_coordinates": true
+    },
+    {
+      "method": "adaptive_half",
+      "hard_fitness": 2.317213749885559,
+      "hard_collected": 27,
+      "all_fitness": 2.335070709387461,
+      "all_collected": 28,
+      "difference_all_minus_hard": 0.017856959501902026,
+      "same_coordinates": false
+    },
+    {
+      "method": "adaptive_farther",
+      "hard_fitness": 2.329938594500224,
+      "hard_collected": 28,
+      "all_fitness": 2.3248525261878967,
+      "all_collected": 26,
+      "difference_all_minus_hard": -0.005086068312327274,
+      "same_coordinates": false
+    }
+  ],
+  "basis": {
+    "directions": [
+      {
+        "mask_index": 0,
+        "selected_owned_patches": 2499,
+        "hard_owned_patches": 1343,
+        "other_owned_patches": 1156,
+        "represented_cases": 30,
+        "source_mask_norm": 19.69670952146293,
+        "direction_norm": 3.9393419042925863,
+        "variation_eigenvalue": 64.10694117470622,
+        "weighted_distance_to_mean": 11.543754528888376,
+        "direction_dot": 6.245004513516506e-17
+      },
+      {
+        "mask_index": 1,
+        "selected_owned_patches": 2058,
+        "hard_owned_patches": 516,
+        "other_owned_patches": 1542,
+        "represented_cases": 30,
+        "source_mask_norm": 18.198521078052607,
+        "direction_norm": 3.6397042156105215,
+        "variation_eigenvalue": 38.85419172234949,
+        "weighted_distance_to_mean": 6.396416471314957,
+        "direction_dot": -3.198396408832238e-18
+      },
+      {
+        "mask_index": 2,
+        "selected_owned_patches": 2198,
+        "hard_owned_patches": 1446,
+        "other_owned_patches": 752,
+        "represented_cases": 30,
+        "source_mask_norm": 25.148215431077457,
+        "direction_norm": 5.029643086215492,
+        "variation_eigenvalue": 173.35844730287195,
+        "weighted_distance_to_mean": 13.542032019806696,
+        "direction_dot": 3.469446951953614e-18
+      },
+      {
+        "mask_index": 3,
+        "selected_owned_patches": 2751,
+        "hard_owned_patches": 1174,
+        "other_owned_patches": 1577,
+        "represented_cases": 30,
+        "source_mask_norm": 14.465545827375632,
+        "direction_norm": 2.8931091654751264,
+        "variation_eigenvalue": 27.192291293160974,
+        "weighted_distance_to_mean": 8.10862747710759,
+        "direction_dot": -1.9949319973733282e-17
+      }
+    ],
+    "patches": 9506,
+    "terrain_set": "all",
+    "coordinates": "Two per mask: toward mean normalized selected terrain; orthogonal principal variation",
+    "patch_selection": "All recorded patches",
+    "assignment": "Each patch belongs to its best existing mask",
+    "weights": "Equal weight per represented known case within each mask",
+    "not_a_fitness_estimate": true
+  },
+  "candidate_checks": [
+    {
+      "method": "mean_mask_0",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 3.353301907260686e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "mean_mask_1",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 2.680336725902066e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "mean_mask_2",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 3.353301907260686e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "mean_mask_3",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 2.620037720113544e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "mixed_a",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 3.9957221975583934e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "mixed_a_opposite",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 2.7629343701818243e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "mixed_b",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 4.042423711325682e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "mixed_b_opposite",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 2.908223235564833e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "adaptive_half",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 2.9665921674748574e-07,
+      "collection_flags_match": true
+    },
+    {
+      "method": "adaptive_farther",
+      "bounds_scope_and_roundtrip": true,
+      "cases": 30,
+      "maximum_route_fitness_error": 4.4641421759195055e-07,
+      "collection_flags_match": true
+    }
+  ],
+  "selected_candidate": "baselines/best_conv2_kaggle_2_300927.npy",
+  "protected_source_unchanged": true,
+  "initial_designs_improved_vs_hard": 6
+}

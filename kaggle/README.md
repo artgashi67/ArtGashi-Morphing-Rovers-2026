@@ -34,3 +34,23 @@ CPU; Save Version > Save & Run All. Saved Adam states continue from 300 to
 The 300-to-1000 conv2 continuation completed on 17 November 2026.
 500 updates wins: Kaggle 2.301502 / 28; locally 2.300927 / 28
 with exact independent confirmation. See completed experiment 56.
+
+## Joint forms and CNN target run
+
+Upload `packages/rover_joint_target30.zip` as Dataset **rover-joint-target30**.
+Import `Morphing Rovers/docs/kaggle/kaggle_joint_target30.ipynb` (or paste its
+companion cell), attach the Dataset, choose CPU, Save Version > Save & Run All.
+Download `joint_rover_results.zip`. Both ZIP and extracted Dataset inputs work.
+Three matched arms adapt conv2/state/memory/steering with original versus two
+deadline-fitted form sets, using fresh runtime references. Checkpoints at
+100/300/500 updates are scored on all 30 actual native journeys. Stop early
+only after native 30/30 and <=2.10 is independently verified. Setup checks pass;
+the larger performance run has not started. See experiment 60 and its guide.
+
+## Joint campaign completed, 19 November 2026
+
+All nine new conv2/steering checkpoints worsen their own starting fitness.
+Kaggle selects an existing reference at 2.181894 / 28; local retained records
+remain 2.184913 / 28 and 2.138032 / 27. The target is unmet. The downloaded ZIP
+has been preserved and audited under `Morphing Rovers/results/kaggle/`.
+See Obsidian experiment 61; the original package remains an immutable snapshot.

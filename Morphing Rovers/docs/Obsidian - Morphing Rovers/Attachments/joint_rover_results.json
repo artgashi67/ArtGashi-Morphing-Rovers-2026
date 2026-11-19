@@ -1,0 +1,339 @@
+{
+  "target": {
+    "required_collected_samples": 30,
+    "total_scenarios": 30,
+    "maximum_mean_fitness": 2.1,
+    "lower_fitness_with_all_30_is_preferred": true,
+    "evaluation": "Exported native challenge candidate on all 30 scenarios, with save/load and independent repeat",
+    "teacher_override_counts_as_completion": false,
+    "set_by_user_on": "2026-11-18"
+  },
+  "target_met": false,
+  "joint_study": {
+    "complete": true,
+    "target_met": false,
+    "target": {
+      "required_collected_samples": 30,
+      "total_scenarios": 30,
+      "maximum_mean_fitness": 2.1,
+      "lower_fitness_with_all_30_is_preferred": true,
+      "evaluation": "Exported native challenge candidate on all 30 scenarios, with save/load and independent repeat",
+      "teacher_override_counts_as_completion": false,
+      "set_by_user_on": "2026-11-18"
+    },
+    "results": [
+      {
+        "method": "protected_reference",
+        "fitness": 2.3009270747502644,
+        "collected": 28,
+        "candidate_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+        "candidate": "baselines/best_conv2_kaggle_2_300927.npy",
+        "scores": "results/kaggle/conv2_300_to_1000_20261117_151220_861789Z/local_verification/first/network.csv",
+        "routes": "results/kaggle/conv2_300_to_1000_20261117_151220_861789Z/local_verification/first/network_routes.json"
+      },
+      {
+        "method": "mask_set_1_unadapted",
+        "fitness": 2.191229593753815,
+        "collected": 28,
+        "candidate_fingerprint": "4f07332dfa75945738782e62e27120a4751fc3cb3fc44222d17d4e9ec4820ce0",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/collection/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/collection/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/collection/network_routes.json"
+      },
+      {
+        "method": "mask_set_1_100",
+        "fitness": 2.159912614027659,
+        "collected": 27,
+        "candidate_fingerprint": "94405a54dbad5cc7fe6937997eb64e0088b079873a9ded9d4473ce974514d779",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.920970150199764e-07,
+          "collection_flags_match": true
+        }
+      },
+      {
+        "method": "mask_set_1_300",
+        "fitness": 2.302916137377421,
+        "collected": 25,
+        "candidate_fingerprint": "1be9bf7bcabf2f0b95cf45c316b19e5e7d3e1923126b9dd8762ec36f91f29a55",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_300/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_300/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_300/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.741619646862148e-07,
+          "collection_flags_match": true
+        }
+      },
+      {
+        "method": "mask_set_2_unadapted",
+        "fitness": 2.1972851792971295,
+        "collected": 27,
+        "candidate_fingerprint": "f76be6a29b3b8f0917a30a29a2d197c4ad5601a5e7d30ed987103296ccdf812f",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/collection/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/collection/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/collection/network_routes.json"
+      },
+      {
+        "method": "mask_set_2_100",
+        "fitness": 2.1859198411305747,
+        "collected": 28,
+        "candidate_fingerprint": "2f2f037a8e6b453f47a4cde26b92148f0b144baac5f259d3b4a1cc8808c76c2e",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.908223235564833e-07,
+          "collection_flags_match": true
+        }
+      },
+      {
+        "method": "mask_set_2_300",
+        "fitness": 2.2319593985875446,
+        "collected": 25,
+        "candidate_fingerprint": "b22e5e39e9f22ada52c5469b22551a44075c8d592bfeb288f9d8396d8eac8ded",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_300/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_300/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_300/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 3.408297950535655e-07,
+          "collection_flags_match": true
+        }
+      },
+      {
+        "method": "original_masks_unadapted",
+        "fitness": 2.3009270747502644,
+        "collected": 28,
+        "candidate_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/collection/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/collection/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/collection/network_routes.json"
+      },
+      {
+        "method": "original_masks_100",
+        "fitness": 2.3286895513534547,
+        "collected": 27,
+        "candidate_fingerprint": "2574cd3db45ce897d36b6272d873d08dbb42aa848e5284fe46b954e7bc06b6d8",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/update_100/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/update_100/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/update_100/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.488345067774844e-07,
+          "collection_flags_match": true
+        }
+      },
+      {
+        "method": "original_masks_300",
+        "fitness": 2.341762538750966,
+        "collected": 25,
+        "candidate_fingerprint": "53db4051a8aa26ed52b8c9e12d9121a5690d2e58031a983db506977093081123",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/update_300/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/update_300/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/original_masks/update_300/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 1.9763322800514516e-07,
+          "collection_flags_match": true
+        }
+      }
+    ],
+    "collection_winner": {
+      "method": "mask_set_2_100",
+      "fitness": 2.1859198411305747,
+      "collected": 28,
+      "candidate_fingerprint": "2f2f037a8e6b453f47a4cde26b92148f0b144baac5f259d3b4a1cc8808c76c2e",
+      "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/candidate.npy",
+      "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/network.csv",
+      "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.908223235564833e-07,
+        "collection_flags_match": true
+      }
+    },
+    "fitness_winner": {
+      "method": "mask_set_1_100",
+      "fitness": 2.159912614027659,
+      "collected": 27,
+      "candidate_fingerprint": "94405a54dbad5cc7fe6937997eb64e0088b079873a9ded9d4473ce974514d779",
+      "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/candidate.npy",
+      "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/network.csv",
+      "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.920970150199764e-07,
+        "collection_flags_match": true
+      }
+    },
+    "protected": {
+      "collection": "baselines/best_joint_28_2_185920.npy",
+      "fitness": "baselines/best_joint_27_2_159913.npy"
+    },
+    "confirmations": {
+      "2f2f037a8e6b453f47a4cde26b92148f0b144baac5f259d3b4a1cc8808c76c2e": {
+        "method": "mask_set_2_100",
+        "fitness": 2.1859198411305747,
+        "collected": 28,
+        "candidate_fingerprint": "2f2f037a8e6b453f47a4cde26b92148f0b144baac5f259d3b4a1cc8808c76c2e",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_2_100/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_2_100/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_2_100/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.908223235564833e-07,
+          "collection_flags_match": true
+        }
+      },
+      "94405a54dbad5cc7fe6937997eb64e0088b079873a9ded9d4473ce974514d779": {
+        "method": "mask_set_1_100",
+        "fitness": 2.159912614027659,
+        "collected": 27,
+        "candidate_fingerprint": "94405a54dbad5cc7fe6937997eb64e0088b079873a9ded9d4473ce974514d779",
+        "candidate": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_1_100/candidate.npy",
+        "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_1_100/network.csv",
+        "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_1_100/network_routes.json",
+        "route_verification": {
+          "cases": 30,
+          "maximum_route_fitness_error": 2.920970150199764e-07,
+          "collection_flags_match": true
+        }
+      }
+    },
+    "public_fitness_if_target_met": null,
+    "minutes_this_invocation": 18.968785641666667,
+    "note": "Current-physics native journeys labelled without overrides; matched case/window schedule and training budget. Masks differ between arms, steering/state/memory adapt. All native exports evaluated on all 30 known cases. Original reference preserved."
+  },
+  "deadline_native_results": [
+    {
+      "method": "deadline_masks_100",
+      "fitness": 2.1849127292633055,
+      "collected": 28,
+      "candidate_fingerprint": "90bbec34d80cf354d766aa54672507d79c848c366290324bb9b364344136d7f8",
+      "candidate": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/candidate.npy",
+      "scores": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/network.csv",
+      "routes": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.285846623095722e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "method": "deadline_masks_300",
+      "fitness": 2.13803205092748,
+      "collected": 27,
+      "candidate_fingerprint": "4d95e543d3e893592d4aaa51d4a3c9581e072584a4bf9036efa13351cae2e094",
+      "candidate": "results/predictive/joint_masks_20261118_170137_220324Z/native_300/candidate.npy",
+      "scores": "results/predictive/joint_masks_20261118_170137_220324Z/native_300/network.csv",
+      "routes": "results/predictive/joint_masks_20261118_170137_220324Z/native_300/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.480722383069178e-07,
+        "collection_flags_match": true
+      }
+    }
+  ],
+  "verified_records": [
+    {
+      "file": "baselines/best_joint_28_2_185920.npy",
+      "role": "Verified joint mask/steering checkpoint",
+      "roles": [
+        "collection"
+      ],
+      "source": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/candidate.npy",
+      "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/network.csv",
+      "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_2/update_100/network_routes.json",
+      "candidate_fingerprint": "2f2f037a8e6b453f47a4cde26b92148f0b144baac5f259d3b4a1cc8808c76c2e",
+      "file_sha256": "acf166002075884e0e9228a1629663219b54f973ba04239caa371ce93bbf681c",
+      "mean_scenario_fitness": 2.1859198411305747,
+      "collected": 28,
+      "confirmation": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_2_100/network_routes.json",
+      "confirmation_passed": true,
+      "torch_version": "2.14.1+cpu",
+      "numpy_version": "2.5.4",
+      "known_scenarios_only": true,
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.908223235564833e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "file": "baselines/best_joint_27_2_159913.npy",
+      "role": "Verified joint mask/steering checkpoint",
+      "roles": [
+        "fitness"
+      ],
+      "source": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/candidate.npy",
+      "scores": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/network.csv",
+      "routes": "results/predictive/joint_adaptation_20261118_165046_423029Z/mask_set_1/update_100/network_routes.json",
+      "candidate_fingerprint": "94405a54dbad5cc7fe6937997eb64e0088b079873a9ded9d4473ce974514d779",
+      "file_sha256": "bb15d158632322c23e663dba9a8411cd9b7acc73741d6b0bc0c05e4a7a3c4227",
+      "mean_scenario_fitness": 2.159912614027659,
+      "collected": 27,
+      "confirmation": "results/predictive/joint_adaptation_20261118_165046_423029Z/confirmations/mask_set_1_100/network_routes.json",
+      "confirmation_passed": true,
+      "torch_version": "2.14.1+cpu",
+      "numpy_version": "2.5.4",
+      "known_scenarios_only": true,
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.920970150199764e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "file": "baselines/best_deadline_28_2_184913.npy",
+      "role": "Verified collection selection from deadline mask fitting",
+      "source": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/candidate.npy",
+      "scores": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/network.csv",
+      "routes": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/network_routes.json",
+      "candidate_fingerprint": "90bbec34d80cf354d766aa54672507d79c848c366290324bb9b364344136d7f8",
+      "file_sha256": "573ec730b8ff5de59acf536551162923a6cef6fe3cecd9e749069cf012a793ab",
+      "mean_scenario_fitness": 2.1849127292633055,
+      "collected": 28,
+      "confirmation": "results/predictive/joint_masks_20261118_170137_220324Z/confirmations/deadline_masks_100/network_routes.json",
+      "confirmation_passed": true,
+      "torch_version": "2.14.1+cpu",
+      "numpy_version": "2.5.4",
+      "known_scenarios_only": true,
+      "target_met": false,
+      "note": "Masks changed; NN weights retain the original 28-sample controller.",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.285846623095722e-07,
+        "collection_flags_match": true
+      }
+    },
+    {
+      "file": "baselines/best_deadline_27_2_138032.npy",
+      "role": "Verified fitness selection from deadline mask fitting",
+      "source": "results/predictive/joint_masks_20261118_170137_220324Z/native_300/candidate.npy",
+      "scores": "results/predictive/joint_masks_20261118_170137_220324Z/native_300/network.csv",
+      "routes": "results/predictive/joint_masks_20261118_170137_220324Z/native_300/network_routes.json",
+      "candidate_fingerprint": "4d95e543d3e893592d4aaa51d4a3c9581e072584a4bf9036efa13351cae2e094",
+      "file_sha256": "d1437e6dee2110835e6da1e8075edfabbb85f1d2777076374bd9fdd6d4ce4152",
+      "mean_scenario_fitness": 2.13803205092748,
+      "collected": 27,
+      "confirmation": "results/predictive/joint_masks_20261118_170137_220324Z/confirmations/deadline_masks_300/network_routes.json",
+      "confirmation_passed": true,
+      "torch_version": "2.14.1+cpu",
+      "numpy_version": "2.5.4",
+      "known_scenarios_only": true,
+      "target_met": false,
+      "note": "Masks changed; NN weights retain the original 28-sample controller.",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.480722383069178e-07,
+        "collection_flags_match": true
+      }
+    }
+  ],
+  "kaggle_run_status": "prepared; mechanics checked; performance run not started"
+}

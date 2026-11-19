@@ -2,6 +2,14 @@
 
 ESA's SpOC2 Morphing Rovers simulator and our learning experiments.
 
+## Completion target
+
+Collect **all 30 samples** with an exported native rover and mean fitness
+**at or below 2.10**. Keep any lower score with all 30. Confirm the saved candidate
+with an independent full repeat and the public fitness entry point. Teacher
+overrides do not satisfy completion. See `docs/project_target.json` and
+`docs/guides/joint_mask_steering.md`.
+
 ## Start here
 
 Our current mask work is in **`searches/masks/`**. Predictive steering and imitation
@@ -9,6 +17,8 @@ training live together in **`searches/predictive/`**.
 
 | Task | Open this file |
 |---|---|
+| Fit new forms and adapt the steering network to their dynamics | `docs/guides/joint_mask_steering.md` |
+| Search terrain-derived mask shapes by actual journey fitness | `searches/masks/search_mask_shape_missions.py` |
 | Refine masks using the current 28-sample NN routes | `searches/masks/refine_native_journey_masks.py` |
 | Continue conv2 on Kaggle from update 300 | `docs/guides/conv2_kaggle_continuation.md` |
 | Continue saved conv2 and control models with Adam state | `searches/predictive/continue_conv2_training.py` |
@@ -98,16 +108,15 @@ contains the external repository we examined.
 
 ## Current saved network
 
-Best verified saved NN fitness: **2.300927 / 28 samples**.
-Candidate: `baselines/best_conv2_kaggle_2_300927.npy`.
+Best verified saved NN fitness: **2.138032 / 27 samples**.
+Candidate: `baselines/best_deadline_27_2_138032.npy`.
 
-Best retained collection choice: **2.300927 / 28 samples**.
-Candidate: `baselines/best_conv2_kaggle_2_300927.npy`.
+Preferred collection choice: **2.184913 / 28 samples**.
+Candidate: `baselines/best_deadline_28_2_184913.npy`.
 
-The matched lin2 test compares 5,321 with 15,561 trainable values on the same
-old/own-journey examples and 25/100/300-update budget. CNN, masks, morph-output
-row and configuration stay fixed. Learning lin2 does not beat the best matched control in this budget. Keep the separately selected fitness and collection choices.
-See Obsidian experiment 53 for all six actual journey results and checks.
+Both have exact independent all-30 score/route confirmations. The 30-sample,
+<=2.10 completion target is not met. The larger joint CNN/forms comparison
+completed without a new trained improvement; see Obsidian experiment 61.
 
 New selected records are independently repeated after saving and loading.
 The immutable `WORKING_BASELINE` remains at **3.099549 / 20**. All previous
@@ -353,3 +362,22 @@ See completed Obsidian experiment 56. Previous candidates are preserved.
 Four small mask candidates fail to beat **2.300927 / 28**. All four forms are
 used regularly. The two failed cases still finish over 1,000 units away after
 500 steps. Keep the current rover; see Obsidian experiment 57 and its plots.
+
+## Mission-guided mask shapes, 18 November 2026
+
+Eight shape controls, ten complete native candidate evaluations. Keep the original **2.300927 / 28** rover. None of the ten tested candidates improves mean fitness. This pilot does not justify a larger Kaggle run of the same search setup.
+See Obsidian experiment 58 and `docs/guides/mask_shape_missions.md`.
+
+## All-terrain mask comparison, 18 November 2026
+
+The same eight-control pilot now uses all 9,506 recorded patches. Keep the current **2.300927 / 28** rover. The broader basis does not produce a selected improvement in this pilot.
+See completed Obsidian experiment 59 and `--terrain-set all` in the mask-shape runner.
+
+## Joint Kaggle comparison, 19 November 2026
+
+The original/deadline-form conv2 comparison completed. All nine newly trained
+checkpoints worsen their own starting fitness. Keep local **2.184913 / 28** and
+the separate **2.138032 / 27** record. Kaggle's **2.181894 / 28** selection is an
+existing candidate measured in that runtime, not a new trained model. The
+30/30 and <=2.10 target remains unmet. See Obsidian experiment 61 and
+`searches/diagnostics/inspect_joint_kaggle_results.py` for the audited import.

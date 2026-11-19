@@ -1,0 +1,9 @@
+{
+  "required_collected_samples": 30,
+  "total_scenarios": 30,
+  "maximum_mean_fitness": 2.1,
+  "lower_fitness_with_all_30_is_preferred": true,
+  "evaluation": "Exported native challenge candidate on all 30 scenarios, with save/load and independent repeat",
+  "teacher_override_counts_as_completion": false,
+  "set_by_user_on": "2026-11-18"
+}

@@ -14,21 +14,19 @@ evidence behind each decision.
 [[01 - How to use these notes|How this works]] · [[Project map.canvas|Visual map]] · [[02 - Learning questions|My questions]]
 
 > [!success] Current milestone
-> Current native mask checks complete; keep the 28-sample rover.
-> [[57 - Refine masks on the 28-sample network|Mask results and remaining slow journeys]].
+> [[61 - Joint CNN and mask Kaggle results|Kaggle comparison completed and audited]].
 
-> [!important] Saved network and teacher are separate
-> Best saved NN fitness: **2.300927 / 28 samples**.
-> Best collection choice: **2.300927 / 28 samples**.
-> Working reference: **3.099549 / 20**. Earlier checkpoints are preserved.
-> Four-step teacher: **1.738586 / 28**, requiring an external steering override.
+> [!important] Target and retained local records
+> Finish at **30/30 samples and fitness <=2.10**. The target is not met.
+> Collection choice: **2.184913 / 28**. Separate fitness choice: **2.138032 / 27**.
+> Kaggle's 2.181894 / 28 winner is an already-preserved candidate measured in a different runtime.
 
 ## Right now
 
-[[57 - Refine masks on the 28-sample network|Four small mask candidates do not improve full missions]].
-Keep the 500-update saved NN at **2.300927 / 28 samples**.
-The two failures exhaust 500 steps over 1,000 units from their targets;
-all four forms are used regularly. See the new mask diagnostics before another search.
+All nine new conv2/steering checkpoints worsen their own starting fitness.
+[[61 - Joint CNN and mask Kaggle results|Inspect the results and two remaining deadline failures]].
+Focus the next proposal on actual speed/progress while protecting existing
+collections. Earlier baselines and the working reference are preserved.
 
 ## Experiment register
 This table reads the properties at the top of the experiment notes.
@@ -141,6 +139,10 @@ This table reads the properties at the top of the experiment notes.
 
 | Native mask refinement | Four new candidates do not beat 2.300927 / 28; slow progress remains in two failures | [[57 - Refine masks on the 28-sample network]] |
 
+| Mission-guided mask shapes | baseline; retained 2.300927 / 28 | [[58 - Search mask shapes using actual mission fitness]] |
+
+| Broader terrain basis | baseline; retained 2.300927 / 28 | [[59 - Compare all terrain with difficult-only mask directions]] |
+
 ## Understand the pieces
 - [[Algorithms in this project]] — where control, planning and optimization fit.
 - [[Chromosome and output layer]] — which numbers define the design?
@@ -163,3 +165,7 @@ Use [[Experiment template|the experiment template]]. Record the question, change
 results, decision, and a connection to the idea that explains it.
 
 Your original pasted note is preserved in [[Original experiment log]].
+
+| Joint forms and steering | New verified records: 2.184913 / 28; 2.138032 / 27; target unmet | [[60 - Co-adapt masks and steering toward 30 samples]] |
+
+| Kaggle joint CNN/forms | No new improvement; remaining failures are distant deadline misses | [[61 - Joint CNN and mask Kaggle results]] |

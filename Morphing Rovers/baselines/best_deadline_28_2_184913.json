@@ -1,0 +1,17 @@
+{
+  "role": "Verified collection selection from deadline mask fitting",
+  "source": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/candidate.npy",
+  "scores": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/network.csv",
+  "routes": "results/predictive/joint_masks_20261118_170137_220324Z/native_100/network_routes.json",
+  "candidate_fingerprint": "90bbec34d80cf354d766aa54672507d79c848c366290324bb9b364344136d7f8",
+  "file_sha256": "573ec730b8ff5de59acf536551162923a6cef6fe3cecd9e749069cf012a793ab",
+  "mean_scenario_fitness": 2.1849127292633055,
+  "collected": 28,
+  "confirmation": "results/predictive/joint_masks_20261118_170137_220324Z/confirmations/deadline_masks_100/network_routes.json",
+  "confirmation_passed": true,
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "known_scenarios_only": true,
+  "target_met": false,
+  "note": "Masks changed; NN weights retain the original 28-sample controller."
+}

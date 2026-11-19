@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "arm": "source",
+      "real_optimizer_updates": 2,
+      "conv2_gradient_norm": 0.8930143713951111,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "conv2.weight": 896,
+        "conv2.bias": 7,
+        "lin3.weight": 1599,
+        "lin3.bias": 40,
+        "lin4.weight": 1588,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      },
+      "exported_predictions_exact": true
+    },
+    {
+      "arm": "mask_1",
+      "real_optimizer_updates": 2,
+      "conv2_gradient_norm": 0.8930143713951111,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "conv2.weight": 896,
+        "conv2.bias": 7,
+        "lin3.weight": 1599,
+        "lin3.bias": 40,
+        "lin4.weight": 1588,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      },
+      "exported_predictions_exact": true
+    },
+    {
+      "arm": "mask_2",
+      "real_optimizer_updates": 2,
+      "conv2_gradient_norm": 0.8930143713951111,
+      "changed_parameters": {
+        "inp.weight": 360,
+        "inp.bias": 40,
+        "conv2.weight": 896,
+        "conv2.bias": 7,
+        "lin3.weight": 1599,
+        "lin3.bias": 40,
+        "lin4.weight": 1588,
+        "lin4.bias": 40,
+        "recurr.weight": 1600,
+        "output.weight": 40,
+        "output.bias": 1
+      },
+      "exported_predictions_exact": true
+    }
+  ],
+  "no_new_mission_journeys": true,
+  "audit_data": "C:\\Users\\artga\\OneDrive\\Desktop\\Projekti\\Morphing Rovers\\results\\predictive\\joint_adaptation_20261118_165046_423029Z\\mask_set_1\\collection\\training_examples.npz",
+  "note": "Mechanics audit uses native observations of the same NN. No performance claim for new forms."
+}

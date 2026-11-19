@@ -1,0 +1,1290 @@
+{
+  "archive_sha256": "b184b6a47a665a9bbcfd648886f7c2d825379c84018e980bbe3a9e547b2025d2",
+  "original_archive": "C:\\Users\\artga\\Downloads\\joint_rover_results.zip",
+  "analysis_torch_version": "2.14.1+cpu",
+  "analysis_numpy_version": "2.5.4",
+  "kaggle_runtime": {
+    "manifest_sha256": "42c84299ae629c57055abcba5ce91f7c7982d8e6b713d19be996b79587fc4e85",
+    "torch_version": "2.11.0+cpu",
+    "numpy_version": "2.1.3",
+    "source_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6"
+  },
+  "complete": true,
+  "target_met": false,
+  "rows_verified": 15,
+  "independent_confirmations_verified": 3,
+  "results": [
+    {
+      "method": "protected_reference",
+      "fitness": 2.301502251625061,
+      "collected": 28,
+      "candidate_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+      "candidate": "joint_inputs/source.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/fresh_reference/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/fresh_reference/network_routes.json",
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.8525371265075705e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1153.9924689651934,
+          "final_distance": 1153.9924689651934,
+          "movement_steps": 500,
+          "path_length": 2363.9640325727933,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9813731902319704,
+          "mean_speed_factor": 0.4298116422859624,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6424992371028533
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 1013.9954328208777,
+          "final_distance": 1013.9954328208777,
+          "movement_steps": 500,
+          "path_length": 2501.4908463219667,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9865087232087033,
+          "mean_speed_factor": 0.4548165175130849,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6405948006289359
+        }
+      ]
+    },
+    {
+      "method": "mask_set_1_unadapted",
+      "fitness": 2.1849127213160195,
+      "collected": 28,
+      "candidate_fingerprint": "90bbec34d80cf354d766aa54672507d79c848c366290324bb9b364344136d7f8",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_1/collection/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_1/collection/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_1/collection/network_routes.json",
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.285846623095722e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 975.8833545515884,
+          "final_distance": 975.8833545515884,
+          "movement_steps": 500,
+          "path_length": 2544.799420026359,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9816255139775718,
+          "mean_speed_factor": 0.46269080364115617,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6423340846982517
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 670.3829171491577,
+          "final_distance": 670.3829171491577,
+          "movement_steps": 500,
+          "path_length": 2847.0989110237124,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9874455171577449,
+          "mean_speed_factor": 0.5176543474588567,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6399870654956153
+        }
+      ]
+    },
+    {
+      "method": "mask_set_1_100",
+      "fitness": 2.2073885917663576,
+      "collected": 26,
+      "candidate_fingerprint": "4ed95b23d2df673701fff2396e8ecde6acebd0bd1f546a393ca0a4bbb1a32430",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_100/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_100/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.1850974274428836e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.1850974274428836e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1323.0100887678575,
+          "final_distance": 1323.0100887678575,
+          "movement_steps": 500,
+          "path_length": 2191.5182696217507,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.981471765146714,
+          "mean_speed_factor": 0.39845786720395465,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6424347071695743
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 632.9851230193084,
+          "final_distance": 632.9851230193084,
+          "movement_steps": 500,
+          "path_length": 2891.6530202367467,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9851641364950754,
+          "mean_speed_factor": 0.5257550945884994,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6414691069763119
+        },
+        {
+          "map": 6,
+          "scenario": 3,
+          "initial_distance": 2097.6653689280374,
+          "closest_distance": 6.6000855097144235,
+          "final_distance": 31.8898945079463,
+          "movement_steps": 500,
+          "path_length": 4497.4285088462275,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.4593236936077603,
+          "mean_speed_factor": 0.8177142743356777,
+          "estimated_factor_needed_for_same_route_efficiency": 0.8279625014844367
+        },
+        {
+          "map": 6,
+          "scenario": 5,
+          "initial_distance": 2340.2991261802413,
+          "closest_distance": 46.684976391023156,
+          "final_distance": 46.684976391023156,
+          "movement_steps": 500,
+          "path_length": 2331.7456178220664,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9836468147548341,
+          "mean_speed_factor": 0.42395374869492114,
+          "estimated_factor_needed_for_same_route_efficiency": 0.4314739971456572
+        }
+      ]
+    },
+    {
+      "method": "mask_set_1_300",
+      "fitness": 2.5514531175295514,
+      "collected": 22,
+      "candidate_fingerprint": "edf114afe4ab57919d48fb727dd3c9a647e9ddca00ee96d3464e1d91aecab129",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_300/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_300/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_300/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.5039220369625923e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.5039220369625923e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 1,
+          "scenario": 1,
+          "initial_distance": 1527.732960958819,
+          "closest_distance": 10.27401394187776,
+          "final_distance": 37.70121360206953,
+          "movement_steps": 500,
+          "path_length": 3535.5633149099635,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.42144111550006125,
+          "mean_speed_factor": 0.6428296936199934,
+          "estimated_factor_needed_for_same_route_efficiency": 0.656506235387208
+        },
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1168.7532227001107,
+          "final_distance": 1168.7532227001107,
+          "movement_steps": 500,
+          "path_length": 2358.66712163048,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9773189906133001,
+          "mean_speed_factor": 0.42884856756917816,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6451645083060904
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 1374.7104683870505,
+          "final_distance": 1374.7104683870505,
+          "movement_steps": 500,
+          "path_length": 2227.396753134356,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9459596735032477,
+          "mean_speed_factor": 0.4049812278426102,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6680542274304632
+        },
+        {
+          "map": 5,
+          "scenario": 3,
+          "initial_distance": 1355.38506290648,
+          "closest_distance": 6.472835422031987,
+          "final_distance": 35.00490529224197,
+          "movement_steps": 500,
+          "path_length": 2930.640553687702,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.4505431947131043,
+          "mean_speed_factor": 0.5328437370341276,
+          "estimated_factor_needed_for_same_route_efficiency": 0.5445487615599162
+        },
+        {
+          "map": 5,
+          "scenario": 5,
+          "initial_distance": 2164.0070152814906,
+          "closest_distance": 225.59586972639636,
+          "final_distance": 225.59586972639636,
+          "movement_steps": 361,
+          "path_length": 1996.7897439304768,
+          "final_position_in_bounds": false,
+          "failure_reason": "map border termination",
+          "net_progress_per_path_length": 0.9707637729245994,
+          "mean_speed_factor": 0.5028430480812079,
+          "estimated_factor_needed_for_same_route_efficiency": 0.40418165862050304
+        },
+        {
+          "map": 6,
+          "scenario": 3,
+          "initial_distance": 2097.6653689280374,
+          "closest_distance": 12.985771742152869,
+          "final_distance": 38.43376677166237,
+          "movement_steps": 500,
+          "path_length": 4466.107132743964,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.46107975938570667,
+          "mean_speed_factor": 0.8120194786807208,
+          "estimated_factor_needed_for_same_route_efficiency": 0.8248091281587095
+        },
+        {
+          "map": 6,
+          "scenario": 4,
+          "initial_distance": 1871.8172987767796,
+          "closest_distance": 10.340391744050434,
+          "final_distance": 64.46596882750306,
+          "movement_steps": 500,
+          "path_length": 4541.91257784868,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.3979273706772546,
+          "mean_speed_factor": 0.8258022868815781,
+          "estimated_factor_needed_for_same_route_efficiency": 0.8525161470826571
+        },
+        {
+          "map": 6,
+          "scenario": 5,
+          "initial_distance": 2340.2991261802413,
+          "closest_distance": 10.208963253290584,
+          "final_distance": 22.97778237831024,
+          "movement_steps": 500,
+          "path_length": 2494.486639309894,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9289772521864554,
+          "mean_speed_factor": 0.45354302532907165,
+          "estimated_factor_needed_for_same_route_efficiency": 0.4568658941249047
+        }
+      ]
+    },
+    {
+      "method": "mask_set_1_500",
+      "fitness": 2.6255574226379395,
+      "collected": 21,
+      "candidate_fingerprint": "0a4d0ec8bccfc68e71566b17a912fca48e6fdff56689eafa93e13bdee8e84d88",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_500/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_500/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_1/update_500/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.184921469947312e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 5.184921469947312e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 1,
+          "scenario": 1,
+          "initial_distance": 1527.732960958819,
+          "closest_distance": 7.8496005335157895,
+          "final_distance": 256.72542596034754,
+          "movement_steps": 500,
+          "path_length": 3407.895528161658,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.37295965339762005,
+          "mean_speed_factor": 0.6196173687566651,
+          "estimated_factor_needed_for_same_route_efficiency": 0.741846249731892
+        },
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1368.6485465373285,
+          "final_distance": 1368.6485465373285,
+          "movement_steps": 500,
+          "path_length": 2219.700487606405,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9484499635974156,
+          "mean_speed_factor": 0.4035819068375282,
+          "estimated_factor_needed_for_same_route_efficiency": 0.664802098410827
+        },
+        {
+          "map": 2,
+          "scenario": 3,
+          "initial_distance": 1980.3187492208494,
+          "closest_distance": 7.769854732087352,
+          "final_distance": 41.72430468112623,
+          "movement_steps": 500,
+          "path_length": 2587.2468845218245,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.7492885414752425,
+          "mean_speed_factor": 0.47040852445851356,
+          "estimated_factor_needed_for_same_route_efficiency": 0.4790771851470286
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 448.7222027965007,
+          "final_distance": 448.7222027965007,
+          "movement_steps": 500,
+          "path_length": 3139.2598127190504,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9661563399942648,
+          "mean_speed_factor": 0.5707745114034637,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6540891289564345
+        },
+        {
+          "map": 3,
+          "scenario": 4,
+          "initial_distance": 1567.28983616057,
+          "closest_distance": 7.1048834651024215,
+          "final_distance": 13.030872265490515,
+          "movement_steps": 500,
+          "path_length": 2009.402841185989,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.7734929661877683,
+          "mean_speed_factor": 0.3653459711247253,
+          "estimated_factor_needed_for_same_route_efficiency": 0.3669986563691791
+        },
+        {
+          "map": 5,
+          "scenario": 1,
+          "initial_distance": 1787.633629762492,
+          "closest_distance": 1374.134937056039,
+          "final_distance": 1374.134937056039,
+          "movement_steps": 128,
+          "path_length": 443.5935879142036,
+          "final_position_in_bounds": false,
+          "failure_reason": "map border termination",
+          "net_progress_per_path_length": 0.9321566045414271,
+          "mean_speed_factor": 0.31505226414361054,
+          "estimated_factor_needed_for_same_route_efficiency": 0.3475096197906601
+        },
+        {
+          "map": 6,
+          "scenario": 2,
+          "initial_distance": 1074.476616776745,
+          "closest_distance": 8.948981299064155,
+          "final_distance": 294.2521554426983,
+          "movement_steps": 500,
+          "path_length": 3147.2161354163773,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.24790939921602267,
+          "mean_speed_factor": 0.5722211155302505,
+          "estimated_factor_needed_for_same_route_efficiency": 0.7836269072166514
+        },
+        {
+          "map": 6,
+          "scenario": 3,
+          "initial_distance": 2097.6653689280374,
+          "closest_distance": 6.799529440810965,
+          "final_distance": 369.5880491299121,
+          "movement_steps": 500,
+          "path_length": 4351.73078495049,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.397101154734641,
+          "mean_speed_factor": 0.7912237790819072,
+          "estimated_factor_needed_for_same_route_efficiency": 0.9576975282398409
+        },
+        {
+          "map": 6,
+          "scenario": 5,
+          "initial_distance": 2340.2991261802413,
+          "closest_distance": 341.9289573457348,
+          "final_distance": 341.9289573457348,
+          "movement_steps": 500,
+          "path_length": 2104.1108086277354,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9497456886017371,
+          "mean_speed_factor": 0.3825656015686792,
+          "estimated_factor_needed_for_same_route_efficiency": 0.4468754404841904
+        }
+      ]
+    },
+    {
+      "method": "mask_set_2_unadapted",
+      "fitness": 2.138032035032908,
+      "collected": 27,
+      "candidate_fingerprint": "4d95e543d3e893592d4aaa51d4a3c9581e072584a4bf9036efa13351cae2e094",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_2/collection/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_2/collection/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_2/collection/network_routes.json",
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.436703761572346e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 885.6512152915302,
+          "final_distance": 885.6512152915302,
+          "movement_steps": 500,
+          "path_length": 2633.4352415500207,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9828501331932585,
+          "mean_speed_factor": 0.47880640755454923,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6415337443040794
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 292.49431704881914,
+          "final_distance": 292.49431704881914,
+          "movement_steps": 500,
+          "path_length": 3245.2738155348625,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9827348439533052,
+          "mean_speed_factor": 0.5900497846427023,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6430548003369795
+        },
+        {
+          "map": 5,
+          "scenario": 5,
+          "initial_distance": 2164.0070152814906,
+          "closest_distance": 1.8016945804572344,
+          "final_distance": 1.8016945804572344,
+          "movement_steps": 430,
+          "path_length": 2209.5021902717926,
+          "final_position_in_bounds": false,
+          "failure_reason": "map border termination",
+          "net_progress_per_path_length": 0.9785938797530945,
+          "mean_speed_factor": 0.4671251987889625,
+          "estimated_factor_needed_for_same_route_efficiency": 0.4009476453790597
+        }
+      ]
+    },
+    {
+      "method": "mask_set_2_100",
+      "fitness": 2.14262748559316,
+      "collected": 27,
+      "candidate_fingerprint": "b943574c99452e7afd322c1d9d78abf178992c7aaa69748b158f661d3c2ca0f5",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_100/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_100/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.287126723565791e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.287126723565791e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 1,
+          "scenario": 4,
+          "initial_distance": 2524.4077027777726,
+          "closest_distance": 8.753936495594644,
+          "final_distance": 56.39984408296025,
+          "movement_steps": 500,
+          "path_length": 3243.075710509237,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.7610084003580906,
+          "mean_speed_factor": 0.5896501291834977,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6016915311059623
+        },
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1095.750485575237,
+          "final_distance": 1095.750485575237,
+          "movement_steps": 500,
+          "path_length": 2413.405212273898,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.985401413544164,
+          "mean_speed_factor": 0.4388009476861633,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6398727639017894
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 301.9221949442133,
+          "final_distance": 301.9221949442133,
+          "movement_steps": 500,
+          "path_length": 3215.6338237377067,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9888612799525578,
+          "mean_speed_factor": 0.5846606952250376,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6390707894770684
+        }
+      ]
+    },
+    {
+      "method": "mask_set_2_300",
+      "fitness": 2.214915092786153,
+      "collected": 26,
+      "candidate_fingerprint": "3326ff2c68516cbd7101595b2ea560eb867fa34f631de312976f1d34ed9235df",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_300/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_300/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_300/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 1.908024191976665e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 1.908024191976665e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1069.5969103107157,
+          "final_distance": 1069.5969103107157,
+          "movement_steps": 500,
+          "path_length": 2448.74842550558,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9818593277493033,
+          "mean_speed_factor": 0.44522698645556,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6421811233209845
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 773.3207506934422,
+          "final_distance": 773.3207506934422,
+          "movement_steps": 500,
+          "path_length": 2770.426724331621,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.977617346549455,
+          "mean_speed_factor": 0.5037139498784765,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6464209755412894
+        },
+        {
+          "map": 5,
+          "scenario": 5,
+          "initial_distance": 2164.0070152814906,
+          "closest_distance": 10.674025318247287,
+          "final_distance": 10.674025318247287,
+          "movement_steps": 384,
+          "path_length": 2188.313346551166,
+          "final_position_in_bounds": false,
+          "failure_reason": "map border termination",
+          "net_progress_per_path_length": 0.9840149233458486,
+          "mean_speed_factor": 0.5180666066645753,
+          "estimated_factor_needed_for_same_route_efficiency": 0.3987387818624156
+        },
+        {
+          "map": 6,
+          "scenario": 3,
+          "initial_distance": 2097.6653689280374,
+          "closest_distance": 8.017931169549867,
+          "final_distance": 34.10296294492719,
+          "movement_steps": 500,
+          "path_length": 4426.527538592601,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.46618085801838544,
+          "mean_speed_factor": 0.8048231888350184,
+          "estimated_factor_needed_for_same_route_efficiency": 0.8157838053821458
+        }
+      ]
+    },
+    {
+      "method": "mask_set_2_500",
+      "fitness": 2.153530645370483,
+      "collected": 26,
+      "candidate_fingerprint": "7c228e0ff71cd194c21a701e3f50d7bd903872de251f5f5a0e8c7df6ec7cbcc0",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_500/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_500/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_2/update_500/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.610387266344105e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.610387266344105e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 1,
+          "scenario": 4,
+          "initial_distance": 2524.4077027777726,
+          "closest_distance": 9.441828215413963,
+          "final_distance": 89.85655143970413,
+          "movement_steps": 500,
+          "path_length": 3583.9127374536115,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.6792997848122355,
+          "mean_speed_factor": 0.6516204977188385,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6740651474260722
+        },
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1169.4856257410709,
+          "final_distance": 1169.4856257410709,
+          "movement_steps": 500,
+          "path_length": 2347.407604483667,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9816947696097285,
+          "mean_speed_factor": 0.426801382633394,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6422887699482207
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 389.1684265647109,
+          "final_distance": 389.1684265647109,
+          "movement_steps": 500,
+          "path_length": 3132.242671550502,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9873339557208208,
+          "mean_speed_factor": 0.5694986675546367,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6400593793021301
+        },
+        {
+          "map": 6,
+          "scenario": 5,
+          "initial_distance": 2340.2991261802413,
+          "closest_distance": 145.15613043167315,
+          "final_distance": 145.15613043167315,
+          "movement_steps": 500,
+          "path_length": 2234.91960654485,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9822022185139017,
+          "mean_speed_factor": 0.4063490193717909,
+          "estimated_factor_needed_for_same_route_efficiency": 0.4321085973355038
+        }
+      ]
+    },
+    {
+      "method": "original_masks_unadapted",
+      "fitness": 2.301502251625061,
+      "collected": 28,
+      "candidate_fingerprint": "2a6306b04805c389df627927c81494df638fa926bcec8a096400cd54b667f0f6",
+      "candidate": "results/predictive/joint_cnn_kaggle/fresh_reference/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/fresh_reference/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/fresh_reference/network_routes.json",
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.8525371265075705e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1153.9924689651934,
+          "final_distance": 1153.9924689651934,
+          "movement_steps": 500,
+          "path_length": 2363.9640325727933,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9813731902319704,
+          "mean_speed_factor": 0.4298116422859624,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6424992371028533
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 1013.9954328208777,
+          "final_distance": 1013.9954328208777,
+          "movement_steps": 500,
+          "path_length": 2501.4908463219667,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9865087232087033,
+          "mean_speed_factor": 0.4548165175130849,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6405948006289359
+        }
+      ]
+    },
+    {
+      "method": "original_masks_100",
+      "fitness": 2.3741413831710814,
+      "collected": 25,
+      "candidate_fingerprint": "f904bfccb2da0a80befda2098e7409fd64523b91b69846863604b1e757dcd8ec",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/original_masks/update_100/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/original_masks/update_100/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/original_masks/update_100/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.3096579404580098e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.3096579404580098e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 1,
+          "scenario": 4,
+          "initial_distance": 2524.4077027777726,
+          "closest_distance": 8.205328411542766,
+          "final_distance": 92.58174072645113,
+          "movement_steps": 500,
+          "path_length": 3277.5108274427353,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.7419734335244725,
+          "mean_speed_factor": 0.5959110595350428,
+          "estimated_factor_needed_for_same_route_efficiency": 0.617127634099929
+        },
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1281.326246217622,
+          "final_distance": 1281.326246217622,
+          "movement_steps": 500,
+          "path_length": 2238.2526308739953,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9796021757074848,
+          "mean_speed_factor": 0.4069550237952719,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6436608060632921
+        },
+        {
+          "map": 2,
+          "scenario": 4,
+          "initial_distance": 2067.6824701211012,
+          "closest_distance": 6.473736535026312,
+          "final_distance": 38.660167194608505,
+          "movement_steps": 500,
+          "path_length": 2473.2117502971932,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.8203997505198152,
+          "mean_speed_factor": 0.4496748636903988,
+          "estimated_factor_needed_for_same_route_efficiency": 0.45691305728253356
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 842.4307168582903,
+          "final_distance": 842.4307168582903,
+          "movement_steps": 500,
+          "path_length": 2672.0953058246905,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9877294612706032,
+          "mean_speed_factor": 0.48583551014994375,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6398030874260342
+        },
+        {
+          "map": 6,
+          "scenario": 5,
+          "initial_distance": 2340.2991261802413,
+          "closest_distance": 253.59552362584782,
+          "final_distance": 253.59552362584782,
+          "movement_steps": 500,
+          "path_length": 2135.2188368833004,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9772785657887307,
+          "mean_speed_factor": 0.3882216067060546,
+          "estimated_factor_needed_for_same_route_efficiency": 0.43428561497133383
+        }
+      ]
+    },
+    {
+      "method": "original_masks_300",
+      "fitness": 2.310452381769816,
+      "collected": 26,
+      "candidate_fingerprint": "d9fb937f6f36245f37fcc6b258143b09a6faf4adc7f4d3d1acbc5c7bddbcabd2",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/original_masks/update_300/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/original_masks/update_300/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/original_masks/update_300/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.5875798037588993e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.5875798037588993e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 1,
+          "scenario": 4,
+          "initial_distance": 2524.4077027777726,
+          "closest_distance": 7.606373983855733,
+          "final_distance": 86.0041846532589,
+          "movement_steps": 500,
+          "path_length": 3300.480664086065,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.7388025461436026,
+          "mean_speed_factor": 0.6000873934701937,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6197763015112256
+        },
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1242.163053971917,
+          "final_distance": 1242.163053971917,
+          "movement_steps": 500,
+          "path_length": 2276.9864739777777,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9801377235825657,
+          "mean_speed_factor": 0.4139975407232323,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6433091093897878
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 1037.209830783422,
+          "final_distance": 1037.209830783422,
+          "movement_steps": 500,
+          "path_length": 2474.2271445231554,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9879966551866112,
+          "mean_speed_factor": 0.4498594808223919,
+          "estimated_factor_needed_for_same_route_efficiency": 0.639630059013938
+        },
+        {
+          "map": 6,
+          "scenario": 5,
+          "initial_distance": 2340.2991261802413,
+          "closest_distance": 33.091482328167764,
+          "final_distance": 33.091482328167764,
+          "movement_steps": 500,
+          "path_length": 2360.1241105540867,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9775789474522211,
+          "mean_speed_factor": 0.4291134746461976,
+          "estimated_factor_needed_for_same_route_efficiency": 0.4341521715949242
+        }
+      ]
+    },
+    {
+      "method": "original_masks_500",
+      "fitness": 2.364376997947693,
+      "collected": 25,
+      "candidate_fingerprint": "82f84544f002ad18e2cbd20345f6b43e5637c9c6188b17bf0c7c38d2aa273c2f",
+      "candidate": "results/predictive/joint_cnn_kaggle/study/original_masks/update_500/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/study/original_masks/update_500/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/study/original_masks/update_500/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.047239904852006e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.047239904852006e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 1,
+          "scenario": 4,
+          "initial_distance": 2524.4077027777726,
+          "closest_distance": 6.767783975446436,
+          "final_distance": 44.0623828767834,
+          "movement_steps": 500,
+          "path_length": 3236.16290892057,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.7664463717397696,
+          "mean_speed_factor": 0.5883932561673764,
+          "estimated_factor_needed_for_same_route_efficiency": 0.5974225027076339
+        },
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1337.572531636922,
+          "final_distance": 1337.572531636922,
+          "movement_steps": 500,
+          "path_length": 2173.8820554901235,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.982735404698028,
+          "mean_speed_factor": 0.3952512828163861,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6416086395411613
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 1942.725999715768,
+          "final_distance": 1942.725999715768,
+          "movement_steps": 500,
+          "path_length": 1656.6601109838002,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9289847469765637,
+          "mean_speed_factor": 0.3012109292697819,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6802612862259709
+        },
+        {
+          "map": 5,
+          "scenario": 5,
+          "initial_distance": 2164.0070152814906,
+          "closest_distance": 2.5376305195403717,
+          "final_distance": 2.5376305195403717,
+          "movement_steps": 394,
+          "path_length": 2198.415454700659,
+          "final_position_in_bounds": false,
+          "failure_reason": "map border termination",
+          "net_progress_per_path_length": 0.983194227524324,
+          "mean_speed_factor": 0.5072486051455144,
+          "estimated_factor_needed_for_same_route_efficiency": 0.39907161869464386
+        },
+        {
+          "map": 6,
+          "scenario": 5,
+          "initial_distance": 2340.2991261802413,
+          "closest_distance": 383.7680099005284,
+          "final_distance": 383.7680099005284,
+          "movement_steps": 500,
+          "path_length": 1997.5535195843777,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9794636774922556,
+          "mean_speed_factor": 0.3631915490153414,
+          "estimated_factor_needed_for_same_route_efficiency": 0.433316755582514
+        }
+      ]
+    },
+    {
+      "method": "previous_reference_1",
+      "fitness": 2.181894091765086,
+      "collected": 28,
+      "candidate_fingerprint": "2f2f037a8e6b453f47a4cde26b92148f0b144baac5f259d3b4a1cc8808c76c2e",
+      "candidate": "results/predictive/joint_cnn_kaggle/previous_reference_1/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/previous_reference_1/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/previous_reference_1/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.908223235564833e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 2.908223235564833e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1163.754295775943,
+          "final_distance": 1163.754295775943,
+          "movement_steps": 500,
+          "path_length": 2349.629649964052,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9832056287952401,
+          "mean_speed_factor": 0.42720539090255494,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6413017862904722
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 548.0047148135077,
+          "final_distance": 548.0047148135077,
+          "movement_steps": 500,
+          "path_length": 2963.3071069800076,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9900199854481383,
+          "mean_speed_factor": 0.5387831103600014,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6383228299947182
+        }
+      ]
+    },
+    {
+      "method": "previous_reference_2",
+      "fitness": 2.1732486963272093,
+      "collected": 26,
+      "candidate_fingerprint": "94405a54dbad5cc7fe6937997eb64e0088b079873a9ded9d4473ce974514d779",
+      "candidate": "results/predictive/joint_cnn_kaggle/previous_reference_2/candidate.npy",
+      "scores": "results/predictive/joint_cnn_kaggle/previous_reference_2/network.csv",
+      "routes": "results/predictive/joint_cnn_kaggle/previous_reference_2/network_routes.json",
+      "route_verification": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.015507790138372e-07,
+        "collection_flags_match": true
+      },
+      "route_audit": {
+        "cases": 30,
+        "maximum_route_fitness_error": 3.015507790138372e-07,
+        "collection_flags_match": true
+      },
+      "failures": [
+        {
+          "map": 2,
+          "scenario": 1,
+          "initial_distance": 3473.923393204789,
+          "closest_distance": 1177.568229846005,
+          "final_distance": 1177.568229846005,
+          "movement_steps": 500,
+          "path_length": 2340.4600951681978,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9811554437948047,
+          "mean_speed_factor": 0.4255381991214905,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6426418260480053
+        },
+        {
+          "map": 3,
+          "scenario": 3,
+          "initial_distance": 3481.7379737442197,
+          "closest_distance": 664.2836795790881,
+          "final_distance": 664.2836795790881,
+          "movement_steps": 500,
+          "path_length": 2849.6037749771353,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9887179119096087,
+          "mean_speed_factor": 0.5181097772685701,
+          "estimated_factor_needed_for_same_route_efficiency": 0.6391634572919118
+        },
+        {
+          "map": 5,
+          "scenario": 5,
+          "initial_distance": 2164.0070152814906,
+          "closest_distance": 1.6098242938082155,
+          "final_distance": 1.6098242938082155,
+          "movement_steps": 453,
+          "path_length": 2194.488104827279,
+          "final_position_in_bounds": false,
+          "failure_reason": "map border termination",
+          "net_progress_per_path_length": 0.9853765833731313,
+          "mean_speed_factor": 0.4403949638425204,
+          "estimated_factor_needed_for_same_route_efficiency": 0.3981877776374818
+        },
+        {
+          "map": 6,
+          "scenario": 5,
+          "initial_distance": 2340.2991261802413,
+          "closest_distance": 129.66637268216056,
+          "final_distance": 129.66637268216056,
+          "movement_steps": 500,
+          "path_length": 2250.586782063757,
+          "final_position_in_bounds": true,
+          "failure_reason": "deadline",
+          "net_progress_per_path_length": 0.9822472837376931,
+          "mean_speed_factor": 0.40919759673886485,
+          "estimated_factor_needed_for_same_route_efficiency": 0.4320887723169331
+        }
+      ]
+    }
+  ],
+  "local_same_candidate_comparisons": [
+    {
+      "local_file": "baselines/best_deadline_28_2_184913.npy",
+      "local_fitness": 2.1849127292633055,
+      "local_collected": 28,
+      "kaggle_fitness": 2.1849127213160195,
+      "kaggle_collected": 28,
+      "same_candidate": true
+    },
+    {
+      "local_file": "baselines/best_deadline_27_2_138032.npy",
+      "local_fitness": 2.13803205092748,
+      "local_collected": 27,
+      "kaggle_fitness": 2.138032035032908,
+      "kaggle_collected": 27,
+      "same_candidate": true
+    },
+    {
+      "local_file": "baselines/best_joint_28_2_185920.npy",
+      "local_fitness": 2.1859198411305747,
+      "local_collected": 28,
+      "kaggle_fitness": 2.181894091765086,
+      "kaggle_collected": 28,
+      "same_candidate": true
+    },
+    {
+      "local_file": "baselines/best_joint_27_2_159913.npy",
+      "local_fitness": 2.159912614027659,
+      "local_collected": 27,
+      "kaggle_fitness": 2.1732486963272093,
+      "kaggle_collected": 26,
+      "same_candidate": true
+    }
+  ],
+  "sampled_training_losses": {
+    "mask_set_1": {
+      "first_25_window_mse_mean": 0.381704808473587,
+      "last_25_window_mse_mean": 0.38836991786956787,
+      "note": "Different sampled windows; not a fixed validation loss."
+    },
+    "mask_set_2": {
+      "first_25_window_mse_mean": 0.3915170753002167,
+      "last_25_window_mse_mean": 0.366673709154129,
+      "note": "Different sampled windows; not a fixed validation loss."
+    },
+    "original_masks": {
+      "first_25_window_mse_mean": 0.33198551952838895,
+      "last_25_window_mse_mean": 0.3233245265483856,
+      "note": "Different sampled windows; not a fixed validation loss."
+    }
+  },
+  "new_training_changes": [
+    {
+      "method": "mask_set_1_100",
+      "fitness_change": 0.022475870450338054,
+      "collection_change": -2
+    },
+    {
+      "method": "mask_set_1_300",
+      "fitness_change": 0.36654039621353185,
+      "collection_change": -6
+    },
+    {
+      "method": "mask_set_1_500",
+      "fitness_change": 0.4406447013219199,
+      "collection_change": -7
+    },
+    {
+      "method": "mask_set_2_100",
+      "fitness_change": 0.004595450560251901,
+      "collection_change": 0
+    },
+    {
+      "method": "mask_set_2_300",
+      "fitness_change": 0.07688305775324489,
+      "collection_change": -1
+    },
+    {
+      "method": "mask_set_2_500",
+      "fitness_change": 0.015498610337575158,
+      "collection_change": -1
+    },
+    {
+      "method": "original_masks_100",
+      "fitness_change": 0.07263913154602042,
+      "collection_change": -3
+    },
+    {
+      "method": "original_masks_300",
+      "fitness_change": 0.008950130144754986,
+      "collection_change": -2
+    },
+    {
+      "method": "original_masks_500",
+      "fitness_change": 0.06287474632263201,
+      "collection_change": -3
+    }
+  ],
+  "collection_winner": {
+    "method": "previous_reference_1",
+    "fitness": 2.181894091765086,
+    "collected": 28,
+    "candidate_fingerprint": "2f2f037a8e6b453f47a4cde26b92148f0b144baac5f259d3b4a1cc8808c76c2e",
+    "candidate": "results/predictive/joint_cnn_kaggle/previous_reference_1/candidate.npy",
+    "scores": "results/predictive/joint_cnn_kaggle/previous_reference_1/network.csv",
+    "routes": "results/predictive/joint_cnn_kaggle/previous_reference_1/network_routes.json",
+    "route_verification": {
+      "cases": 30,
+      "maximum_route_fitness_error": 2.908223235564833e-07,
+      "collection_flags_match": true
+    }
+  },
+  "fitness_winner": {
+    "method": "mask_set_2_unadapted",
+    "fitness": 2.138032035032908,
+    "collected": 27,
+    "candidate_fingerprint": "4d95e543d3e893592d4aaa51d4a3c9581e072584a4bf9036efa13351cae2e094",
+    "candidate": "results/predictive/joint_cnn_kaggle/study/mask_set_2/collection/candidate.npy",
+    "scores": "results/predictive/joint_cnn_kaggle/study/mask_set_2/collection/network.csv",
+    "routes": "results/predictive/joint_cnn_kaggle/study/mask_set_2/collection/network_routes.json"
+  },
+  "conclusion": "No newly trained checkpoint improves its own starting candidate fitness; retain local records. Runtime-specific previous reference wins Kaggle collection ranking.",
+  "next_step": "Inspect the two remaining failed native journeys and test an explicit collection-recovery proposal; do not extend this same imitation recipe just with more updates."
+}
