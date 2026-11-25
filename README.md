@@ -5,7 +5,7 @@
 Final benchmark result: **fitness 2.071405**, **28/30 samples collected**.
 
 - [Project documentation](Morphing%20Rovers/README.md)
-- [Presentation guide](Morphing%20Rovers/PRESENTATION_GUIDE.md)
+- [Project guide](Morphing%20Rovers/PROJECT_GUIDE.md)
 - [Technical report](Morphing%20Rovers/PROJECT_OVERVIEW.md)
 - [Implementation guide](Morphing%20Rovers/solution/docs/FUNCTIONS_AT_A_GLANCE.md)
 - [Benchmark results](Morphing%20Rovers/solution/docs/RESULTS.md)

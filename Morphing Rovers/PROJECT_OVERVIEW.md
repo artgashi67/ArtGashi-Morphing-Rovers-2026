@@ -6,7 +6,7 @@ The selected candidate achieves **mean fitness 2.071405 and collects 28 of 30 sa
 
 The project targets a fitness of at most 2.10 and collection on all 30 missions. The fitness threshold is achieved. Map 2 / Scenario 1 and Map 3 / Scenario 3 remain unsuccessful, giving a collection rate of 93.3%. Evaluation uses the 30 predefined benchmark missions; performance on unseen terrain has not been measured.
 
-The [presentation guide](PRESENTATION_GUIDE.md) gives a short technical walkthrough. [solution/README.md](solution/README.md) provides execution commands, and [Functions at a glance](solution/docs/FUNCTIONS_AT_A_GLANCE.md) describes the implementation. The source separates candidate encoding, simulation, optimization, evaluation and reporting.
+The [project guide](PROJECT_GUIDE.md) gives a short technical walkthrough. [solution/README.md](solution/README.md) provides execution commands, and [Functions at a glance](solution/docs/FUNCTIONS_AT_A_GLANCE.md) describes the implementation. The source separates candidate encoding, simulation, optimization, evaluation and reporting.
 
 ## 1. What is being optimized?
 

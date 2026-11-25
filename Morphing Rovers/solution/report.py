@@ -184,17 +184,19 @@ def verify_artifacts():
     }
 
 
-def plot_artifacts():
-    """Plot saved evidence; plotting never runs the rover again."""
+def plot_artifacts(show=False):
+    """Plot saved evidence, optionally in interactive windows; no missions run."""
     import matplotlib
 
-    matplotlib.use('Agg')
+    if not show:
+        matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     from morphing_udp import udp, SCENARIO_POSITIONS
 
     routes = json.loads((ARTIFACTS / 'routes.json').read_text())
     rows = read_scores(ARTIFACTS / 'scenarios.csv')
     fig, axes = plt.subplots(6, 5, figsize=(14, 17), layout='constrained')
+    fig.canvas.manager.set_window_title('Final rover - 30 saved journeys')
     for row in rows:
         m, s = (row['map'] - 1, row['scenario'] - 1)
         ax = axes[m, s]
@@ -213,9 +215,11 @@ def plot_artifacts():
         ax.set_yticks([])
     fig.suptitle('Native saved rover: blue start, orange finish, red sample', fontsize=13)
     fig.savefig(ARTIFACTS / 'trajectories.png', dpi=140)
-    plt.close(fig)
+    if not show:
+        plt.close(fig)
     forms = np.load(ARTIFACTS / 'best_candidate.npy', allow_pickle=False)[:484].reshape(4, 11, 11)
     fig, axes = plt.subplots(1, 4, figsize=(11, 3), layout='constrained')
+    fig.canvas.manager.set_window_title('Final rover - four form masks')
     for i, ax in enumerate(axes):
         image = ax.imshow(forms[i], cmap='terrain')
         ax.set_title(f'Form {i}')
@@ -223,4 +227,13 @@ def plot_artifacts():
         ax.set_yticks([])
         fig.colorbar(image, ax=ax, shrink=0.75)
     fig.savefig(ARTIFACTS / 'masks.png', dpi=150)
-    plt.close(fig)
+    if not show:
+        plt.close(fig)
+    else:
+        progress = ARTIFACTS / 'optimization_progress.png'
+        if progress.exists():
+            fig, ax = plt.subplots(figsize=(10, 6), layout='constrained')
+            fig.canvas.manager.set_window_title('Differential Evolution - saved progress')
+            ax.imshow(plt.imread(progress))
+            ax.axis('off')
+        plt.show()

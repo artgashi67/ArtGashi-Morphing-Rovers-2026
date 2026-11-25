@@ -10,6 +10,7 @@ This guide describes what the final project's functions do and why they exist. S
 |---|---|
 | `main()` | Parses commands and selects the requested operation. It dispatches search commands with their original arguments, rather than consuming those arguments in the outer parser. |
 | `print_check_summary(proof)` | Displays the measured fitness, collection count and verification status in a compact report. The `--json` option exposes the detailed record. |
+| `show_saved_plots()` | Opens Matplotlib windows for the saved routes, masks and optimization progress. Running `run.py` without arguments verifies the saved result and calls this function. It does not simulate missions. |
 | `check` | Validates the saved chromosome and verifies its saved scores, routes and independent repeat without running missions. |
 | `evaluate` | Runs the actual native missions with a time budget and one checkpoint per completed case. |
 | `plot` | Draws the saved trajectories and masks without rerunning the rover. |
@@ -87,7 +88,7 @@ This guide describes what the final project's functions do and why they exist. S
 | `promote_verified(...)` | Publishes a selected chromosome, metadata, score tables, both route recordings and plots only after original and repeat evidence agree. For imported results, the supplied evaluation identity preserves the actual cloud runtime rather than relabelling it as a local simulation. |
 | `import_protected(path)` | Imports an earlier protected baseline and its evidence after validating identity and runtime compatibility. |
 | `verify_artifacts()` | Checks delivered file hashes, candidate validity, identical independent evidence and reconstructed scores without new missions. |
-| `plot_artifacts()` | Produces trajectory and mask figures directly from saved final evidence. |
+| `plot_artifacts(show=False)` | Produces trajectory and mask figures from saved final evidence. With `show=True`, keeps the figures open and calls `plt.show()` for interactive viewing. |
 
 ## `import_results.py`: verify downloaded results before selection
 

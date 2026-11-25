@@ -9,12 +9,15 @@ The selected candidate achieves **fitness 2.071405 and 28/30 collections**.
 Run from the project directory using the configured Python environment:
 
 ```shell
+python -m solution.run demo
 python -m solution.run check
 python -m solution.run plot
 python -m solution.run evaluate --seconds 180
 ```
 
-`check` validates saved evidence. `plot` renders saved results. `evaluate` runs
+Running `solution/run.py` directly with VS Code's Run button defaults to `demo`:
+it checks the saved result and opens the route, mask and optimization images.
+`check` validates saved evidence without opening images. `plot` regenerates and opens saved results. `evaluate` runs
 the 30 native missions with a time budget and resumable case checkpoints.
 Use `check --json` for the complete verification record.
 

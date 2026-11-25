@@ -1,14 +1,14 @@
-# Presentation guide
+# Project guide
 
-This outline supports a 5–7 minute presentation. The main result is **mean fitness 2.071405 with 28 of 30 samples collected**. Lower fitness is better.
+This guide explains the project and how to demonstrate it. The main result is **mean fitness 2.071405 with 28 of 30 samples collected**. Lower fitness is better.
 
-## 1. Problem and objective — 40 seconds
+## 1. Problem and objective
 
 ESA's Morphing Rovers challenge asks a simulated rover to reach a sample across different terrain. There are six maps and five scenarios per map, giving 30 missions. The rover can steer and change between four forms. Terrain affects its movement speed, and changing form has a cooldown.
 
 The project objective was to improve the saved rover using optimization algorithms. The target was a mean fitness at most 2.10 and all 30 samples collected. The final rover reaches the score threshold, while two missions remain unsuccessful.
 
-## 2. Representing a candidate — 40 seconds
+## 2. Representing a candidate
 
 A candidate is one flat array, called a chromosome, containing **19,133 numbers**:
 
@@ -20,7 +20,7 @@ The supplied simulator reconstructs the rover from this array. Optimization chan
 
 A mask is a numerical form used to calculate terrain suitability. It is not a detailed mechanical model of a physical rover. The simulator compares masks with a local terrain patch to determine speed.
 
-## 3. Steering and mask fitting — 70 seconds
+## 3. Steering and mask fitting
 
 The selected controller implements a simple feedback rule inside the permitted neural network. Its input is the signed angular error between the current heading and the target direction:
 
@@ -36,7 +36,7 @@ Mask fitting addressed speed. A high average speed factor alone can hide slow se
 
 ![The four selected form masks](solution/artifacts/masks.png)
 
-## 4. Main algorithm: Differential Evolution — 90 seconds
+## 4. Main algorithm: Differential Evolution
 
 The final search used **DE/rand/1/bin** to adjust mask scales, blends with terrain prototypes, and steering parameters jointly. The learned-controller comparison also allowed a morph-output threshold adjustment. The feedback controller has a constant positive morph request, so that threshold is inactive for its search.
 
@@ -60,7 +60,7 @@ For each of 8 generations:
 
 The ranking prioritizes collecting more samples before lowering mean fitness. Each controller family used **12 + 8 × 12 = 108 objective evaluations**. Two families therefore required **216 all-mission objective evaluations**, followed by independent confirmations of the selected leaders.
 
-## 5. Results and demonstration — 60 seconds
+## 5. Results and demonstration
 
 | Controller family | Starting fitness | Selected fitness | Samples |
 |---|---:|---:|---:|
@@ -77,11 +77,19 @@ For the demonstration, show the search-progress chart and saved trajectory figur
 python -m solution.run check
 ```
 
-This checks the saved candidate and verification evidence without launching missions. If figures need regenerating, `python -m solution.run plot` uses saved routes. A live optimization run is unnecessary during the presentation.
+This checks the saved candidate and verification evidence without launching missions. For the same check plus opening the route, mask and optimization figures, open `solution/run.py` and click VS Code's Run Python File button, or run `python -m solution.run demo`. If figures need regenerating, `python -m solution.run plot` uses saved routes and opens the plots.
+
+To run the simulation from the project folder:
+
+```powershell
+python -m solution.run evaluate --seconds 180
+```
+
+It runs the final candidate on all 30 missions with a three-minute time limit and saves completed missions for resuming with the same command. This is separate from displaying the saved Kaggle result; runtime library differences can affect the measured score.
 
 ![Recorded trajectories across the 30 missions](solution/artifacts/trajectories.png)
 
-## 6. Limitations and conclusions — 40 seconds
+## 6. Limitations and conclusions
 
 **Map 2 / Scenario 1 and Map 3 / Scenario 3 remain unsuccessful.** The score threshold is achieved, but the original combined goal of 30 collections is not. Optimization used the known challenge scenarios, so these measurements do not establish generalization to unseen terrain or prove global optimality.
 

@@ -7,7 +7,7 @@ Optimization of rover forms and steering for 30 ESA benchmark missions.
 
 ## Documentation
 
-- [Presentation guide](PRESENTATION_GUIDE.md): a 5-7 minute technical walkthrough.
+- [Project guide](PROJECT_GUIDE.md): a technical walkthrough and execution commands.
 - [Technical report](PROJECT_OVERVIEW.md): objectives, representation, algorithms and conclusions.
 - [Implementation guide](solution/docs/FUNCTIONS_AT_A_GLANCE.md): module objectives and function descriptions.
 - [Benchmark results](solution/docs/RESULTS.md): comparisons, verification and limitations.
@@ -39,7 +39,7 @@ PyTorch 2.11.0+cpu and NumPy 2.1.3; versions are recorded with the result.
 morphing_udp.py        supplied simulator and controller architecture
 data/                 terrain maps, mission coordinates and supplied example
 PROJECT_OVERVIEW.md   technical report
-PRESENTATION_GUIDE.md presentation outline and demonstration
+PROJECT_GUIDE.md project explanation and demonstration
 solution/             candidate encoding, optimization, evaluation and reporting
   artifacts/          selected candidate, scenario results, routes and figures
   inputs/             terrain prototypes

@@ -2,6 +2,11 @@
 import argparse
 import json
 from pathlib import Path
+import sys
+
+if __package__ in (None, ''):
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    __package__ = 'solution'
 
 import numpy as np
 import torch
@@ -25,6 +30,12 @@ def print_check_summary(proof):
     print('Check mode: saved evidence; no new missions simulated.')
 
 
+def show_saved_plots():
+    """Display the saved journeys and masks in interactive Matplotlib windows."""
+    from .report import plot_artifacts
+    plot_artifacts(show=True)
+
+
 def main():
     import sys
 
@@ -39,7 +50,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         'command',
-        choices=['check', 'evaluate', 'plot', 'campaign', 'import'],
+        nargs='?',
+        default='demo',
+        choices=['demo', 'check', 'evaluate', 'plot', 'campaign', 'import'],
     )
     parser.add_argument(
         '--candidate',
@@ -54,7 +67,9 @@ def main():
     if remaining:
         parser.error('Unknown arguments: ' + ' '.join(remaining))
     candidate = validate_candidate(np.load(args.candidate, allow_pickle=False))
-    if args.command == 'check':
+    if args.command == 'demo' and args.candidate.resolve() != Path(__file__).resolve().parent / 'artifacts/best_candidate.npy':
+        parser.error('The demo shows the saved final rover. Use check or evaluate for a different candidate.')
+    if args.command in ('demo', 'check'):
         if args.candidate.resolve() == Path(__file__).resolve().parent / 'artifacts/best_candidate.npy':
             from .report import verify_artifacts
 
@@ -63,6 +78,8 @@ def main():
                 print(json.dumps(proof, indent=2))
             else:
                 print_check_summary(proof)
+                if args.command == 'demo':
+                    show_saved_plots()
             return
         print(json.dumps(
             {
@@ -74,10 +91,7 @@ def main():
         ))
         return
     if args.command == 'plot':
-        from .report import plot_artifacts
-
-        plot_artifacts()
-        print('Saved plots in solution/artifacts.')
+        show_saved_plots()
         return
     try:
         result = evaluate(
