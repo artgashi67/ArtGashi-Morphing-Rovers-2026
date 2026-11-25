@@ -1,9 +1,0 @@
-{
-  "baseline_file": "baseline_6_649377.npy",
-  "trial_file": "mode1_scale_4_75.npy",
-  "mode_index": 1,
-  "scale": 4.75,
-  "baseline_fitness": 6.649377346038818,
-  "trial_fitness": 9.029211044311523,
-  "improved": false
-}

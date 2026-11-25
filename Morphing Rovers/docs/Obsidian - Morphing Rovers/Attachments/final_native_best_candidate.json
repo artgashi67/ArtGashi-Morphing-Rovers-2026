@@ -1,0 +1,54 @@
+{
+  "mean_fitness": 2.138799226284027,
+  "mean_scenario_fitness": 2.138799226284027,
+  "collected": 28,
+  "total_scenarios": 30,
+  "target": {
+    "required_collected_samples": 30,
+    "total_scenarios": 30,
+    "maximum_mean_fitness": 2.1,
+    "lower_fitness_with_all_30_is_preferred": true,
+    "evaluation": "Exported native challenge candidate on all 30 scenarios, with save/load and independent repeat",
+    "teacher_override_counts_as_completion": false,
+    "set_by_user_on": "2026-11-18"
+  },
+  "native_target_reached": false,
+  "public_fitness_verified": false,
+  "target_met": false,
+  "candidate_fingerprint": "ff759bca5ae867a77c7d12ec82a2c80fb9a4992fb881c9fbd3c4434bf1a86d21",
+  "candidate_file_sha256": "fa22e60ce1015136ead0c5b30c9cf341dbe5652bca962744e07f28b9121cfb9b",
+  "file_sha256": "fa22e60ce1015136ead0c5b30c9cf341dbe5652bca962744e07f28b9121cfb9b",
+  "scores": "solution/artifacts/scenarios.csv",
+  "routes": "solution/artifacts/routes.json",
+  "confirmation": "solution/artifacts/confirmation_routes.json",
+  "confirmation_scores": "solution/artifacts/confirmation_scenarios.csv",
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "simulator_sha256": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+  "independent_repeat_exact": true,
+  "provenance": {
+    "protected_source": "baselines/best_spatial_28_2_138799.npy",
+    "stage": "150 inverse-time spatial mask updates plus native feedback steering",
+    "feedback_coefficients": {
+      "a": 4.0,
+      "b": 0.0,
+      "c": 0.0,
+      "bias": -0.03
+    },
+    "study": "results/finalization/spatial_pilot_20261119",
+    "public_fitness_verified": false
+  },
+  "missing_cases": [
+    {
+      "map": 2,
+      "scenario": 1
+    },
+    {
+      "map": 3,
+      "scenario": 3
+    }
+  ],
+  "known_cases_only": true,
+  "teacher_override": false,
+  "physics_modified": false
+}

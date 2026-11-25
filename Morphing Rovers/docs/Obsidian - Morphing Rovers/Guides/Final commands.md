@@ -1,0 +1,43 @@
+# Implementation
+
+The implementation optimizes four rover forms and steering parameters using
+Differential Evolution. It retains the supplied simulator and chromosome format.
+The selected candidate achieves **fitness 2.071405 and 28/30 collections**.
+
+## Commands
+
+Run from the project directory using the configured Python environment:
+
+```shell
+python -m solution.run check
+python -m solution.run plot
+python -m solution.run evaluate --seconds 180
+```
+
+`check` validates saved evidence. `plot` renders saved results. `evaluate` runs
+the 30 native missions with a time budget and resumable case checkpoints.
+Use `check --json` for the complete verification record.
+
+## Modules
+
+| Module | Objective |
+|---|---|
+| `controller.py` | Encode feedback steering and validate native chromosomes |
+| `evaluation.py` | Evaluate missions, reconstruct scores and manage checkpoints |
+| `spatial.py` | Fit mask proposals using estimated full-route travel time |
+| `campaign.py` | Optimize masks and steering using Differential Evolution |
+| `report.py` | Export verified results and generate figures |
+| `import_results.py` | Validate completed search results and select a candidate |
+| `run.py` | Provide the command-line interface |
+
+`artifacts/` contains the selected rover, scenario tables, recorded routes,
+search parameters and verification records. `inputs/prototypes.npy` contains
+four terrain-derived form templates used by the optimizer.
+
+Read the [[Final project explained]],
+[[Final function reference]],
+[[Final results and limits]] and [attribution](docs/ATTRIBUTION.md).
+
+An optional structural search check is available with
+`python -m solution.run campaign --check-only`. It validates candidate generation
+without evaluating missions.

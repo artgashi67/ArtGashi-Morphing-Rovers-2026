@@ -108,3 +108,34 @@ damage the other cases. A future proposal needs a clear full-mission comparison.
 - Audit tool: `searches/diagnostics/inspect_joint_kaggle_results.py`.
 
 All results concern the 30 known challenge cases. No unseen-map claim is made.
+
+## Speed-budget follow-up
+
+Compare the actual active form with the best available form on each exact
+recorded patch. Then use dynamic programming to find the best request/wait
+schedule on that same observation sequence, obeying the eight-step cooldown,
+the simulator's instantaneous argmax mode choice and the one-step movement delay.
+The always-request replay reproduces all 30 recorded active/cooldown sequences.
+The dynamic program also matches exhaustive 12-step request-sequence enumeration.
+
+| Failed case | Actual mean factor | Ideal request timing on frozen observations | Best mask every step, ignoring cooldown | Estimated factor required |
+|---|---:|---:|---:|---:|
+| Map 2, Scenario 1 | 0.463 | 0.566 | 0.627 | 0.642 |
+| Map 3, Scenario 3 | 0.518 | 0.601 | 0.655 | 0.640 |
+
+Required speed assumes the same net-progress-per-travelled-distance efficiency.
+Ideal request timing and instantaneous best-form values freeze the original
+observations; changed speed would change future positions and patches. They are
+optimistic diagnostic proxies, not achievable mission scores or feasibility proofs.
+
+Timing has room to help, but its frozen-observation optimum still falls short
+on both cases. A useful next proposal is **persistence-aware form fitting**:
+reward a form for remaining useful over consecutive terrain patches during a
+cooldown, rather than rewarding unrelated per-patch winners. Retain coverage
+on all 30 known cases, test unchanged NN weights first to isolate the mask
+change, and reject any proposed replacement that loses a retained collection.
+Evaluate actual timed progress and full native missions before spending another
+training budget. This new form objective has not been fitted or mission-tested yet.
+
+[[native_speed_budget.json|Per-case speed factors and timing analysis]] ?
+`searches/diagnostics/inspect_native_speed_budget.py`.

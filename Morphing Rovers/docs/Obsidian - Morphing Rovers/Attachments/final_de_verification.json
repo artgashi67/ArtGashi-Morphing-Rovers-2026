@@ -1,0 +1,232 @@
+{
+  "candidate_sha256_valid": true,
+  "native_format_valid": true,
+  "independent_saved_runs_exact": true,
+  "saved_cases_verified": 60,
+  "maximum_reconstructed_score_error": 2.860996470843702e-07,
+  "native_missions_run": 0,
+  "stored_result": {
+    "mean_fitness": 2.0714046478271486,
+    "mean_scenario_fitness": 2.0714046478271486,
+    "collected": 28,
+    "total_scenarios": 30,
+    "target": {
+      "required_collected_samples": 30,
+      "total_scenarios": 30,
+      "maximum_mean_fitness": 2.1,
+      "lower_fitness_with_all_30_is_preferred": true,
+      "evaluation": "Exported native challenge candidate on all 30 scenarios, with save/load and independent repeat",
+      "teacher_override_counts_as_completion": false,
+      "set_by_user_on": "2026-11-18"
+    },
+    "native_target_reached": false,
+    "public_fitness_verified": false,
+    "target_met": false,
+    "candidate_fingerprint": "a355630566d80d5c4560280d141c4986efd73e822e87f687b03434aa53a0bed7",
+    "candidate_file_sha256": "369c1746cc2ab4e20ccdb6fd50001eed5a9ee346e12ae9a699c2d3c26cffddbb",
+    "file_sha256": "369c1746cc2ab4e20ccdb6fd50001eed5a9ee346e12ae9a699c2d3c26cffddbb",
+    "scores": "solution/artifacts/scenarios.csv",
+    "routes": "solution/artifacts/routes.json",
+    "confirmation": "solution/artifacts/confirmation_routes.json",
+    "confirmation_scores": "solution/artifacts/confirmation_scenarios.csv",
+    "torch_version": "2.11.0+cpu",
+    "numpy_version": "2.1.3",
+    "simulator_sha256": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe",
+    "evaluation_environment": "Kaggle CPU",
+    "independent_repeat_exact": true,
+    "provenance": {
+      "archive_sha256": "c3bfe4f8fb389f1e3cb3cce1852058701bb36efee841477cf52904d04418174f",
+      "files_verified": 7208,
+      "package_id": "rover-final-native-de-20261119-v1",
+      "package_manifest_sha256": "c3516d24ceb39a1a0e140d691936cd1e918a6ad05b01ab2c75c1813a121bfdc0",
+      "stage": "Completed native mission Differential Evolution",
+      "campaign": "feedback",
+      "evaluation_environment": "Kaggle CPU",
+      "evaluation_identity": {
+        "schema": 1,
+        "algorithm": "DE/rand/1/bin; deferred replacement; clipping repair",
+        "population": 12,
+        "generations": 8,
+        "seed": 44,
+        "mutation": 0.8,
+        "crossover": 0.7,
+        "dimensions": 11,
+        "rank": [
+          "negative collected count",
+          "mean official fitness"
+        ],
+        "source_fingerprint": "ff759bca5ae867a77c7d12ec82a2c80fb9a4992fb881c9fbd3c4434bf1a86d21",
+        "source_sha256": "fa22e60ce1015136ead0c5b30c9cf341dbe5652bca962744e07f28b9121cfb9b",
+        "source_record_sha256": "5e474a65c9ba0e2e4cb8c6a59b9b95496936b35c7fe8980483af05013d72de55",
+        "prototypes_sha256": "42180c814fa94d078e5ebaba89768e074a2f83c81cc747508e367a63eb5cf81f",
+        "code_sha256": {
+          "solution/campaign.py": "3029a322b373f45798cea39d5bc0df7b659689b0d60ac2ecca821a5e7077847c",
+          "solution/controller.py": "0a0a880dee19e6c57625b92112f6a389b5c39bf330017af7e9ca1363be400a3b",
+          "solution/evaluation.py": "2eed444bffaa98e3827a12d80b255e698f5197a224fe89bebd260c65d0db06dd",
+          "morphing_udp.py": "619696381829825a31c1f4744317b817431ad2abdc5d0cfd61c1c1cc70f473fe"
+        },
+        "target_sha256": "65075aa8b942343fc133455ab684be72bc59448dcec7ce6540a5d9ec5e8589ff",
+        "data_sha256": {
+          "data/Maps/Map1.jpg": "c490b8e556fbe01eb6e039ffce08005dbf03a0a16ff1a40d3a5bf1b37cbf6f68",
+          "data/Maps/Map2.jpg": "346244258b6f87a71470a8fd465be95a92784ff7ee39a78ee79fb1d9a9de1014",
+          "data/Maps/Map3.jpg": "21def7e07c5c981bd21ebbdb258e637d25ae836475efb83ae567fb3f1f6d7d39",
+          "data/Maps/Map4.jpg": "c2c62be8c963d9015ba46b097a677739c69ffeb756043ab002488e07839a3b64",
+          "data/Maps/Map5.jpg": "82931bb9e222de36ffaf9319f66228a5828bed7bc5556485d46ee103e8cd78c0",
+          "data/Maps/Map6.jpg": "7e2a8246f2f622a46622b5822e19afee5eaceb2614253a03c575bacadbae99a1",
+          "data/coordinates.txt": "fd1128040cc63380ae754cbf803074eb437fa5de606d9c4dd2c5815d73f29564",
+          "data/example_rover.npy": "248375c3d44d0b23d9424cdd49d68c523c07b0ec0357494ac8372a78ad8df0b3"
+        },
+        "torch_version": "2.11.0+cpu",
+        "numpy_version": "2.1.3",
+        "torchvision_version": "0.26.0+cpu",
+        "python_version": [
+          3,
+          13,
+          18
+        ],
+        "cases": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "teacher_override": false,
+        "parameter_scope": "four mask scales, four blends, steering gain/bias; morph threshold only for state-dependent mode output"
+      },
+      "public_fitness_verified": false
+    },
+    "missing_cases": [
+      {
+        "map": 2,
+        "scenario": 1
+      },
+      {
+        "map": 3,
+        "scenario": 3
+      }
+    ],
+    "known_cases_only": true,
+    "teacher_override": false,
+    "physics_modified": false,
+    "score_threshold_met": true,
+    "collection_target_met": false,
+    "delivery_status": "finalized_with_28_samples",
+    "finalized_on": "2026-11-25"
+  }
+}

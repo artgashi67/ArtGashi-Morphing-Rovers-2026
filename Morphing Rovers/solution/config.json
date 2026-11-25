@@ -1,0 +1,35 @@
+{
+  "status": "finalized",
+  "finalized_on": "2026-11-25",
+  "selected_candidate": "solution/artifacts/best_candidate.npy",
+  "fitness": 2.0714046478271486,
+  "collected": 28,
+  "score_threshold_met": true,
+  "original_combined_target_met": false,
+  "evaluation_environment": "Kaggle CPU",
+  "source_runtime": {
+    "torch": "2.11.0+cpu",
+    "numpy": "2.1.3"
+  },
+  "completed_campaign": {
+    "algorithm": "DE/rand/1/bin",
+    "population": 12,
+    "generations": 8,
+    "mutation": 0.8,
+    "crossover": 0.7,
+    "seeds": [
+      44,
+      45
+    ],
+    "all_30_objective_calls": 216
+  },
+  "local_default_evaluation_seconds": 180,
+  "future_outputs": "outputs/",
+  "stored_steering_parameters": {
+    "base_gain": 4.0,
+    "base_bias": -0.029999999329447746,
+    "output_gain": 0.9327415823936462,
+    "output_bias": 0.0009860140271484852,
+    "mode_bias": 1.0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "zip": "Morphing_Rovers_Final.zip",
+  "bytes": 6192248,
+  "sha256": "30f0b7880bcc0407f362949054f874cf86ae20394754ec26172858aaff075da3",
+  "files_verified": 44,
+  "zip_crc_passed": true,
+  "local_links_valid": true,
+  "personal_notes_excluded": true,
+  "candidate_and_simulator_unchanged": true,
+  "isolated_release_checks": {
+    "presentation_cli_passed": true,
+    "json_output_passed": true,
+    "saved_cases_verified": 60,
+    "native_missions_run": 0,
+    "summary": "ESA Morphing Rovers - Saved result verification\nMean fitness: 2.071405\nSamples collected: 28/30\nEvaluation environment: Kaggle CPU\nChromosome, file identity and score consistency: PASS\nIndependent saved evaluations: MATCH (30 scenarios)\nUnsuccessful missions: Map 2 / Scenario 1, Map 3 / Scenario 3\nCheck mode: saved evidence; no new missions simulated.\n"
+  }
+}

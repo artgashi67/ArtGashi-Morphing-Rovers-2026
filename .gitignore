@@ -1,72 +1,9 @@
-.venv/
-/Morphing Rovers - Your Build/
+/.venv/
+/.vscode/
 __pycache__/
-*.pyc
+*.py[cod]
 .env
 .ipynb_checkpoints/
-rover_results/
-rover_kaggle.zip
-rover_masks_de_kaggle.zip
-rover_predictive_kaggle.zip
-rover_predictive_comparison.zip
-rover_own_journey_round2.zip
-rover_learning_rate_comparison.zip
-Morphing Rovers/results/predictive/learning_rate_comparison*/
-Morphing Rovers/results/masks/teacher_masks_*/
-Morphing Rovers/results/masks/lookahead_masks_*/
-Morphing Rovers/results/masks/mask2_lookahead_updates_*/
-Morphing Rovers/results/masks/map4_specialist_*/
-Morphing Rovers/results/masks/map4_aggressive_*/
-Morphing Rovers/results/masks/all_mask_blends_*/
-Morphing Rovers/results/masks/mask2_average_*/
-Morphing Rovers/results/teacher/mask_vs_route_*/
-Morphing Rovers/results/teacher/waypoint_comparison_*/
-Morphing Rovers/results/teacher/scenario_modes_*/
-Morphing Rovers/results/teacher/scenario_headings_*/
-rover_waypoint_teacher.zip
-Morphing Rovers/results/predictive/predictive_own_journeys_*/
-Morphing Rovers/results/predictive/predictive_comparison_*/
-Morphing Rovers/results/predictive/predictive_all*/
-Morphing Rovers/results/masks/mask_scales_de_seed_*/
-Morphing Rovers/results/kaggle/
-references/
-
-kaggle/archive/
-rover_all_mask_blends.zip
-Morphing Rovers/results/teacher/mask_route_changes_*/
-Morphing Rovers/results/masks/mask_coverage_*/
-Morphing Rovers/results/masks/native_journey_masks_*/
-Morphing Rovers/results/masks/mask_shape_missions_*/
-Morphing Rovers/results/teacher/lost_sample_*/
-Morphing Rovers/results/predictive/four_step_steering_*/
-Morphing Rovers/results/predictive/nonlinear_influence_*/
-Morphing Rovers/results/predictive/steering_fit_diagnostic_*/
-Morphing Rovers/results/predictive/least_squares_control_*/
-Morphing Rovers/results/predictive/lin4_steering_*/
-Morphing Rovers/results/teacher/lin4_lost_collection_*/
-Morphing Rovers/results/predictive/near_sample_journeys_*/
-Morphing Rovers/results/predictive/steering_representation_*/
-Morphing Rovers/results/predictive/feature_pair_trace_*/
-Morphing Rovers/results/predictive/merged_sigmoid_scales_*/
-Morphing Rovers/results/predictive/conv2_scales_*/
-Morphing Rovers/results/predictive/working_failure_*/
-Morphing Rovers/results/predictive/steering_correction_*/
-Morphing Rovers/results/predictive/approach_weighting_*/
-Morphing Rovers/results/predictive/approach_fit_diagnostic_*/
-Morphing Rovers/results/predictive/approach_fit_journeys_*/
-Morphing Rovers/results/predictive/sequence_steering_*/
-Morphing Rovers/results/predictive/steering_mission_*/
-kaggle/packages/rover_steering_mission_de.zip
-Morphing Rovers/results/predictive/state_memory_steering_*/
-Morphing Rovers/results/predictive/state_memory_expansion_*/
-Morphing Rovers/results/predictive/terrain_projection_*/
-Morphing Rovers/results/predictive/cnn_morph_*/
-Morphing Rovers/results/predictive/conv2_continuation_*/
-Morphing Rovers/results/predictive/conv2_kaggle_setup_*/
-Morphing Rovers/results/predictive/joint_masks_*/
-Morphing Rovers/results/predictive/joint_adaptation_*/
-Morphing Rovers/results/predictive/joint_cnn_setup_*/
-kaggle/packages/rover_joint_target30.zip
-Morphing Rovers/results/kaggle/conv2_300_to_1000_*/
-Morphing Rovers/results/kaggle/joint_target30_*/
-kaggle/packages/rover_conv2_300_to_1000.zip
+/archive/
+/deliverables/*.zip
+/Morphing Rovers/outputs/

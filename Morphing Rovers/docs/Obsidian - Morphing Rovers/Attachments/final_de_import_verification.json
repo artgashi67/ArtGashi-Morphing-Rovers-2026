@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "c3bfe4f8fb389f1e3cb3cce1852058701bb36efee841477cf52904d04418174f",
+  "files_verified": 7208,
+  "package_id": "rover-final-native-de-20261119-v1",
+  "package_manifest_sha256": "c3516d24ceb39a1a0e140d691936cd1e918a6ad05b01ab2c75c1813a121bfdc0",
+  "native_missions_run": 0,
+  "saved_cases_verified": 120,
+  "independent_scores_and_routes_exact": true,
+  "maximum_reconstructed_score_error": 2.860996470843702e-07,
+  "selected_fitness": 2.0714046478271486,
+  "selected_collected": 28
+}

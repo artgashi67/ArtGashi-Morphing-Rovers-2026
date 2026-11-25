@@ -1,0 +1,1090 @@
+{
+  "source": "Completed Kaggle algorithm_state.json records",
+  "selection": "collection count first, mean fitness second",
+  "records": {
+    "feedback": [
+      {
+        "evaluation": 1,
+        "best_fitness": 2.138100043932597,
+        "collected": 28
+      },
+      {
+        "evaluation": 2,
+        "best_fitness": 2.138100043932597,
+        "collected": 28
+      },
+      {
+        "evaluation": 3,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 4,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 5,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 6,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 7,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 8,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 9,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 10,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 11,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 12,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 13,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 14,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 15,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 16,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 17,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 18,
+        "best_fitness": 2.137903173764547,
+        "collected": 28
+      },
+      {
+        "evaluation": 19,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 20,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 21,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 22,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 23,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 24,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 25,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 26,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 27,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 28,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 29,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 30,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 31,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 32,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 33,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 34,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 35,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 36,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 37,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 38,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 39,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 40,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 41,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 42,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 43,
+        "best_fitness": 2.137773887316386,
+        "collected": 28
+      },
+      {
+        "evaluation": 44,
+        "best_fitness": 2.1311066269874575,
+        "collected": 28
+      },
+      {
+        "evaluation": 45,
+        "best_fitness": 2.1311066269874575,
+        "collected": 28
+      },
+      {
+        "evaluation": 46,
+        "best_fitness": 2.1311066269874575,
+        "collected": 28
+      },
+      {
+        "evaluation": 47,
+        "best_fitness": 2.1311066269874575,
+        "collected": 28
+      },
+      {
+        "evaluation": 48,
+        "best_fitness": 2.1311066269874575,
+        "collected": 28
+      },
+      {
+        "evaluation": 49,
+        "best_fitness": 2.1311066269874575,
+        "collected": 28
+      },
+      {
+        "evaluation": 50,
+        "best_fitness": 2.1311066269874575,
+        "collected": 28
+      },
+      {
+        "evaluation": 51,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 52,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 53,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 54,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 55,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 56,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 57,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 58,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 59,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 60,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 61,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 62,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 63,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 64,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 65,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 66,
+        "best_fitness": 2.1253206650416057,
+        "collected": 28
+      },
+      {
+        "evaluation": 67,
+        "best_fitness": 2.116283690929413,
+        "collected": 28
+      },
+      {
+        "evaluation": 68,
+        "best_fitness": 2.116283690929413,
+        "collected": 28
+      },
+      {
+        "evaluation": 69,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 70,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 71,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 72,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 73,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 74,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 75,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 76,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 77,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 78,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 79,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 80,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 81,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 82,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 83,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 84,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 85,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 86,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 87,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 88,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 89,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 90,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 91,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 92,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 93,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 94,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 95,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 96,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 97,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 98,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 99,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 100,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 101,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 102,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 103,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 104,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 105,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 106,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 107,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      },
+      {
+        "evaluation": 108,
+        "best_fitness": 2.0714046478271486,
+        "collected": 28
+      }
+    ],
+    "learned": [
+      {
+        "evaluation": 1,
+        "best_fitness": 2.173071078459422,
+        "collected": 28
+      },
+      {
+        "evaluation": 2,
+        "best_fitness": 2.173071078459422,
+        "collected": 28
+      },
+      {
+        "evaluation": 3,
+        "best_fitness": 2.173071078459422,
+        "collected": 28
+      },
+      {
+        "evaluation": 4,
+        "best_fitness": 2.150057319800059,
+        "collected": 28
+      },
+      {
+        "evaluation": 5,
+        "best_fitness": 2.150057319800059,
+        "collected": 28
+      },
+      {
+        "evaluation": 6,
+        "best_fitness": 2.150057319800059,
+        "collected": 28
+      },
+      {
+        "evaluation": 7,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 8,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 9,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 10,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 11,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 12,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 13,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 14,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 15,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 16,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 17,
+        "best_fitness": 2.1237112045288087,
+        "collected": 28
+      },
+      {
+        "evaluation": 18,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 19,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 20,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 21,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 22,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 23,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 24,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 25,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 26,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 27,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 28,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 29,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 30,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 31,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 32,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 33,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 34,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 35,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 36,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 37,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 38,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 39,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 40,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 41,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 42,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 43,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 44,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 45,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 46,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 47,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 48,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 49,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 50,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 51,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 52,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 53,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 54,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 55,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 56,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 57,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 58,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 59,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 60,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 61,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 62,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 63,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 64,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 65,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 66,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 67,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 68,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 69,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 70,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 71,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 72,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 73,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 74,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 75,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 76,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 77,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 78,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 79,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 80,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 81,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 82,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 83,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 84,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 85,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 86,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 87,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 88,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 89,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 90,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 91,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 92,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 93,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 94,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 95,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 96,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 97,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 98,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 99,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 100,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 101,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 102,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 103,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 104,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 105,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 106,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 107,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      },
+      {
+        "evaluation": 108,
+        "best_fitness": 2.08980800708135,
+        "collected": 28
+      }
+    ]
+  }
+}

@@ -1,9 +1,12 @@
-# Documentation
+# Project notes
 
-- `guides/`: instructions for the mask diagnostics and average-terrain experiment;
-  `file_moves.tsv` maps old paths to their new locations.
-- `kaggle/`: notebooks and plain Python cells to paste into Kaggle.
-- `reference/`: the original ESA challenge description.
-- `exports/`: the refreshed Obsidian vault ZIP.
-- `Obsidian - Morphing Rovers/`: the existing vault; its location and internal
-  note links are preserved. Open `00 - Start here.md` for experiment history.
+`project_target.json` preserves the original combined target: 30 samples and
+fitness at most 2.10. The finalized result is 2.0714046478271486 / 28, so only
+the score condition was reached.
+
+`Obsidian - Morphing Rovers/` is the preserved learning vault. Open its
+`00 - Start here.md` for the final milestone and investigation history.
+
+The final written explanation is [PROJECT_OVERVIEW.md](../PROJECT_OVERVIEW.md).
+The concise source guide is [Functions at a glance](../solution/docs/FUNCTIONS_AT_A_GLANCE.md).
+Retired guides, notebooks and exports are preserved in the local research archive.

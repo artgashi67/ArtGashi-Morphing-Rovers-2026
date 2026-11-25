@@ -1,7 +1,0 @@
-{
-    "candidate_file": "baseline_6_649377.npy",
-    "verified_fitness": 6.649377346038818,
-    "maps": 6,
-    "scenarios_per_map": 5,
-    "description": "Fixed starting candidate for comparing output-layer mutations with lin4 bias mutations."
-}

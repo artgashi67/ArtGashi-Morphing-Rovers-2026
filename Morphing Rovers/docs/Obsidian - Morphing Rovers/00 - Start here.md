@@ -13,20 +13,23 @@ evidence behind each decision.
 
 [[01 - How to use these notes|How this works]] · [[Project map.canvas|Visual map]] · [[02 - Learning questions|My questions]]
 
-> [!success] Current milestone
-> [[61 - Joint CNN and mask Kaggle results|Kaggle comparison completed and audited]].
+> [!success] Final milestone
+> [[64 - Final rover result and project delivery|Final delivery: 2.071405 / 28 samples]].
 
-> [!important] Target and retained local records
-> Finish at **30/30 samples and fitness <=2.10**. The target is not met.
-> Collection choice: **2.184913 / 28**. Separate fitness choice: **2.138032 / 27**.
-> Kaggle's 2.181894 / 28 winner is an already-preserved candidate measured in a different runtime.
+> [!important] Final performance
+> Fitness **2.0714046478271486**, **28/30 collections**, independently repeated
+> on Kaggle CPU. The score threshold is reached; the all-30 goal is not.
 
-## Right now
+## Final reading order
 
-All nine new conv2/steering checkpoints worsen their own starting fitness.
-[[61 - Joint CNN and mask Kaggle results|Inspect the results and two remaining deadline failures]].
-Focus the next proposal on actual speed/progress while protecting existing
-collections. Earlier baselines and the working reference are preserved.
+1. [[Final project explained]]
+2. [[Final function reference]]
+3. [[Final results and limits]]
+4. [[Final commands]]
+
+The project is finalized. Research, reference code and the separate learning
+build were preserved in verified local ZIPs before cleanup. The investigation
+history below remains part of this learning notebook.
 
 ## Experiment register
 This table reads the properties at the top of the experiment notes.
@@ -169,3 +172,5 @@ Your original pasted note is preserved in [[Original experiment log]].
 | Joint forms and steering | New verified records: 2.184913 / 28; 2.138032 / 27; target unmet | [[60 - Co-adapt masks and steering toward 30 samples]] |
 
 | Kaggle joint CNN/forms | No new improvement; remaining failures are distant deadline misses | [[61 - Joint CNN and mask Kaggle results]] |
+
+| Explicit algorithm comparison | DE versus random, equal budget; small verified native gain | [[62 - Differential Evolution versus random mask search]] |

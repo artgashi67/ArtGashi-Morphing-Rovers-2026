@@ -1,0 +1,145 @@
+{
+  "selected_campaign": "feedback",
+  "campaigns": {
+    "feedback": {
+      "status": "completed",
+      "complete": true,
+      "target": {
+        "required_collected_samples": 30,
+        "total_scenarios": 30,
+        "maximum_mean_fitness": 2.1,
+        "lower_fitness_with_all_30_is_preferred": true,
+        "evaluation": "Exported native challenge candidate on all 30 scenarios, with save/load and independent repeat",
+        "teacher_override_counts_as_completion": false,
+        "set_by_user_on": "2026-11-18"
+      },
+      "target_met": false,
+      "generation": 8,
+      "target_index": 0,
+      "objective_calls_completed": 108,
+      "distinct_native_candidates": 108,
+      "leaders": {
+        "collection": {
+          "candidate_fingerprint": "a355630566d80d5c4560280d141c4986efd73e822e87f687b03434aa53a0bed7",
+          "collected": 28,
+          "fitness": 2.0714046478271486,
+          "point": [
+            0.7950921085529047,
+            0.46996828456103745,
+            1.0,
+            0.3760331487346113,
+            0.12246616973496925,
+            0.35963694978527694,
+            0.3654784316300812,
+            0.018509925801076337,
+            0.43274160706475834,
+            0.5032867133182519,
+            0.7957597450589267
+          ],
+          "folder": "candidates/a355630566d80d5c4560280d141c4986efd73e822e87f687b03434aa53a0bed7"
+        },
+        "fitness": {
+          "candidate_fingerprint": "a355630566d80d5c4560280d141c4986efd73e822e87f687b03434aa53a0bed7",
+          "collected": 28,
+          "fitness": 2.0714046478271486,
+          "point": [
+            0.7950921085529047,
+            0.46996828456103745,
+            1.0,
+            0.3760331487346113,
+            0.12246616973496925,
+            0.35963694978527694,
+            0.3654784316300812,
+            0.018509925801076337,
+            0.43274160706475834,
+            0.5032867133182519,
+            0.7957597450589267
+          ],
+          "folder": "candidates/a355630566d80d5c4560280d141c4986efd73e822e87f687b03434aa53a0bed7"
+        }
+      },
+      "independent_confirmations": {
+        "a355630566d80d5c4560280d141c4986efd73e822e87f687b03434aa53a0bed7": {
+          "collected": 28,
+          "fitness": 2.0714046478271486,
+          "exact_scores_and_routes": true,
+          "folder": "confirmations/a355630566d80d5c4560280d141c4986efd73e822e87f687b03434aa53a0bed7"
+        }
+      },
+      "public_fitness": null,
+      "seconds_this_invocation": 2772.82613249,
+      "resume": "Run the same inputs/settings with --resume pointing to this folder.",
+      "note": "Every rank uses all 30 actual native cases. All cases are known optimization cases; there is no held-out performance claim."
+    },
+    "learned": {
+      "status": "completed",
+      "complete": true,
+      "target": {
+        "required_collected_samples": 30,
+        "total_scenarios": 30,
+        "maximum_mean_fitness": 2.1,
+        "lower_fitness_with_all_30_is_preferred": true,
+        "evaluation": "Exported native challenge candidate on all 30 scenarios, with save/load and independent repeat",
+        "teacher_override_counts_as_completion": false,
+        "set_by_user_on": "2026-11-18"
+      },
+      "target_met": false,
+      "generation": 8,
+      "target_index": 0,
+      "objective_calls_completed": 108,
+      "distinct_native_candidates": 108,
+      "leaders": {
+        "collection": {
+          "candidate_fingerprint": "d3ce6145f202e0cfc00c6765b3f4e5de430c19c4623e8ec62703071cf05e473c",
+          "collected": 28,
+          "fitness": 2.08980800708135,
+          "point": [
+            1.0,
+            0.4414996601113945,
+            0.5096903449327864,
+            0.4769678335865226,
+            0.2510281027539182,
+            0.0,
+            0.32422878973719216,
+            0.0,
+            0.3582634219691313,
+            0.5113422434574878,
+            0.21473772477133402
+          ],
+          "folder": "candidates/d3ce6145f202e0cfc00c6765b3f4e5de430c19c4623e8ec62703071cf05e473c"
+        },
+        "fitness": {
+          "candidate_fingerprint": "d3ce6145f202e0cfc00c6765b3f4e5de430c19c4623e8ec62703071cf05e473c",
+          "collected": 28,
+          "fitness": 2.08980800708135,
+          "point": [
+            1.0,
+            0.4414996601113945,
+            0.5096903449327864,
+            0.4769678335865226,
+            0.2510281027539182,
+            0.0,
+            0.32422878973719216,
+            0.0,
+            0.3582634219691313,
+            0.5113422434574878,
+            0.21473772477133402
+          ],
+          "folder": "candidates/d3ce6145f202e0cfc00c6765b3f4e5de430c19c4623e8ec62703071cf05e473c"
+        }
+      },
+      "independent_confirmations": {
+        "d3ce6145f202e0cfc00c6765b3f4e5de430c19c4623e8ec62703071cf05e473c": {
+          "collected": 28,
+          "fitness": 2.08980800708135,
+          "exact_scores_and_routes": true,
+          "folder": "confirmations/d3ce6145f202e0cfc00c6765b3f4e5de430c19c4623e8ec62703071cf05e473c"
+        }
+      },
+      "public_fitness": null,
+      "seconds_this_invocation": 2875.887225999,
+      "resume": "Run the same inputs/settings with --resume pointing to this folder.",
+      "note": "Every rank uses all 30 actual native cases. All cases are known optimization cases; there is no held-out performance claim."
+    }
+  }
+}
