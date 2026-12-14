@@ -6,7 +6,7 @@ This guide explains the project and how to demonstrate it. The main result is **
 
 ESA's Morphing Rovers challenge asks a simulated rover to reach a sample across different terrain. There are six maps and five scenarios per map, giving 30 missions. The rover can steer and change between four forms. Terrain affects its movement speed, and changing form has a cooldown.
 
-The project objective was to improve the saved rover using optimization algorithms. The target was a mean fitness at most 2.10 and all 30 samples collected. The final rover reaches the score threshold, while two missions remain unsuccessful.
+The project objective was to improve the saved rover using optimization algorithms.
 
 ## 2. Representing a candidate
 
